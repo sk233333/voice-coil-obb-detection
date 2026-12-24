@@ -1,0 +1,13 @@
+# 河南科技学院工业视觉旋转目标检测挑战赛 - 数据集配置
+# 类别顺序为官方固定顺序，训练/导出/评测必须完全一致
+path: data
+train: images/train
+val: images/val
+
+names:
+  0: Normal_Coil
+  1: Coil_displacement
+  2: Left_Pad_Stray_Copper
+  3: Right_Pad_Stray_Copper
+  4: Coil_Stray_Copper
+  5: Coil_missing

@@ -1,0 +1,18 @@
+# 核心依赖锁定版本（供组委会复核时说明名称/版本/来源）
+# 环境：Python 3.10.12 / Ubuntu 22.04 / .venv (--system-site-packages)
+# 安装来源：清华 PyPI 镜像 + https://download.pytorch.org/whl/cpu
+#
+# 本环境内安装（覆盖系统同名包，系统包未改动）:
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+ultralytics==8.3.200
+onnx==1.17.0
+onnxslim==0.1.101
+#
+# 继承系统已有:
+#   onnxruntime==1.23.2  numpy==2.2.6  opencv-python==5.0.0.93
+#   matplotlib==3.10.9   scipy==1.15.3  pillow==12.3.0
+#
+# 预训练权重来源:
+#   yolo11n-obb.pt  Ultralytics v8.3.0 assets (DOTAv1, AGPL-3.0)
+#   https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n-obb.pt

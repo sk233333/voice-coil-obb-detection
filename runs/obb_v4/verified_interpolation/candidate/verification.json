@@ -1,0 +1,82 @@
+{
+  "weights": "/home/wxx/my_project/bs1/runs/obb_v4/interpolation/candidate.pt",
+  "weights_sha256": "048fd9c7e94c43e94597c6dd6d829111bb9dff3801bd71d8e1ae4b5829ac2c7a",
+  "onnx_bytes": 10838867,
+  "onnx_sha256": "3d685ff4d953f9581381b994cfe51b210d81d1134aa923ed16fdfa7842122443",
+  "ops_count": 356,
+  "op_types": [
+    "Add",
+    "Concat",
+    "Conv",
+    "Cos",
+    "Div",
+    "MatMul",
+    "MaxPool",
+    "Mul",
+    "Reshape",
+    "Resize",
+    "Sigmoid",
+    "Sin",
+    "Softmax",
+    "Split",
+    "Sub",
+    "Transpose"
+  ],
+  "raw_output_parity": {
+    "real_images": [
+      "C1_1217.bmp.bmp",
+      "C1_2586.bmp.bmp",
+      "C1_2737.bmp.bmp",
+      "C1_2840.bmp.bmp",
+      "C1_2963.bmp.bmp",
+      "C1_3458.bmp.bmp",
+      "C1_4775.bmp.bmp",
+      "C1_598.bmp.bmp"
+    ],
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "max_abs_box_px": 0.000457763671875,
+    "max_abs_class_score": 2.6226043701171875e-06,
+    "max_abs_angle_rad": 7.033348083496094e-06,
+    "tolerances": {
+      "box_px": 0.02,
+      "score": 0.0001,
+      "angle_rad": 0.0001
+    }
+  },
+  "validation": {
+    "polygon_mAP50": 0.6362385771005457,
+    "polygon_mAP50_95": 0.4288234216228678,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 0.9165841584158416
+      },
+      "Coil_displacement": {
+        "AP50": 0.7898789878987899,
+        "AP50_95": 0.2937608046518937
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.8712871287128713,
+        "AP50_95": 0.3281437341559035
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.13766348580559412,
+        "AP50_95": 0.029711358466163358
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.0231023102310231,
+        "AP50_95": 0.009240924092409241
+      },
+      "Coil_missing": {
+        "AP50": 0.9954995499549956,
+        "AP50_95": 0.9954995499549956
+      }
+    }
+  },
+  "dataset_sha256": "184fda76aa773f6507fbbe4c24f7131fb57153a0cc380c185a3dd646b075d3c4"
+}

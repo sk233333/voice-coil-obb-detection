@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音圈 OBB 斜框重标 · {{ split }}</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <span>音圈 OBB 斜框重标</span>
+    <span class="split-badge" id="splitBadge">{{ split }}</span>
+  </div>
+  <div class="progress-box">
+    <div class="progress"><div id="progressBar"></div></div>
+    <div class="stats mono" id="statsText">–</div>
+  </div>
+  <div class="top-actions">
+    <button id="btnRewrite" class="btn ghost small" title="按当前审核状态重写 data/labels 下的全部标签">重写标签</button>
+  </div>
+</header>
+
+<main>
+  <section class="stage">
+    <div class="stage-bar">
+      <div class="fname-wrap">
+        <span id="fileName" class="fname mono">—</span>
+        <span id="filePos" class="muted mono"></span>
+      </div>
+      <div class="mode-badges">
+        <button id="badgeEdit" class="badge badge-edit hidden" title="点击或按 E 退出编辑">编辑/旋转 · E</button>
+        <button id="badgeDraw" class="badge badge-draw hidden" title="点击或按 N/R 退出">画框模式</button>
+        <span id="statusPill" class="pill pill-pending">待审</span>
+      </div>
+    </div>
+
+    <div class="canvas-wrap" id="canvasWrap">
+      <canvas id="canvas"></canvas>
+      <div id="emptyHint" class="empty-hint hidden">
+        <div class="empty-title">当前筛选下没有图片</div>
+        <div class="empty-sub">切换左侧筛选条件继续审核</div>
+      </div>
+      <div id="toast" class="toast"></div>
+    </div>
+
+    <div class="stage-foot">
+      <div class="foot-left">
+        <span class="muted" id="labelState"></span>
+        <span class="mono muted" id="selGeom"></span>
+      </div>
+      <div class="zoom-box">
+        <button id="btnZoomOut" class="icon-btn" title="缩小">−</button>
+        <span id="zoomLabel" class="mono muted">100%</span>
+        <button id="btnZoomIn" class="icon-btn" title="放大">+</button>
+        <button id="btnFit" class="text-btn" title="适应窗口">适应</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="sidebar">
+    <div class="panel filters" id="filterBox"></div>
+    <div class="panel info" id="infoBox"></div>
+    <div class="panel polys" id="polyBox"></div>
+    <div class="panel actionbar">
+      <div class="btn-row">
+        <button id="btnAccept" class="btn accept"><span>接受</span><kbd>Enter</kbd></button>
+        <button id="btnReject" class="btn reject"><span>拒绝</span><kbd>X</kbd></button>
+      </div>
+      <div class="btn-row">
+        <button id="btnEdit" class="btn ghost"><span>编辑</span><kbd>E</kbd></button>
+        <button id="btnAdd" class="btn ghost"><span>画框</span><kbd>N</kbd></button>
+        <button id="btnAddRot" class="btn ghost"><span>斜框</span><kbd>R</kbd></button>
+      </div>
+      <div class="btn-row">
+        <button id="btnDel" class="btn ghost"><span>删框</span><kbd>Del</kbd></button>
+        <button id="btnClear" class="btn ghost"><span>清空</span><kbd>C</kbd></button>
+        <button id="btnUndo" class="btn ghost"><span>撤销</span><kbd>U</kbd></button>
+      </div>
+      <div class="btn-row">
+        <button id="btnReset" class="btn ghost"><span>重置为旧标注草稿</span></button>
+      </div>
+    </div>
+    <div class="panel help">
+      <div class="help-title">操作</div>
+      <ul>
+        <li><kbd>Enter</kbd> 接受整图并写标签到 labels_v2</li>
+        <li><kbd>X</kbd> 拒绝，不写标签</li>
+        <li><kbd>←</kbd><kbd>→</kbd> / <kbd>A</kbd><kbd>D</kbd> 上一张 / 下一张</li>
+        <li><kbd>0</kbd>–<kbd>5</kbd> 改选中框类别（0 正常 · 1 偏移 · 2 左焊盘 · 3 右焊盘 · 4 线圈杂铜 · 5 缺线圈）</li>
+        <li><kbd>E</kbd> 编辑：拖角点缩放 · 拖框体平移 · 拖 <b>↻</b> 旋转（Shift 15° 吸附）</li>
+        <li><kbd>R</kbd> 斜框：拖一条边定方向长度，松开移动鼠标定宽，再点一下完成</li>
+        <li><kbd>N</kbd> 普通矩形框（拖拽画框）</li>
+        <li><kbd>[</kbd> <kbd>]</kbd> 选中框旋转 −1° / +1°（Shift ±0.2°）</li>
+        <li><kbd>Del</kbd> 删除选中框 · <kbd>C</kbd> 清空本图</li>
+        <li><kbd>U</kbd> 撤销上一步（可跨图）</li>
+        <li>滚轮缩放，空格 / 空白处拖拽平移</li>
+      </ul>
+    </div>
+  </aside>
+</main>
+
+<script>window.__SPLIT__ = "{{ split }}";</script>
+<script src="/static/app.js"></script>
+</body>
+</html>

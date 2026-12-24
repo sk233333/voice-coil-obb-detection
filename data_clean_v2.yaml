@@ -1,0 +1,12 @@
+# v2 数据集（新规范重标 labels_v2 + 论文策略增强）
+path: data_clean_v2
+train: images/train
+val: images/val
+
+names:
+  0: Normal_Coil
+  1: Coil_displacement
+  2: Left_Pad_Stray_Copper
+  3: Right_Pad_Stray_Copper
+  4: Coil_Stray_Copper
+  5: Coil_missing

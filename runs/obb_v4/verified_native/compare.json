@@ -1,0 +1,77 @@
+{
+  "baseline": {
+    "polygon_mAP50": 0.5572465891277772,
+    "polygon_mAP50_95": 0.39488584484391115,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 0.9
+      },
+      "Coil_displacement": {
+        "AP50": 0.7689768976897692,
+        "AP50_95": 0.3047304730473048
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.14002828854314003,
+        "AP50_95": 0.026466428155420586
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.37236813791269235,
+        "AP50_95": 0.1247968357275288
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.06435643564356436,
+        "AP50_95": 0.020297029702970298
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9930243024302431
+      }
+    }
+  },
+  "candidate": {
+    "polygon_mAP50": 0.5629754608971065,
+    "polygon_mAP50_95": 0.41459450719607766,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 1.0
+      },
+      "Coil_displacement": {
+        "AP50": 0.77997799779978,
+        "AP50_95": 0.3275577557755776
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.12083475588938204,
+        "AP50_95": 0.025729705596554346
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.37037934562687036,
+        "AP50_95": 0.12584873872002583
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.10891089108910891,
+        "AP50_95": 0.02013201320132013
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9882988298829882
+      }
+    }
+  },
+  "polygon_mAP50_95_delta": 0.01970866235216645,
+  "paired_image_bootstrap_95pct": [
+    0.008173502898868638,
+    0.034864972021335094
+  ],
+  "bootstrap_seed": 17,
+  "resamples_used": 2000,
+  "resamples_missing_class_skipped": 0,
+  "split_sha256": "184fda76aa773f6507fbbe4c24f7131fb57153a0cc380c185a3dd646b075d3c4",
+  "versions": "8.3.200",
+  "baseline_sha256": "9df4445740008accfc7ac7adf56982426d1e19bbb81b39d1f8dc71472fe48a1e",
+  "candidate_sha256": "25039a2f1c1b524edac5ac6930c0d856a9edf01e7bc0cb56f8eac4215ec779da",
+  "ultralytics_version": "8.3.200",
+  "onnxruntime_version": "1.23.2",
+  "candidate_zip_sha256": "b786eb7d1562e3b4382c8afed36131dc30a16add7291b6dda6b6a3e43f343383"
+}

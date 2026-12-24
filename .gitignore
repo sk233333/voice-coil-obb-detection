@@ -1,0 +1,51 @@
+# Virtual environments and local tool state
+.venv/
+venv/
+.workbuddy/
+.idea/
+.vscode/
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw images, generated datasets and label caches
+data/*
+!data/labels_v2/
+data/labels_v2/*
+!data/labels_v2/train/
+!data/labels_v2/val/
+data/labels_v2/train/*
+data/labels_v2/val/*
+!data/labels_v2/train/*.txt
+!data/labels_v2/val/*.txt
+data_clean/
+data_clean_v2/
+data_clean_v2_*/
+*.cache
+
+# Model weights and packaged binaries (distribute via Release if needed)
+weights/
+submission/*.onnx
+submission/*.zip
+*.pt
+*.onnx
+*.engine
+
+# Training runs and large audit/review artifacts are ignored by default.
+# Curated scripts, reports and metric JSONs are explicitly whitelisted when committing.
+runs/
+review/*
+!review/*.md
+!review/make_grid.py
+
+# Local candidate review queues and ad-hoc lists
+/candidates/
+/data_clean_v2_no_dark.yaml
+
+# Local experiment lists, logs and temporary files
+*.log
+*.npz
+*.tmp

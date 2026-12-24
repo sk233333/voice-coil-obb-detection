@@ -1,0 +1,80 @@
+{
+  "generated_by": "runs/obb_v5/audit/build_manifest.py",
+  "images_total": 700,
+  "train_images": 600,
+  "val_images": 100,
+  "class_image_counts": {
+    "Normal_Coil": 310,
+    "Coil_displacement": 16,
+    "Left_Pad_Stray_Copper": 188,
+    "Right_Pad_Stray_Copper": 219,
+    "Coil_Stray_Copper": 35,
+    "Coil_missing": 46
+  },
+  "class_box_counts": {
+    "Normal_Coil": 310,
+    "Coil_displacement": 16,
+    "Left_Pad_Stray_Copper": 189,
+    "Right_Pad_Stray_Copper": 219,
+    "Coil_Stray_Copper": 40,
+    "Coil_missing": 46
+  },
+  "byte_duplicate_hashes": 0,
+  "near_dup_descriptor": "96x96 gamma0.45 grayscale minus GaussianBlur(sigma=3), mean-centered cosine",
+  "near_dup_threshold_cosine": 0.965,
+  "near_dup_groups": 9,
+  "near_dup_pairs": 9,
+  "near_dup_examples": [
+    [
+      "data/images/train/C1_3468.bmp.bmp",
+      "data/images/train/C1_3644.bmp.bmp",
+      0.97045
+    ],
+    [
+      "data/images/train/C1_3498.bmp.bmp",
+      "data/images/train/C1_3676.bmp.bmp",
+      0.96884
+    ],
+    [
+      "data/images/train/C1_3499.bmp.bmp",
+      "data/images/train/C1_3685.bmp.bmp",
+      0.97093
+    ],
+    [
+      "data/images/train/C1_3510.bmp.bmp",
+      "data/images/train/C1_3698.bmp.bmp",
+      0.97083
+    ],
+    [
+      "data/images/train/C1_3526.bmp.bmp",
+      "data/images/train/C1_3710.bmp.bmp",
+      0.9652
+    ],
+    [
+      "data/images/train/C1_3527.bmp.bmp",
+      "data/images/train/C1_4419.bmp.bmp",
+      0.96748
+    ],
+    [
+      "data/images/train/C1_3577.bmp.bmp",
+      "data/images/train/C1_3581.bmp.bmp",
+      0.96574
+    ],
+    [
+      "data/images/train/C1_3666.bmp.bmp",
+      "data/images/val/C1_591.bmp.bmp",
+      0.96688
+    ],
+    [
+      "data/images/train/C1_4313.bmp.bmp",
+      "data/images/train/C1_4941.bmp.bmp",
+      0.96795
+    ]
+  ],
+  "near_dup_manual_check": "runs/obb_v5/audit/near_dup_probe.jpg（抽查前 6 组，均为同工装下的高度相似图，含不同铜线/缺陷，只标注不改 split）",
+  "batch_info_available": false,
+  "batch_info_note": "data/raw/train_README.txt 与 tuning_README.txt 仅说明为公开训练/调参图且无官方标签，无采集批次元数据；source_group 为 split 来源，id_band_proxy 为文件名数字编号的粗分组代理，均非已证实批次。",
+  "id_burst_buckets_proxy": 116,
+  "new_real_images_detected": false,
+  "new_real_images_note": "当前仅有 600 张公开训练原图与 100 张公开调参图，与交接文档一致，未发现新增真图。"
+}

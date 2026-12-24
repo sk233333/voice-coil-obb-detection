@@ -1,0 +1,13 @@
+# 干净训练集配置：仅包含 accepted 且标签存在的图片；train 对稀有类做了轻度过采样
+# 注意：path 指向 data_clean（符号链接），原始 data/ 保持不变
+path: data_clean
+train: images/train
+val: images/val
+
+names:
+  0: Normal_Coil
+  1: Coil_displacement
+  2: Left_Pad_Stray_Copper
+  3: Right_Pad_Stray_Copper
+  4: Coil_Stray_Copper
+  5: Coil_missing

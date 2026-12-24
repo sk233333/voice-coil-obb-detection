@@ -1,0 +1,121 @@
+{
+  "comparison": "Prespecified six-epoch last checkpoint of seed 83; seed 84 used only as a repeat",
+  "model_source": "runs/obb_v2_no_dark/weights/best.pt",
+  "polygon_conf": 0.001,
+  "square_probiou_conf": 0.01,
+  "batch_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "split_sha256": "184fda76aa773f6507fbbe4c24f7131fb57153a0cc380c185a3dd646b075d3c4",
+  "square_probiou_v2": {
+    "mAP50": 0.8080594920738235,
+    "mAP50-95": 0.5529535681265111,
+    "classes": {
+      "0": {
+        "precision": 0.9486457227712185,
+        "recall": 1.0,
+        "AP50": 0.995,
+        "AP50-95": 0.9949999999999999
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 0.9795228961254138,
+        "AP50": 0.995,
+        "AP50-95": 0.6412179487179487
+      },
+      "2": {
+        "precision": 0.965853493039592,
+        "recall": 0.9126625465950018,
+        "AP50": 0.9740803443328553,
+        "AP50-95": 0.2992661437175311
+      },
+      "3": {
+        "precision": 0.8202251120832424,
+        "recall": 0.6666666666666666,
+        "AP50": 0.7438951851851852,
+        "AP50-95": 0.3226726967692283
+      },
+      "4": {
+        "precision": 0.2791593976200275,
+        "recall": 0.25,
+        "AP50": 0.14719960474308302,
+        "AP50-95": 0.06638280137254052
+      },
+      "5": {
+        "precision": 0.9535764341210899,
+        "recall": 0.9786815506639794,
+        "AP50": 0.993181818181818,
+        "AP50-95": 0.9931818181818179
+      }
+    },
+    "weights_sha256": "7b30b2d4684bd86c889b1bb0a44d891eae449a7bc0fe49bb6d7c0028ee5ea0cf",
+    "shape_checked": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "images": 100,
+    "instances": 116
+  },
+  "outcomes": {
+    "83": {
+      "polygon_mAP50": 0.5629754608971065,
+      "polygon_mAP50_95": 0.41459450719607766,
+      "delta_polygon_mAP50_95": 0.01970866235216645,
+      "paired_image_bootstrap_95pct": [
+        0.008173502898868638,
+        0.034864972021335094
+      ],
+      "per_class_polygon_AP50_95_changes": {
+        "Normal_Coil": 0.09999999999999998,
+        "Coil_displacement": 0.022827282728272835,
+        "Left_Pad_Stray_Copper": -0.0007367225588662402,
+        "Right_Pad_Stray_Copper": 0.0010519029924970363,
+        "Coil_Stray_Copper": -0.00016501650165016632,
+        "Coil_missing": -0.004725472547254861
+      },
+      "posthoc_defect_only_mean_change": 0.003650394822599721,
+      "posthoc_defect_only_paired_interval": [
+        -0.010191796521357635,
+        0.02183796642560211
+      ],
+      "square_ProbIoU_mAP50": 0.8121438973825036,
+      "square_ProbIoU_mAP50_95": 0.5662649507732624,
+      "weights_sha256": "ffcec32630ee5e7a381beb38d00c5d741ebaf654c6560592f31e4b219b45e294"
+    },
+    "84": {
+      "polygon_mAP50": 0.5673902214543437,
+      "polygon_mAP50_95": 0.4169296076045129,
+      "delta_polygon_mAP50_95": 0.022043762760601788,
+      "paired_image_bootstrap_95pct": [
+        0.012651800487244026,
+        0.03704174376293296
+      ],
+      "per_class_polygon_AP50_95_changes": {
+        "Normal_Coil": 0.09999999999999998,
+        "Coil_displacement": 0.0248664152129498,
+        "Left_Pad_Stray_Copper": 0.015269861218275983,
+        "Right_Pad_Stray_Copper": -0.0009430067983081242,
+        "Coil_Stray_Copper": -0.00693069306930693,
+        "Coil_missing": 0.0
+      },
+      "posthoc_defect_only_mean_change": 0.006452515312722146,
+      "posthoc_defect_only_paired_interval": [
+        -0.004817839415307169,
+        0.024450092515519554
+      ],
+      "square_ProbIoU_mAP50": 0.8034601888564583,
+      "square_ProbIoU_mAP50_95": 0.5629216192767882,
+      "weights_sha256": "29c38429ca528a88892afa36c0f167c46512cdde34d09353fe543097debf426e"
+    }
+  },
+  "training_image_counts": {
+    "seed83": 211,
+    "seed84": 211,
+    "shared": 144
+  }
+}

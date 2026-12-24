@@ -1,0 +1,74 @@
+{
+  "baseline": {
+    "polygon_mAP50": 0.5572465891277772,
+    "polygon_mAP50_95": 0.39488584484391115,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 0.9
+      },
+      "Coil_displacement": {
+        "AP50": 0.7689768976897692,
+        "AP50_95": 0.3047304730473048
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.14002828854314003,
+        "AP50_95": 0.026466428155420586
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.37236813791269235,
+        "AP50_95": 0.1247968357275288
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.06435643564356436,
+        "AP50_95": 0.020297029702970298
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9930243024302431
+      }
+    }
+  },
+  "candidate": {
+    "polygon_mAP50": 0.5322488456552422,
+    "polygon_mAP50_95": 0.3987681899013282,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 0.9053748231966054
+      },
+      "Coil_displacement": {
+        "AP50": 0.6366336633663366,
+        "AP50_95": 0.28139713971397146
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.1139203206034889,
+        "AP50_95": 0.05303600895803866
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.3344782438770193,
+        "AP50_95": 0.11563218748345423
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.11071107110711069,
+        "AP50_95": 0.03941920507840257
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9977497749774977
+      }
+    }
+  },
+  "polygon_mAP50_95_delta": 0.003882345057417082,
+  "paired_image_bootstrap_95pct": [
+    -0.006586219009656908,
+    0.017608745266997832
+  ],
+  "bootstrap_seed": 17,
+  "resamples_used": 2000,
+  "resamples_missing_class_skipped": 0,
+  "split_sha256": "184fda76aa773f6507fbbe4c24f7131fb57153a0cc380c185a3dd646b075d3c4",
+  "versions": "8.3.200",
+  "baseline_sha256": "7b30b2d4684bd86c889b1bb0a44d891eae449a7bc0fe49bb6d7c0028ee5ea0cf",
+  "candidate_sha256": "44c0f46697d8899c9cf6133b6f14d767baf1dfcfea83bfa7002198f6711389c0"
+}

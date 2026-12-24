@@ -1,0 +1,17 @@
+{
+  "same_class_pairs_compared_to_GEOS": 186,
+  "GEOS_max_iou_abs_diff": 1.806590008590625e-06,
+  "GEOS_threshold_decision_disagreements": 0,
+  "independent_pr_ap_max_diff": 1.1102230246251565e-15,
+  "torch_onnx_preprocessed_input_hashes_equal_images": 8,
+  "input_sha256_by_image": {
+    "C1_1217.bmp.bmp": "e129ba1a79cf1398732c333ca4d265449002fded2f0f0f38f30bfc191b6cd919",
+    "C1_2586.bmp.bmp": "bebfa8545364a536a5d456394dfa5a03a1f819b2641905fb4bad45b527ffa919",
+    "C1_2737.bmp.bmp": "047984df130b912ef374541a47f283ebcd700be1102c4572322bb5887dbdd630",
+    "C1_2840.bmp.bmp": "78aef92dc4529d35d2376e8a5bb68ba1e333e9f2eb4a32dca48346432fbabe1a",
+    "C1_2963.bmp.bmp": "f062401e64ed12d4edabaa9e36fa3e01e269e25fa060d23dbc18005552462d1f",
+    "C1_3458.bmp.bmp": "657e58f402d04bd797d64bdf45842d5f7f5d414064092f3894a0187b455e424a",
+    "C1_4775.bmp.bmp": "0a4cecb532a3afd3bdf197689674b27085871fe42f969d5e26ec5684dd4d5887",
+    "C1_598.bmp.bmp": "016c47c0cc4535613ce333d2d95379e9d8defe0e94600d68e2b3bc1709a0bb97"
+  }
+}
