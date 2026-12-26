@@ -1,0 +1,26 @@
+{
+  "reviewed_at": "2026-12-24 20:50 GMT+8",
+  "overlay_sheet": "runs/obb_v5/overlays/errcases/error_cases_sheet.jpg",
+  "images_reviewed": 13,
+  "error_rows_reviewed": 16,
+  "rule_order": "literal (misclass > localization > low_confidence > not_found)",
+  "observations": [
+    "All 9 unmatched GT rows are class 2/3/4 pad/coil-stray boxes; 8 localization candidates overlap the GT pad/copper strip with high confidence (0.59-0.93) and IoU 0.37-0.50, visually consistent with box shift/long-strip copper vs pad geometry.",
+    "1 misclass case (C1_4693, class 4 GT -> class 3 candidate conf 0.775, IoU 0.512) is one of the 5 pending_confirm disputed class-4 boxes whose old GT polygon was kept; the overlap is visually real, not a rule error.",
+    "7 false-positive rows are low/medium confidence (0.06-0.81) coil-stray-copper or pad predictions along copper strips without matching GT; visually plausible as background/extra detections.",
+    "No obvious rule misclassification found; literal priority rule kept frozen without change."
+  ],
+  "rule_change": false,
+  "unmatched_gt_by_class": {
+    "Left_Pad_Stray_Copper": 5,
+    "Right_Pad_Stray_Copper": 1,
+    "Coil_Stray_Copper": 3
+  },
+  "error_counts_all_classes": {
+    "correct": 695,
+    "localization": 8,
+    "misclass": 1,
+    "not_found": 0,
+    "false_positive": 7
+  }
+}

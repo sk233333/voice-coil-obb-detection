@@ -1,0 +1,122 @@
+[
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch5.pt",
+    "map50_95": 0.49371702800555,
+    "map50": 0.6993682868223366,
+    "class_ap": [
+      1.0,
+      0.257599,
+      0.459031,
+      0.333597,
+      0.031135,
+      0.880941
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch5.npz",
+    "sha256": "435241a878beca95b17eb3b8506b30bc191d5d717424439274dedd023bf138cd"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch4.pt",
+    "map50_95": 0.4869020276845474,
+    "map50": 0.7081275995414442,
+    "class_ap": [
+      1.0,
+      0.245222,
+      0.443204,
+      0.317456,
+      0.034734,
+      0.880795
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch4.npz",
+    "sha256": "3a243d9484aa77d5f4fa15a718ec401925fd332c6fd7bd45d83d8b199558435f"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch7.pt",
+    "map50_95": 0.48152510857290065,
+    "map50": 0.7048966321361095,
+    "class_ap": [
+      1.0,
+      0.234575,
+      0.45789,
+      0.311326,
+      0.02744,
+      0.857921
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch7.npz",
+    "sha256": "b58457bb3f06ebf605e5f0e4991b46d4c2d89358ec3cdf70939abc583151e28f"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch6.pt",
+    "map50_95": 0.48050918375643215,
+    "map50": 0.704521271296291,
+    "class_ap": [
+      1.0,
+      0.229074,
+      0.45692,
+      0.313604,
+      0.025536,
+      0.857921
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch6.npz",
+    "sha256": "e9430b3057ab0768bd9a9961affbbf80b52e31ff4b5c777aae4f0328bb2e2eff"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch3.pt",
+    "map50_95": 0.4793652404957816,
+    "map50": 0.6950938921008948,
+    "class_ap": [
+      1.0,
+      0.231188,
+      0.465766,
+      0.287172,
+      0.02579,
+      0.866275
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch3.npz",
+    "sha256": "d1ff0ec3b994ae388c65f92a90bbfa602cd8718ee89d55dc00653b4dbf77ad2e"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch2.pt",
+    "map50_95": 0.47875212639762155,
+    "map50": 0.6985385938865608,
+    "class_ap": [
+      1.0,
+      0.214993,
+      0.439381,
+      0.306671,
+      0.021624,
+      0.889844
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch2.npz",
+    "sha256": "72800c959120d92c82a7a5a72e60e2dc81f06f44db143e46e297315ed38780a3"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch1.pt",
+    "map50_95": 0.4649526551067959,
+    "map50": 0.6736259058108196,
+    "class_ap": [
+      1.0,
+      0.236775,
+      0.380667,
+      0.29165,
+      0.00892,
+      0.871704
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch1.npz",
+    "sha256": "9ecd04432ae8abbbacfd525e9e95cc1321b5208ffe1097f419cf4c692f3c2c7c"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch0.pt",
+    "map50_95": 0.43635064663908013,
+    "map50": 0.6392404145454769,
+    "class_ap": [
+      1.0,
+      0.220385,
+      0.306376,
+      0.201574,
+      0.005446,
+      0.884323
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/opt2_report_s06_u6_epoch0.npz",
+    "sha256": "98876eb27627014e6dc9219ecc909de568442d882e311a279646341043734ba6"
+  }
+]

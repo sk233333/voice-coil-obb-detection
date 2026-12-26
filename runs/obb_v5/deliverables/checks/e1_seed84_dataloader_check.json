@@ -1,0 +1,110 @@
+{
+  "dataset": "runs/obb_v5/datasets/e1_seed84",
+  "labels": "runs/obb_v5/labels_v5/train",
+  "list": "runs/obb_v5/lists/e1_seed84.csv",
+  "list_len": 211,
+  "sorted_order_matches_list": true,
+  "image_shape": [
+    8,
+    3,
+    640,
+    640
+  ],
+  "batch_keys": [
+    "batch_idx",
+    "bboxes",
+    "cls",
+    "im_file",
+    "img",
+    "ori_shape",
+    "resized_shape"
+  ],
+  "dataset_class_image_counts": {
+    "Normal_Coil": 51,
+    "Coil_displacement": 6,
+    "Left_Pad_Stray_Copper": 52,
+    "Right_Pad_Stray_Copper": 95,
+    "Coil_Stray_Copper": 23,
+    "Coil_missing": 25
+  },
+  "dataset_class_box_counts": {
+    "Normal_Coil": 51,
+    "Coil_displacement": 6,
+    "Left_Pad_Stray_Copper": 52,
+    "Right_Pad_Stray_Copper": 95,
+    "Coil_Stray_Copper": 24,
+    "Coil_missing": 25
+  },
+  "class4_images_in_list": 23,
+  "class4_quota_ok": true,
+  "invalid_boxes": 0,
+  "batch_images": [
+    {
+      "image": "C1_4336.bmp.bmp",
+      "boxes": 2,
+      "classes": [
+        2,
+        3
+      ]
+    },
+    {
+      "image": "C1_3769.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        0
+      ]
+    },
+    {
+      "image": "C1_4941.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        5
+      ]
+    },
+    {
+      "image": "C1_1713.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        5
+      ]
+    },
+    {
+      "image": "C1_753.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        3
+      ]
+    },
+    {
+      "image": "C1_4943.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        5
+      ]
+    },
+    {
+      "image": "C1_3504.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        0
+      ]
+    },
+    {
+      "image": "C1_4249.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        3
+      ]
+    }
+  ],
+  "batch_class_counts": {
+    "Normal_Coil": 2,
+    "Coil_displacement": 0,
+    "Left_Pad_Stray_Copper": 1,
+    "Right_Pad_Stray_Copper": 3,
+    "Coil_Stray_Copper": 0,
+    "Coil_missing": 3
+  },
+  "batch_total_boxes": 9,
+  "ok": true
+}

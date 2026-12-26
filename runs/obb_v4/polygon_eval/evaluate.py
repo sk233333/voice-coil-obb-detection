@@ -1,11 +1,17 @@
 """Fixed 640 OBB inference and a local polygon-IoU, COCO 101-point AP estimate.
 
 Commands:
-  evaluate.py predict WEIGHTS OUTPUT.npz
-  evaluate.py score INPUT.npz
-  evaluate.py compare BASE.npz CANDIDATE.npz [--samples 2000] [--seed 17]
+  evaluate.py predict WEIGHTS OUTPUT.npz [--labels-dir data/labels_v2/val]
+  evaluate.py score INPUT.npz [--labels-dir DIR]
+  evaluate.py compare BASE.npz CANDIDATE.npz [--samples 2000] [--seed 17] [--labels-dir DIR]
 Each prediction is matched to at most one ground truth per class, threshold,
 and image. Paired bootstrap resamples whole images, retaining their detections.
+
+Inference parameters are LOCKED to the official evaluation protocol:
+  imgsz=640, rect=False, conf=0.001, iou=0.7, max_det=300, half=False,
+  augment=False, batch=1, device="cpu". Do not change them here.
+NPZ archives also store raw GT and predicted polygons so a different label
+directory can be re-scored without re-running inference (--labels-dir).
 """
 import argparse
 import hashlib
@@ -46,7 +52,70 @@ def match_boxes(gt, pred):
     return result
 
 
-def predict(weights, out):
+def load_gt(images, labels_dir):
+    """读取指定标签目录的 GT 多边形与逐图逐类框数。返回 (targets, gt, checksum_hex)。"""
+    labels_dir = Path(labels_dir)
+    checksum = hashlib.sha256()
+    targets = np.zeros((len(images), len(NAMES)), dtype=np.int64)
+    gt = []
+    for index, image in enumerate(images):
+        label = labels_dir / (image.stem + ".txt")
+        if not label.is_file():
+            raise FileNotFoundError(f"Missing label for {image.name}: {label}")
+        checksum.update(image.name.encode() + b"\0" + label.read_bytes() + b"\0")
+        with image.open("rb") as stream:
+            while chunk := stream.read(1 << 20):
+                checksum.update(chunk)
+        h, w = cv2.imread(str(image)).shape[:2]
+        per_class = [[] for _ in NAMES]
+        for line in label.read_text().splitlines():
+            parts = line.split()
+            if not parts:
+                continue
+            cls, *quad = parts
+            vertices = np.array(quad, np.float32).reshape(4, 2)
+            per_class[int(cls)].append(cv2.convexHull(vertices * np.array([w, h], np.float32)))
+        for cls in range(len(NAMES)):
+            targets[index, cls] = len(per_class[cls])
+        gt.append(per_class)
+    return targets, gt, checksum.hexdigest()
+
+
+def _pack_polys(gt):
+    g_img, g_cls, g_poly = [], [], []
+    for index, per_class in enumerate(gt):
+        for cls, polys in enumerate(per_class):
+            for poly in polys:
+                g_img.append(index)
+                g_cls.append(cls)
+                g_poly.append(np.asarray(poly, np.float32).reshape(4, 2))
+    if g_poly:
+        g_poly = np.stack(g_poly)
+    else:
+        g_poly = np.zeros((0, 4, 2), np.float32)
+    return (np.asarray(g_img, dtype=int), np.asarray(g_cls, dtype=int), g_poly)
+
+
+def _match_from_polys(gt, pred_polys_by_cls):
+    """pred_polys_by_cls[cls] = list of (score, convex poly) 已按分数降序。"""
+    matched, scores, cls_ids, image_ids = [], [], [], []
+    for index, per_class in enumerate(gt):
+        for cls, preds in enumerate(pred_polys_by_cls[index]):
+            if not preds:
+                continue
+            scores_c = np.asarray([p[0] for p in preds], dtype=np.float32)
+            order = np.argsort(-scores_c, kind="stable")
+            polys = [preds[i][1] for i in order]
+            matched.extend(match_boxes(per_class[cls], polys))
+            scores.extend(scores_c[order])
+            cls_ids.extend([cls] * len(polys))
+            image_ids.extend([index] * len(polys))
+    hit = np.asarray(matched, bool).reshape(-1, 10) if matched else np.zeros((0, 10), bool)
+    return (np.asarray(cls_ids, dtype=int), np.asarray(scores, dtype=np.float32),
+            np.asarray(image_ids, dtype=int), hit)
+
+
+def predict(weights, out, labels_dir=ROOT / "data/labels_v2/val"):
     from ultralytics import YOLO
     import ultralytics
 
@@ -57,50 +126,70 @@ def predict(weights, out):
     images = sorted((ROOT / "data/images/val").glob("*.bmp"))
     if len(images) != 100:
         raise ValueError(f"Expected 100 original validation images, found {len(images)}")
-    checksum = hashlib.sha256()
-    targets = np.zeros((len(images), len(names)), dtype=np.int64)
+    targets, gt, split_sha = load_gt(images, labels_dir)
+    if (targets.sum(axis=0) == 0).any():
+        raise ValueError("At least one required class has no ground truth")
     cls_ids, scores, image_ids, matched = [], [], [], []
+    p_img, p_cls, p_score, p_poly = [], [], [], []
     for index, image in enumerate(images):
-        label = ROOT / "data/labels_v2/val" / (image.stem + ".txt")
-        checksum.update(image.name.encode() + b"\0" + label.read_bytes() + b"\0")
-        # Include original image bytes in the evaluation split fingerprint.
-        with image.open("rb") as stream:
-            while chunk := stream.read(1 << 20):
-                checksum.update(chunk)
         prediction = model.predict(str(image), imgsz=640, batch=1, conf=0.001, iou=0.7,
                                    max_det=300, device="cpu", half=False, rect=False,
                                    augment=False, verbose=False, save=False)[0]
-        h, w = prediction.orig_shape
-        gt = [[] for _ in NAMES]
-        for line in label.read_text().splitlines():
-            cls, *quad = line.split()
-            vertices = np.array(quad, np.float32).reshape(4, 2)
-            gt[int(cls)].append(cv2.convexHull(vertices * np.array([w, h], np.float32)))
         obb = prediction.obb
         polygons = obb.xyxyxyxy.cpu().numpy().astype(np.float32)
         confidences = obb.conf.cpu().numpy()
         classes = obb.cls.cpu().numpy().astype(int)
         for cls in range(len(names)):
-            targets[index, cls] = len(gt[cls])
             indices = np.flatnonzero(classes == cls)
             indices = indices[np.argsort(-confidences[indices], kind="stable")]
             if not len(indices):
                 continue
-            matched.extend(match_boxes(gt[cls], [cv2.convexHull(polygons[i]) for i in indices]))
+            matched.extend(match_boxes(gt[index][cls], [cv2.convexHull(polygons[i]) for i in indices]))
             scores.extend(confidences[indices])
             cls_ids.extend([cls] * len(indices))
             image_ids.extend([index] * len(indices))
-    if (targets.sum(axis=0) == 0).any():
-        raise ValueError("At least one required class has no ground truth")
+            for i in indices:
+                p_img.append(index)
+                p_cls.append(cls)
+                p_score.append(confidences[i])
+                p_poly.append(polygons[i].reshape(4, 2))
+    if not matched:
+        matched = []
+    hit = np.asarray(matched, bool).reshape(-1, 10) if matched else np.zeros((0, 10), bool)
+    g_img, g_cls, g_poly = _pack_polys(gt)
     result = dict(targets=targets, cls=np.asarray(cls_ids, dtype=int), score=np.asarray(scores),
-                  image=np.asarray(image_ids, dtype=int), hit=np.asarray(matched, bool).reshape(-1, 10),
-                  files=np.asarray([p.name for p in images]), split_sha256=checksum.hexdigest(),
+                  image=np.asarray(image_ids, dtype=int), hit=hit,
+                  files=np.asarray([p.name for p in images]), split_sha256=split_sha,
                   weight_sha256=hashlib.sha256(weights.read_bytes()).hexdigest(),
-                  ultralytics=ultralytics.__version__)
+                  ultralytics=ultralytics.__version__,
+                  labels_dir=np.asarray(str(labels_dir)),
+                  gt_image=g_img, gt_cls=g_cls, gt_poly=g_poly,
+                  pred_image=np.asarray(p_img, dtype=int), pred_cls=np.asarray(p_cls, dtype=int),
+                  pred_score=np.asarray(p_score, dtype=np.float32),
+                  pred_poly=(np.stack(p_poly) if p_poly else np.zeros((0, 4, 2), np.float32)))
     if out.suffix != ".npz":
         raise ValueError("Output filename must end in .npz")
     np.savez_compressed(out, **result)
     return result
+
+
+def rescore(archive, labels_dir):
+    """用已存预测多边形按新标签目录重算 targets/hit/split_sha256（不重跑推理）。"""
+    if "pred_poly" not in archive or "pred_image" not in archive:
+        raise ValueError("Archive lacks stored predicted polygons; re-run predict")
+    images = [ROOT / "data/images/val" / name for name in archive["files"]]
+    targets, gt, split_sha = load_gt(images, labels_dir)
+    if (targets.sum(axis=0) == 0).any():
+        raise ValueError("At least one required class has no ground truth")
+    per_image = [[[] for _ in NAMES] for _ in images]
+    for img, cls, score, poly in zip(archive["pred_image"], archive["pred_cls"],
+                                     archive["pred_score"], archive["pred_poly"]):
+        per_image[int(img)][int(cls)].append((float(score), cv2.convexHull(poly.astype(np.float32))))
+    cls_ids, scores, image_ids, hit = _match_from_polys(gt, per_image)
+    out = {k: archive[k] for k in archive.files if k not in ("targets", "cls", "score", "image", "hit", "split_sha256")}
+    out.update(targets=targets, cls=cls_ids, score=scores, image=image_ids, hit=hit,
+               split_sha256=split_sha, labels_dir=np.asarray(str(labels_dir)))
+    return out
 
 
 class Scorer:
@@ -183,18 +272,26 @@ if __name__ == "__main__":
     p = sub.add_parser("predict")
     p.add_argument("weights", type=Path)
     p.add_argument("out", type=Path)
+    p.add_argument("--labels-dir", type=Path, default=ROOT / "data/labels_v2/val")
     p = sub.add_parser("score")
     p.add_argument("archive", type=Path)
+    p.add_argument("--labels-dir", type=Path, default=None)
     p = sub.add_parser("compare")
     p.add_argument("base", type=Path)
     p.add_argument("candidate", type=Path)
     p.add_argument("--samples", type=int, default=2000)
     p.add_argument("--seed", type=int, default=17)
+    p.add_argument("--labels-dir", type=Path, default=None)
     a = cli.parse_args()
     if a.cmd == "compare":
         with np.load(a.base) as base, np.load(a.candidate) as candidate:
+            if a.labels_dir is not None:
+                base = rescore(base, a.labels_dir)
+                candidate = rescore(candidate, a.labels_dir)
             output = compare(base, candidate, a.samples, a.seed)
     else:
-        archive = predict(a.weights, a.out) if a.cmd == "predict" else np.load(a.archive)
+        archive = predict(a.weights, a.out, a.labels_dir) if a.cmd == "predict" else np.load(a.archive)
+        if a.cmd == "score" and a.labels_dir is not None:
+            archive = rescore(archive, a.labels_dir)
         output = report(Scorer(archive).ap(np.ones(len(archive["files"]), dtype=np.int64)))
     print(json.dumps(output, ensure_ascii=False, indent=2))

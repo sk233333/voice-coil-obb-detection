@@ -93,7 +93,7 @@ def real_image_check(model_path, onnx_path):
             "tolerances": limits}
 
 
-def build_artifacts(weights, work):
+def build_artifacts(weights, work, labels_dir):
     work.mkdir()
     print(f"Exporting {weights} in {work}", flush=True)
     with TemporaryDirectory(dir=work) as tmp:
@@ -109,7 +109,7 @@ def build_artifacts(weights, work):
                        stdout=log, stderr=subprocess.STDOUT, check=True)
     result = {"weights": str(weights), "weights_sha256": digest(weights), **check_graph(model_path),
               "raw_output_parity": real_image_check(weights, model_path)}
-    archive = predict(model_path, work / "onnx_val.npz")
+    archive = predict(model_path, work / "onnx_val.npz", labels_dir=labels_dir)
     val = Scorer(archive).ap(np.ones(len(archive["files"]), dtype=int))
     result["validation"] = report(val)
     result["dataset_sha256"] = str(archive["split_sha256"])
@@ -124,6 +124,7 @@ def main():
     parser.add_argument("--baseline", type=Path, default=ROOT / "runs/obb_v2_no_dark/weights/best.pt")
     parser.add_argument("--samples", type=int, default=2000)
     parser.add_argument("--seed", type=int, default=17)
+    parser.add_argument("--labels-dir", type=Path, default=ROOT / "data/labels_v2/val")
     args = parser.parse_args()
     if args.samples < 1:
         parser.error("--samples must be positive")
@@ -135,7 +136,7 @@ def main():
     archives = []
     for role, weights in (("baseline", args.baseline), ("candidate", args.candidate)):
         with (out / f"{role}.log").open("w") as log, redirect_stdout(log):
-            archives.append(build_artifacts(weights.resolve(strict=True), out / role))
+            archives.append(build_artifacts(weights.resolve(strict=True), out / role, args.labels_dir))
     delta = compare(*archives, args.samples, args.seed)
     delta["ultralytics_version"] = ultralytics.__version__
     delta["onnxruntime_version"] = ort.__version__

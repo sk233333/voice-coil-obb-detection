@@ -1,0 +1,102 @@
+{
+  "v4_baseline": {
+    "all": 51.76,
+    "noT83": 49.82,
+    "cls": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 32.76,
+      "Left_Pad_Stray_Copper": 54.02,
+      "Right_Pad_Stray_Copper": 22.97,
+      "Coil_Stray_Copper": 2.01,
+      "Coil_missing": 98.83
+    },
+    "recall": {
+      "Normal_Coil": "11/11",
+      "Coil_displacement": "8/10",
+      "Left_Pad_Stray_Copper": "26/31",
+      "Right_Pad_Stray_Copper": "17/27",
+      "Coil_Stray_Copper": "2/16",
+      "Coil_missing": "21/21"
+    }
+  },
+  "exp0_s83_e4": {
+    "all": 54.86,
+    "noT83": 53.03,
+    "cls": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 32.47,
+      "Left_Pad_Stray_Copper": 63.69,
+      "Right_Pad_Stray_Copper": 29.76,
+      "Coil_Stray_Copper": 3.96,
+      "Coil_missing": 99.3
+    },
+    "recall": {
+      "Normal_Coil": "11/11",
+      "Coil_displacement": "9/10",
+      "Left_Pad_Stray_Copper": "27/31",
+      "Right_Pad_Stray_Copper": "19/27",
+      "Coil_Stray_Copper": "2/16",
+      "Coil_missing": "21/21"
+    }
+  },
+  "exp6_s84_e4": {
+    "all": 54.55,
+    "noT83": 52.71,
+    "cls": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 31.26,
+      "Left_Pad_Stray_Copper": 63.6,
+      "Right_Pad_Stray_Copper": 29.84,
+      "Coil_Stray_Copper": 3.27,
+      "Coil_missing": 99.3
+    },
+    "recall": {
+      "Normal_Coil": "11/11",
+      "Coil_displacement": "8/10",
+      "Left_Pad_Stray_Copper": "27/31",
+      "Right_Pad_Stray_Copper": "19/27",
+      "Coil_Stray_Copper": "2/16",
+      "Coil_missing": "21/21"
+    }
+  },
+  "exp9_s83_e1": {
+    "all": 55.04,
+    "noT83": 53.11,
+    "cls": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 32.47,
+      "Left_Pad_Stray_Copper": 64.38,
+      "Right_Pad_Stray_Copper": 30.14,
+      "Coil_Stray_Copper": 3.96,
+      "Coil_missing": 99.3
+    },
+    "recall": {
+      "Normal_Coil": "11/11",
+      "Coil_displacement": "9/10",
+      "Left_Pad_Stray_Copper": "27/31",
+      "Right_Pad_Stray_Copper": "19/27",
+      "Coil_Stray_Copper": "2/16",
+      "Coil_missing": "21/21"
+    }
+  },
+  "exp10_s84_e2": {
+    "all": 54.79,
+    "noT83": 52.87,
+    "cls": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 32.47,
+      "Left_Pad_Stray_Copper": 64.27,
+      "Right_Pad_Stray_Copper": 30.01,
+      "Coil_Stray_Copper": 2.67,
+      "Coil_missing": 99.3
+    },
+    "recall": {
+      "Normal_Coil": "11/11",
+      "Coil_displacement": "9/10",
+      "Left_Pad_Stray_Copper": "27/31",
+      "Right_Pad_Stray_Copper": "18/27",
+      "Coil_Stray_Copper": "2/16",
+      "Coil_missing": "21/21"
+    }
+  }
+}

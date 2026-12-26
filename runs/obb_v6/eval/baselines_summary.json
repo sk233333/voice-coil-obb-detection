@@ -1,0 +1,74 @@
+{
+  "v4@lbl2": {
+    "mAP50": 56.3,
+    "mAP50_95": 41.46,
+    "classes_AP50_95": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 32.76,
+      "Left_Pad_Stray_Copper": 2.57,
+      "Right_Pad_Stray_Copper": 12.58,
+      "Coil_Stray_Copper": 2.01,
+      "Coil_missing": 98.83
+    }
+  },
+  "v4@lbl3": {
+    "mAP50": 71.79,
+    "mAP50_95": 51.76,
+    "classes_AP50_95": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 32.76,
+      "Left_Pad_Stray_Copper": 54.02,
+      "Right_Pad_Stray_Copper": 22.97,
+      "Coil_Stray_Copper": 2.01,
+      "Coil_missing": 98.83
+    }
+  },
+  "v2@lbl2": {
+    "mAP50": 55.72,
+    "mAP50_95": 39.49,
+    "classes_AP50_95": {
+      "Normal_Coil": 90.0,
+      "Coil_displacement": 30.47,
+      "Left_Pad_Stray_Copper": 2.65,
+      "Right_Pad_Stray_Copper": 12.48,
+      "Coil_Stray_Copper": 2.03,
+      "Coil_missing": 99.3
+    }
+  },
+  "v2@lbl3": {
+    "mAP50": 70.77,
+    "mAP50_95": 50.97,
+    "classes_AP50_95": {
+      "Normal_Coil": 90.0,
+      "Coil_displacement": 30.47,
+      "Left_Pad_Stray_Copper": 58.81,
+      "Right_Pad_Stray_Copper": 25.2,
+      "Coil_Stray_Copper": 2.03,
+      "Coil_missing": 99.3
+    }
+  },
+  "interp@lbl2": {
+    "mAP50": 63.62,
+    "mAP50_95": 42.88,
+    "classes_AP50_95": {
+      "Normal_Coil": 91.66,
+      "Coil_displacement": 29.38,
+      "Left_Pad_Stray_Copper": 32.81,
+      "Right_Pad_Stray_Copper": 2.97,
+      "Coil_Stray_Copper": 0.92,
+      "Coil_missing": 99.55
+    }
+  },
+  "interp@lbl3": {
+    "mAP50": 64.49,
+    "mAP50_95": 41.69,
+    "classes_AP50_95": {
+      "Normal_Coil": 91.66,
+      "Coil_displacement": 29.38,
+      "Left_Pad_Stray_Copper": 19.87,
+      "Right_Pad_Stray_Copper": 8.77,
+      "Coil_Stray_Copper": 0.92,
+      "Coil_missing": 99.55
+    }
+  }
+}

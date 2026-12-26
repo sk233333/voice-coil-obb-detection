@@ -1,0 +1,82 @@
+{
+  "weights": "/home/wxx/my_project/bs1/runs/obb_v4/native/train/weights/last.pt",
+  "weights_sha256": "ffcec32630ee5e7a381beb38d00c5d741ebaf654c6560592f31e4b219b45e294",
+  "labels_dir": "/home/wxx/my_project/bs1/data/labels_v2/train",
+  "ultralytics": "8.3.200",
+  "inference": {
+    "imgsz": 640,
+    "batch": 1,
+    "rect": false,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "rules": {
+    "diag_conf": 0.05,
+    "match_iou": 0.5,
+    "localization_min_iou": 0.15,
+    "rule_order": "literal"
+  },
+  "images": 600,
+  "gt_boxes": 704,
+  "error_type_by_class": {
+    "Normal_Coil": {
+      "correct": 299
+    },
+    "Coil_displacement": {
+      "correct": 6
+    },
+    "Left_Pad_Stray_Copper": {
+      "correct": 153,
+      "localization": 5
+    },
+    "Right_Pad_Stray_Copper": {
+      "correct": 191,
+      "localization": 1
+    },
+    "Coil_Stray_Copper": {
+      "correct": 21,
+      "localization": 2,
+      "misclass": 1
+    },
+    "Coil_missing": {
+      "correct": 25
+    }
+  },
+  "unmatched_gt_by_class": {
+    "Normal_Coil": 0,
+    "Coil_displacement": 0,
+    "Left_Pad_Stray_Copper": 5,
+    "Right_Pad_Stray_Copper": 1,
+    "Coil_Stray_Copper": 3,
+    "Coil_missing": 0
+  },
+  "false_positives_by_class": {
+    "Normal_Coil": 0,
+    "Coil_displacement": 0,
+    "Left_Pad_Stray_Copper": 1,
+    "Right_Pad_Stray_Copper": 1,
+    "Coil_Stray_Copper": 5,
+    "Coil_missing": 0
+  },
+  "images_with_error_by_class": {
+    "Normal_Coil": {},
+    "Coil_displacement": {},
+    "Left_Pad_Stray_Copper": {
+      "localization": 5
+    },
+    "Right_Pad_Stray_Copper": {
+      "localization": 1
+    },
+    "Coil_Stray_Copper": {
+      "localization": 2,
+      "misclass": 1
+    },
+    "Coil_missing": {}
+  },
+  "total_predictions": 814,
+  "rows": {
+    "gt_rows": 704,
+    "false_positive_rows": 7
+  }
+}

@@ -22,17 +22,27 @@ data/labels_v2/val/*
 !data/labels_v2/train/*.txt
 !data/labels_v2/val/*.txt
 data_clean/
-data_clean_v2/
+data_clean_v*/
 data_clean_v2_*/
 *.cache
 
 # Model weights and packaged binaries (distribute via Release if needed)
 weights/
-submission/*.onnx
-submission/*.zip
+submission*/
 *.pt
 *.onnx
 *.engine
+*.zip
+
+# Local submission packages, generated datasets and archives
+备选_*/
+最后1次提交_*/
+最终提交_*/
+正式评测提交包_*/
+archive/*
+!archive/reports/
+external/
+.screenshots/
 
 # Training runs and large audit/review artifacts are ignored by default.
 # Curated scripts, reports and metric JSONs are explicitly whitelisted when committing.

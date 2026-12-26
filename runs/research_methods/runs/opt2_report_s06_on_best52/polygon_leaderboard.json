@@ -1,0 +1,122 @@
+[
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch6.pt",
+    "map50_95": 0.4966238564679506,
+    "map50": 0.7311500800375019,
+    "class_ap": [
+      1.0,
+      0.247277,
+      0.435915,
+      0.327402,
+      0.052658,
+      0.91649
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch6.npz",
+    "sha256": "5d98d8c2dc7afeea8a87780789baed5eb3c020e725f539e2d3b9b738794a6d78"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch5.pt",
+    "map50_95": 0.4961508922442606,
+    "map50": 0.7317333257823747,
+    "class_ap": [
+      1.0,
+      0.23801,
+      0.434486,
+      0.313273,
+      0.041204,
+      0.949933
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch5.npz",
+    "sha256": "8683af9d1bc51768ff5ac48fdc2c54674c205803bda31520d6b1861ccb0bc682"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch7.pt",
+    "map50_95": 0.49402203271259876,
+    "map50": 0.7312053040750605,
+    "class_ap": [
+      1.0,
+      0.247277,
+      0.43538,
+      0.333392,
+      0.05072,
+      0.897363
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch7.npz",
+    "sha256": "cf841964318fa36cadcc9bdb223e509f385ce48df0b854c07813c726dcb06bbf"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch1.pt",
+    "map50_95": 0.4922368294249137,
+    "map50": 0.7045490748482625,
+    "class_ap": [
+      1.0,
+      0.221515,
+      0.435814,
+      0.28469,
+      0.040275,
+      0.971127
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch1.npz",
+    "sha256": "760364db687771b980f20d23c9c28a5c02b2592500d1ad2341bf79a32f63c7d3"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch4.pt",
+    "map50_95": 0.4912590666485376,
+    "map50": 0.7284816345890874,
+    "class_ap": [
+      1.0,
+      0.232532,
+      0.410092,
+      0.301489,
+      0.037426,
+      0.966016
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch4.npz",
+    "sha256": "585318df2b854417d3854fbf610cb00109cec009566b2d03c91ce976a8714054"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch2.pt",
+    "map50_95": 0.49004438661227306,
+    "map50": 0.7181018009319878,
+    "class_ap": [
+      1.0,
+      0.20962,
+      0.387172,
+      0.308412,
+      0.052209,
+      0.982853
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch2.npz",
+    "sha256": "51ee009324307003fe624fac49c4e226372156f76cca0588250f689786662d39"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch3.pt",
+    "map50_95": 0.4884167744719328,
+    "map50": 0.730988307949053,
+    "class_ap": [
+      1.0,
+      0.225501,
+      0.451599,
+      0.340583,
+      0.019568,
+      0.893249
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch3.npz",
+    "sha256": "a94f404cc633796b65a4e20c24e48c2e45b11258964aec94c5106f6ff554ab2f"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch0.pt",
+    "map50_95": 0.45242173391810286,
+    "map50": 0.6906530258404943,
+    "class_ap": [
+      1.0,
+      0.217492,
+      0.329715,
+      0.217909,
+      0.015181,
+      0.934233
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/opt2_report_s06_on_best52_epoch0.npz",
+    "sha256": "27f180b33471f84e1c4208634788d1531a59ae6b1f6fd6b154ff57a43e4697ae"
+  }
+]

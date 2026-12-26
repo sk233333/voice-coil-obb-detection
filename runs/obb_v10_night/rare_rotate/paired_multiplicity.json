@@ -1,0 +1,83 @@
+{
+  "start": {
+    "single": {
+      "targets": 18,
+      "true_positives": 5,
+      "false_positives": 23,
+      "hit_images": [
+        "C1_2522.bmp.bmp",
+        "C1_2816.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2927.bmp.bmp",
+        "C1_2987.bmp.bmp"
+      ]
+    },
+    "multi": {
+      "targets": 8,
+      "true_positives": 0,
+      "false_positives": 4,
+      "hit_images": []
+    },
+    "negative": {
+      "targets": 0,
+      "true_positives": 0,
+      "false_positives": 3,
+      "hit_images": []
+    }
+  },
+  "control": {
+    "single": {
+      "targets": 18,
+      "true_positives": 6,
+      "false_positives": 20,
+      "hit_images": [
+        "C1_2522.bmp.bmp",
+        "C1_2737.bmp.bmp",
+        "C1_2816.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2927.bmp.bmp",
+        "C1_2987.bmp.bmp"
+      ]
+    },
+    "multi": {
+      "targets": 8,
+      "true_positives": 0,
+      "false_positives": 3,
+      "hit_images": []
+    },
+    "negative": {
+      "targets": 0,
+      "true_positives": 0,
+      "false_positives": 2,
+      "hit_images": []
+    }
+  },
+  "rotated": {
+    "single": {
+      "targets": 18,
+      "true_positives": 7,
+      "false_positives": 20,
+      "hit_images": [
+        "C1_2522.bmp.bmp",
+        "C1_2589.bmp.bmp",
+        "C1_2737.bmp.bmp",
+        "C1_2816.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2927.bmp.bmp",
+        "C1_2987.bmp.bmp"
+      ]
+    },
+    "multi": {
+      "targets": 8,
+      "true_positives": 0,
+      "false_positives": 5,
+      "hit_images": []
+    },
+    "negative": {
+      "targets": 0,
+      "true_positives": 0,
+      "false_positives": 1,
+      "hit_images": []
+    }
+  }
+}

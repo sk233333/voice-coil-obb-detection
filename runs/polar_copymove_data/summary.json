@@ -1,0 +1,14 @@
+{
+  "added_images": 48,
+  "added_cls4_boxes": 52,
+  "total_train_images": 694,
+  "train_class_counts": [
+    302,
+    24,
+    211,
+    260,
+    166,
+    25
+  ],
+  "yaml": "/home/wxx/my_project/bs1/runs/polar_copymove_data/data.yaml"
+}

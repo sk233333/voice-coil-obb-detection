@@ -1,0 +1,218 @@
+{
+  "conf": 0.05,
+  "rows": [
+    {
+      "cls": 0,
+      "iou": 0.5,
+      "targets": 11,
+      "both": 11,
+      "mirror_only": 0,
+      "s_only": 0,
+      "missed": 0,
+      "missed_images": []
+    },
+    {
+      "cls": 1,
+      "iou": 0.5,
+      "targets": 10,
+      "both": 7,
+      "mirror_only": 0,
+      "s_only": 0,
+      "missed": 3,
+      "missed_images": [
+        "C1_3878.bmp.bmp",
+        "C1_4781.bmp.bmp",
+        "C1_4791.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 2,
+      "iou": 0.5,
+      "targets": 35,
+      "both": 29,
+      "mirror_only": 0,
+      "s_only": 3,
+      "missed": 3,
+      "missed_images": [
+        "C1_2616.bmp.bmp",
+        "C1_2764.bmp.bmp",
+        "C1_4724.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 3,
+      "iou": 0.5,
+      "targets": 29,
+      "both": 18,
+      "mirror_only": 6,
+      "s_only": 3,
+      "missed": 2,
+      "missed_images": [
+        "C1_2601.bmp.bmp",
+        "C1_2739.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 4,
+      "iou": 0.5,
+      "targets": 26,
+      "both": 3,
+      "mirror_only": 2,
+      "s_only": 1,
+      "missed": 20,
+      "missed_images": [
+        "C1_2424.bmp.bmp",
+        "C1_2589.bmp.bmp",
+        "C1_2663.bmp.bmp",
+        "C1_2737.bmp.bmp",
+        "C1_2749.bmp.bmp",
+        "C1_2764.bmp.bmp",
+        "C1_2931.bmp.bmp",
+        "C1_2942.bmp.bmp",
+        "C1_2963.bmp.bmp",
+        "C1_3042.bmp.bmp",
+        "C1_3062.bmp.bmp",
+        "C1_3716.bmp.bmp",
+        "C1_3718.bmp.bmp",
+        "C1_3736.bmp.bmp",
+        "C1_3862.bmp.bmp",
+        "C1_4977.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 5,
+      "iou": 0.5,
+      "targets": 21,
+      "both": 20,
+      "mirror_only": 0,
+      "s_only": 1,
+      "missed": 0,
+      "missed_images": []
+    },
+    {
+      "cls": 0,
+      "iou": 0.75,
+      "targets": 11,
+      "both": 11,
+      "mirror_only": 0,
+      "s_only": 0,
+      "missed": 0,
+      "missed_images": []
+    },
+    {
+      "cls": 1,
+      "iou": 0.75,
+      "targets": 10,
+      "both": 1,
+      "mirror_only": 0,
+      "s_only": 0,
+      "missed": 9,
+      "missed_images": [
+        "C1_1217.bmp.bmp",
+        "C1_1777.bmp.bmp",
+        "C1_3873.bmp.bmp",
+        "C1_3878.bmp.bmp",
+        "C1_3881.bmp.bmp",
+        "C1_4775.bmp.bmp",
+        "C1_4777.bmp.bmp",
+        "C1_4781.bmp.bmp",
+        "C1_4791.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 2,
+      "iou": 0.75,
+      "targets": 35,
+      "both": 9,
+      "mirror_only": 10,
+      "s_only": 1,
+      "missed": 15,
+      "missed_images": [
+        "C1_2476.bmp.bmp",
+        "C1_2484.bmp.bmp",
+        "C1_2510.bmp.bmp",
+        "C1_2522.bmp.bmp",
+        "C1_2574.bmp.bmp",
+        "C1_2616.bmp.bmp",
+        "C1_2624.bmp.bmp",
+        "C1_2764.bmp.bmp",
+        "C1_2814.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2987.bmp.bmp",
+        "C1_3052.bmp.bmp",
+        "C1_3062.bmp.bmp",
+        "C1_3718.bmp.bmp",
+        "C1_4724.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 3,
+      "iou": 0.75,
+      "targets": 29,
+      "both": 7,
+      "mirror_only": 1,
+      "s_only": 3,
+      "missed": 18,
+      "missed_images": [
+        "C1_2431.bmp.bmp",
+        "C1_2601.bmp.bmp",
+        "C1_2717.bmp.bmp",
+        "C1_2739.bmp.bmp",
+        "C1_2762.bmp.bmp",
+        "C1_2763.bmp.bmp",
+        "C1_2864.bmp.bmp",
+        "C1_2870.bmp.bmp",
+        "C1_2871.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2883.bmp.bmp",
+        "C1_2907.bmp.bmp",
+        "C1_2911.bmp.bmp",
+        "C1_2928.bmp.bmp",
+        "C1_2942.bmp.bmp",
+        "C1_2963.bmp.bmp",
+        "C1_2990.bmp.bmp",
+        "C1_4724.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 4,
+      "iou": 0.75,
+      "targets": 26,
+      "both": 0,
+      "mirror_only": 1,
+      "s_only": 1,
+      "missed": 24,
+      "missed_images": [
+        "C1_2424.bmp.bmp",
+        "C1_2589.bmp.bmp",
+        "C1_2663.bmp.bmp",
+        "C1_2737.bmp.bmp",
+        "C1_2749.bmp.bmp",
+        "C1_2764.bmp.bmp",
+        "C1_2816.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2927.bmp.bmp",
+        "C1_2931.bmp.bmp",
+        "C1_2942.bmp.bmp",
+        "C1_2963.bmp.bmp",
+        "C1_3042.bmp.bmp",
+        "C1_3062.bmp.bmp",
+        "C1_3716.bmp.bmp",
+        "C1_3718.bmp.bmp",
+        "C1_3736.bmp.bmp",
+        "C1_3862.bmp.bmp",
+        "C1_4977.bmp.bmp"
+      ]
+    },
+    {
+      "cls": 5,
+      "iou": 0.75,
+      "targets": 21,
+      "both": 20,
+      "mirror_only": 0,
+      "s_only": 1,
+      "missed": 0,
+      "missed_images": []
+    }
+  ]
+}

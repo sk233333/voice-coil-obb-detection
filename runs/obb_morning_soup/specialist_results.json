@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "lin_s3a_0.12",
+  "kind": "lin",
+  "map": 0.5105543488843042,
+  "classes": [
+   1.0,
+   0.24183168316831685,
+   0.44716106269056033,
+   0.32634096926176137,
+   0.05496807575494391,
+   0.9930243024302431
+  ],
+  "weight": "/home/wxx/my_project/bs1/runs/obb_morning_soup/specialist_runs/lin_s3a_0.12.pt",
+  "sec": 157.1
+ },
+ {
+  "tag": "lin_s3a_0.35",
+  "kind": "lin",
+  "map": 0.5115586391497757,
+  "classes": [
+   1.0,
+   0.2427157001414427,
+   0.4415798646184446,
+   0.336718747707279,
+   0.05531322000124541,
+   0.9930243024302431
+  ],
+  "weight": "/home/wxx/my_project/bs1/runs/obb_morning_soup/specialist_runs/lin_s3a_0.35.pt",
+  "sec": 160.8
+ },
+ {
+  "tag": "lin_s3a_0.22",
+  "kind": "lin",
+  "map": 0.510875134422324,
+  "classes": [
+   1.0,
+   0.2427157001414427,
+   0.44234961071472273,
+   0.32674275998376484,
+   0.06041843326377103,
+   0.9930243024302431
+  ],
+  "weight": "/home/wxx/my_project/bs1/runs/obb_morning_soup/specialist_runs/lin_s3a_0.22.pt",
+  "sec": 174.1
+ }
+]

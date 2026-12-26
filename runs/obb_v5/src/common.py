@@ -23,7 +23,7 @@ for _key in ("YOLO_CONFIG_DIR", "MPLCONFIGDIR"):
     Path(os.environ[_key]).mkdir(parents=True, exist_ok=True)
 
 
-def pin_cores(count=4):
+def pin_cores(count=8):
     """Pin to a disjoint slice of the CPU affinity mask and set math threads."""
     available = sorted(os.sched_getaffinity(0))
     slice_ = [c for c in range(8, 8 + count) if c in available] or available[:count]
@@ -53,3 +53,13 @@ def read_label_file(path):
     for cls, quad in rows:
         assert cls in range(6) and len(quad) == 8, (path, cls, len(quad))
     return rows
+
+
+def poly_iou(a, b):
+    import cv2
+    import numpy as np
+    area_a = cv2.contourArea(a)
+    area_b = cv2.contourArea(b)
+    inter = max(0.0, float(cv2.intersectConvexConvex(a, b)[0]))
+    union = area_a + area_b - inter
+    return float(np.clip(inter / union, 0.0, 1.0)) if union > 0 else 0.0

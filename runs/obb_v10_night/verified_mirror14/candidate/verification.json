@@ -1,0 +1,82 @@
+{
+  "weights": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+  "weights_sha256": "57ddffd8f7c3994081cf08787da8551c70c2c7664c5c16b2e7af13624e4b5909",
+  "onnx_bytes": 10838869,
+  "onnx_sha256": "4959ca90915e69e2132b00601d8b1cc8e156c7d24ab2b808c37a374d650a22e8",
+  "ops_count": 356,
+  "op_types": [
+    "Add",
+    "Concat",
+    "Conv",
+    "Cos",
+    "Div",
+    "MatMul",
+    "MaxPool",
+    "Mul",
+    "Reshape",
+    "Resize",
+    "Sigmoid",
+    "Sin",
+    "Softmax",
+    "Split",
+    "Sub",
+    "Transpose"
+  ],
+  "raw_output_parity": {
+    "real_images": [
+      "C1_1217.bmp.bmp",
+      "C1_2586.bmp.bmp",
+      "C1_2737.bmp.bmp",
+      "C1_2840.bmp.bmp",
+      "C1_2963.bmp.bmp",
+      "C1_3458.bmp.bmp",
+      "C1_4775.bmp.bmp",
+      "C1_598.bmp.bmp"
+    ],
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "max_abs_box_px": 0.000579833984375,
+    "max_abs_class_score": 2.5779008865356445e-06,
+    "max_abs_angle_rad": 3.933906555175781e-06,
+    "tolerances": {
+      "box_px": 0.02,
+      "score": 0.0001,
+      "angle_rad": 0.0001
+    }
+  },
+  "validation": {
+    "polygon_mAP50": 0.7289731623585746,
+    "polygon_mAP50_95": 0.5139745925942942,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 1.0
+      },
+      "Coil_displacement": {
+        "AP50": 0.6521923620933522,
+        "AP50_95": 0.2574398868458274
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.8026942117288652,
+        "AP50_95": 0.4611815321600072
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.8046195384716155,
+        "AP50_95": 0.33176371418613604
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.1165830868801166,
+        "AP50_95": 0.040438119943551704
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9930243024302431
+      }
+    }
+  },
+  "dataset_sha256": "bebc8b15153f94ce9d33c7ca8783de4b0632b0305572ab09fbe9a3245fb11500"
+}

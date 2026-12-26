@@ -1,0 +1,13 @@
+{
+  "start": "weights/yolo11n-obb-6c.pt",
+  "data_yaml": "data_clean_v3.yaml",
+  "train_list": "data_clean_v3/train_no_dark.txt",
+  "seed": 83,
+  "epochs": 6,
+  "lr0": 0.001,
+  "freeze": 10,
+  "batch": 8,
+  "threads": 14,
+  "train_seconds": 564.4,
+  "eval_labels": "/home/wxx/my_project/bs1/data/labels_v3/val"
+}

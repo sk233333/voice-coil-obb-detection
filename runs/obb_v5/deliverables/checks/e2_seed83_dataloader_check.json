@@ -1,0 +1,109 @@
+{
+  "dataset": "runs/obb_v5/datasets/e2_seed83",
+  "labels": "runs/obb_v5/labels_v5/train",
+  "list": "runs/obb_v5/lists/e2_seed83.csv",
+  "list_len": 211,
+  "sorted_order_matches_list": true,
+  "image_shape": [
+    8,
+    3,
+    640,
+    640
+  ],
+  "batch_keys": [
+    "batch_idx",
+    "bboxes",
+    "cls",
+    "im_file",
+    "img",
+    "ori_shape",
+    "resized_shape"
+  ],
+  "dataset_class_image_counts": {
+    "Normal_Coil": 51,
+    "Coil_displacement": 6,
+    "Left_Pad_Stray_Copper": 52,
+    "Right_Pad_Stray_Copper": 89,
+    "Coil_Stray_Copper": 23,
+    "Coil_missing": 25
+  },
+  "dataset_class_box_counts": {
+    "Normal_Coil": 51,
+    "Coil_displacement": 6,
+    "Left_Pad_Stray_Copper": 53,
+    "Right_Pad_Stray_Copper": 89,
+    "Coil_Stray_Copper": 24,
+    "Coil_missing": 25
+  },
+  "class4_images_in_list": 23,
+  "class4_quota_ok": true,
+  "invalid_boxes": 0,
+  "batch_images": [
+    {
+      "image": "C1_4257.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        2
+      ]
+    },
+    {
+      "image": "C1_3720.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        0
+      ]
+    },
+    {
+      "image": "C1_4916.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        4
+      ]
+    },
+    {
+      "image": "C1_171.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        5
+      ]
+    },
+    {
+      "image": "C1_737.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        3
+      ]
+    },
+    {
+      "image": "C1_4921.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        3
+      ]
+    },
+    {
+      "image": "C1_3470.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        0
+      ]
+    },
+    {
+      "image": "C1_4067.bmp.bmp",
+      "boxes": 1,
+      "classes": [
+        3
+      ]
+    }
+  ],
+  "batch_class_counts": {
+    "Normal_Coil": 2,
+    "Coil_displacement": 0,
+    "Left_Pad_Stray_Copper": 1,
+    "Right_Pad_Stray_Copper": 3,
+    "Coil_Stray_Copper": 1,
+    "Coil_missing": 1
+  },
+  "batch_total_boxes": 8,
+  "ok": true
+}

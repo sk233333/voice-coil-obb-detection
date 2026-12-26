@@ -1,0 +1,44 @@
+{
+  "args": {
+    "weights": "runs/obb_morning_soup/u6_r2_best.pt",
+    "data": "runs/polar_copymove_data/data.yaml",
+    "epochs": 8,
+    "lr": 3e-05,
+    "batch": 8,
+    "workers": 4,
+    "device": "0",
+    "seed": 301,
+    "kld_alpha": 0.25,
+    "angle_gain": 0.2,
+    "neg_cls_weight": "1,0.6,1,1,0.5,1",
+    "scale": 0.06,
+    "translate": 0.02,
+    "name": "kd_n2_s18",
+    "labels_dir": "runs/obb_v8_probes/data/labels/val",
+    "no_eval": false,
+    "eval_device": "0",
+    "teachers": "runs/obb_morning_soup/u6_r2_best.pt,runs/obb_v10_night/refine_s_transfer_18/weights/epoch0.pt",
+    "kd_temp": 10.0,
+    "kd_gain": 1.0,
+    "plain_loss": true
+  },
+  "loss_cfg": {
+    "kld_alpha": 0.25,
+    "angle_gain": 0.2,
+    "neg_cls_weight": [
+      1.0,
+      0.6,
+      1.0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "teachers": [
+      "runs/obb_morning_soup/u6_r2_best.pt",
+      "runs/obb_v10_night/refine_s_transfer_18/weights/epoch0.pt"
+    ],
+    "kd_temp": 10.0,
+    "kd_gain": 1.0,
+    "plain_loss": true
+  }
+}

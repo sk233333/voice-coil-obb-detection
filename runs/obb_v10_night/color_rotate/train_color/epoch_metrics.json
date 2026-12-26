@@ -1,0 +1,209 @@
+{
+  "epochs": {
+    "epoch0": {
+      "all_mAP50": 0.7281536134786717,
+      "all_mAP50_95": 0.5089868669168776,
+      "no_template83_mAP50": 0.7155167201959509,
+      "no_template83_mAP50_95": 0.49418767690578963,
+      "classes_all": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.6521923620933522,
+          "AP50_95": 0.2696511079679396
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.8232174057741909,
+          "AP50_95": 0.4379624938117808
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.7511597313577513,
+          "AP50_95": 0.30695889331729076
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.14460240666923835,
+          "AP50_95": 0.051049876521265566
+        },
+        "Coil_missing": {
+          "AP50": 0.9977497749774977,
+          "AP50_95": 0.9882988298829882
+        }
+      },
+      "classes_no_template83": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.6521923620933522,
+          "AP50_95": 0.2696511079679396
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.7169528927682682,
+          "AP50_95": 0.3402751584951643
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.7644507307873647,
+          "AP50_95": 0.30949375294672327
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.1623331898407232,
+          "AP50_95": 0.059850313594925805
+        },
+        "Coil_missing": {
+          "AP50": 0.997171145685997,
+          "AP50_95": 0.9858557284299858
+        }
+      },
+      "recall_conf005_iou05": {
+        "Normal_Coil": "11/11",
+        "Coil_displacement": "7/10",
+        "Left_Pad_Stray_Copper": "30/35",
+        "Right_Pad_Stray_Copper": "24/29",
+        "Coil_Stray_Copper": "7/26",
+        "Coil_missing": "20/21"
+      },
+      "weight_sha256": "597ed1913f45f934007f9ae732affe3d153a60bb4870c85e518b297b7be03500"
+    },
+    "epoch1": {
+      "all_mAP50": 0.7318354533129354,
+      "all_mAP50_95": 0.5077640049237929,
+      "no_template83_mAP50": 0.718532460434068,
+      "no_template83_mAP50_95": 0.49011871941614077,
+      "classes_all": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.6521923620933522,
+          "AP50_95": 0.25805280528052804
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.8196212478390695,
+          "AP50_95": 0.44026404724137275
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.7524392439243927,
+          "AP50_95": 0.3033959703662674
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.16901009104330073,
+          "AP50_95": 0.05657237677160078
+        },
+        "Coil_missing": {
+          "AP50": 0.9977497749774977,
+          "AP50_95": 0.9882988298829882
+        }
+      },
+      "classes_no_template83": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.6521923620933522,
+          "AP50_95": 0.25805280528052804
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.7083252442891348,
+          "AP50_95": 0.3254698579101608
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.765813910583605,
+          "AP50_95": 0.30585337708049215
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.18769209995231936,
+          "AP50_95": 0.06548054779567865
+        },
+        "Coil_missing": {
+          "AP50": 0.997171145685997,
+          "AP50_95": 0.9858557284299858
+        }
+      },
+      "recall_conf005_iou05": {
+        "Normal_Coil": "11/11",
+        "Coil_displacement": "7/10",
+        "Left_Pad_Stray_Copper": "30/35",
+        "Right_Pad_Stray_Copper": "24/29",
+        "Coil_Stray_Copper": "7/26",
+        "Coil_missing": "20/21"
+      },
+      "weight_sha256": "e4997a404681f5e1f600f7d5d7e538bbeab50b06f9a415663cbe21f7bbe58bcc"
+    },
+    "last": {
+      "all_mAP50": 0.7318354533129354,
+      "all_mAP50_95": 0.5077640049237929,
+      "no_template83_mAP50": 0.718532460434068,
+      "no_template83_mAP50_95": 0.49011871941614077,
+      "classes_all": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.6521923620933522,
+          "AP50_95": 0.25805280528052804
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.8196212478390695,
+          "AP50_95": 0.44026404724137275
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.7524392439243927,
+          "AP50_95": 0.3033959703662674
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.16901009104330073,
+          "AP50_95": 0.05657237677160078
+        },
+        "Coil_missing": {
+          "AP50": 0.9977497749774977,
+          "AP50_95": 0.9882988298829882
+        }
+      },
+      "classes_no_template83": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.6521923620933522,
+          "AP50_95": 0.25805280528052804
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.7083252442891348,
+          "AP50_95": 0.3254698579101608
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.765813910583605,
+          "AP50_95": 0.30585337708049215
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.18769209995231936,
+          "AP50_95": 0.06548054779567865
+        },
+        "Coil_missing": {
+          "AP50": 0.997171145685997,
+          "AP50_95": 0.9858557284299858
+        }
+      },
+      "recall_conf005_iou05": {
+        "Normal_Coil": "11/11",
+        "Coil_displacement": "7/10",
+        "Left_Pad_Stray_Copper": "30/35",
+        "Right_Pad_Stray_Copper": "24/29",
+        "Coil_Stray_Copper": "7/26",
+        "Coil_missing": "20/21"
+      },
+      "weight_sha256": "38220da21f8c2d177920466502c7372376842466996fe1e6bf062d0ea64d2204"
+    }
+  },
+  "template_images": 17,
+  "eval_labels": "runs/obb_v8_probes/data/labels/val",
+  "selected_by_no_template83": "epoch0",
+  "selected_by_all": "epoch0"
+}

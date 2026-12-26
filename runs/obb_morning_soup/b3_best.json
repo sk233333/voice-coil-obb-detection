@@ -1,0 +1,40 @@
+{
+ "key": "a573157ee36043bf",
+ "tag": "coord_s1_+0.04",
+ "map": 0.520551251265348,
+ "map50": 0.7258616331748559,
+ "classes": [
+  1.0,
+  0.2748019801980198,
+  0.4770662792763418,
+  0.3381964450729428,
+  0.04494397316179495,
+  0.9882988298829882
+ ],
+ "tp4": 7,
+ "fp4": 33,
+ "combo": [
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+   0.28545
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+   0.215
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+   0.16652
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/last.pt",
+   0.16652
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+   0.16652
+  ]
+ ],
+ "npz": "/tmp/soup_search_work/ug_a573157ee36043bf.npz",
+ "sec": 14.93
+}

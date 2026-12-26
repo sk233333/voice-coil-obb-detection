@@ -1,0 +1,254 @@
+{
+  "seed": 84,
+  "labels_v2_sha256": "2b57440ba681610415ba97ff15ac94a19aebc8669b6092f75490bc889af4be90",
+  "labels_v5_sha256": "5eaf00913443671c116594053df0599b3a78b79cc67fba13ad111cf966243989",
+  "priority": [
+    1,
+    4,
+    5,
+    2,
+    3,
+    0
+  ],
+  "quotas": {
+    "0": 51,
+    "1": 6,
+    "2": 49,
+    "3": 58,
+    "4": 23,
+    "5": 25
+  },
+  "total_positions_per_epoch": 211,
+  "e2_selection_meta": {
+    "groups": {
+      "2": {
+        "group_size": 154,
+        "quota": 49,
+        "selected": 49,
+        "hard": 20,
+        "random": 29,
+        "random_cap_relaxed": 0,
+        "unique_templates": 48,
+        "templates_over_2": {}
+      },
+      "3": {
+        "group_size": 94,
+        "quota": 58,
+        "selected": 58,
+        "hard": 23,
+        "random": 35,
+        "random_cap_relaxed": 0,
+        "unique_templates": 56,
+        "templates_over_2": {}
+      }
+    },
+    "template_cap_relaxed": 0
+  },
+  "lists": [
+    {
+      "name": "e0",
+      "images": 211,
+      "image_order_first10": [
+        "C1_102.bmp.bmp",
+        "C1_115.bmp.bmp",
+        "C1_147.bmp.bmp",
+        "C1_1665.bmp.bmp",
+        "C1_171.bmp.bmp",
+        "C1_1713.bmp.bmp",
+        "C1_193.bmp.bmp",
+        "C1_221.bmp.bmp",
+        "C1_225.bmp.bmp",
+        "C1_23.bmp.bmp"
+      ],
+      "selection_counts": {
+        "rare": 53,
+        "hard": 63,
+        "random": 95
+      },
+      "group_counts": {
+        "0": 51,
+        "1": 6,
+        "2": 49,
+        "3": 58,
+        "4": 22,
+        "5": 25
+      },
+      "class_image_counts": {
+        "Normal_Coil": 51,
+        "Coil_displacement": 6,
+        "Left_Pad_Stray_Copper": 52,
+        "Right_Pad_Stray_Copper": 95,
+        "Coil_Stray_Copper": 23,
+        "Coil_missing": 25
+      },
+      "class_box_counts": {
+        "Normal_Coil": 51,
+        "Coil_displacement": 6,
+        "Left_Pad_Stray_Copper": 52,
+        "Right_Pad_Stray_Copper": 95,
+        "Coil_Stray_Copper": 24,
+        "Coil_missing": 25
+      },
+      "class4_images_total": 23,
+      "class4_images_included": 23,
+      "all_class4_included": true,
+      "template_repeats": {
+        "2": {
+          "unique": 51,
+          "max_repeat": 2,
+          "templates_over_2": 0
+        },
+        "3": {
+          "unique": 94,
+          "max_repeat": 2,
+          "templates_over_2": 0
+        },
+        "4": {
+          "unique": 23,
+          "max_repeat": 1,
+          "templates_over_2": 0
+        }
+      }
+    },
+    {
+      "name": "e1",
+      "images": 211,
+      "image_order_first10": [
+        "C1_102.bmp.bmp",
+        "C1_115.bmp.bmp",
+        "C1_147.bmp.bmp",
+        "C1_1665.bmp.bmp",
+        "C1_171.bmp.bmp",
+        "C1_1713.bmp.bmp",
+        "C1_193.bmp.bmp",
+        "C1_221.bmp.bmp",
+        "C1_225.bmp.bmp",
+        "C1_23.bmp.bmp"
+      ],
+      "selection_counts": {
+        "rare": 53,
+        "hard": 63,
+        "random": 95
+      },
+      "group_counts": {
+        "0": 51,
+        "1": 6,
+        "2": 49,
+        "3": 58,
+        "4": 22,
+        "5": 25
+      },
+      "class_image_counts": {
+        "Normal_Coil": 51,
+        "Coil_displacement": 6,
+        "Left_Pad_Stray_Copper": 52,
+        "Right_Pad_Stray_Copper": 95,
+        "Coil_Stray_Copper": 23,
+        "Coil_missing": 25
+      },
+      "class_box_counts": {
+        "Normal_Coil": 51,
+        "Coil_displacement": 6,
+        "Left_Pad_Stray_Copper": 52,
+        "Right_Pad_Stray_Copper": 95,
+        "Coil_Stray_Copper": 24,
+        "Coil_missing": 25
+      },
+      "class4_images_total": 23,
+      "class4_images_included": 23,
+      "all_class4_included": true,
+      "template_repeats": {
+        "2": {
+          "unique": 51,
+          "max_repeat": 2,
+          "templates_over_2": 0
+        },
+        "3": {
+          "unique": 94,
+          "max_repeat": 2,
+          "templates_over_2": 0
+        },
+        "4": {
+          "unique": 23,
+          "max_repeat": 1,
+          "templates_over_2": 0
+        }
+      }
+    },
+    {
+      "name": "e2",
+      "images": 211,
+      "image_order_first10": [
+        "C1_102.bmp.bmp",
+        "C1_115.bmp.bmp",
+        "C1_147.bmp.bmp",
+        "C1_1665.bmp.bmp",
+        "C1_171.bmp.bmp",
+        "C1_1713.bmp.bmp",
+        "C1_18.bmp.bmp",
+        "C1_221.bmp.bmp",
+        "C1_223.bmp.bmp",
+        "C1_23.bmp.bmp"
+      ],
+      "selection_counts": {
+        "rare": 53,
+        "hard": 63,
+        "random": 95
+      },
+      "group_counts": {
+        "0": 51,
+        "1": 6,
+        "2": 49,
+        "3": 58,
+        "4": 22,
+        "5": 25
+      },
+      "class_image_counts": {
+        "Normal_Coil": 51,
+        "Coil_displacement": 6,
+        "Left_Pad_Stray_Copper": 52,
+        "Right_Pad_Stray_Copper": 88,
+        "Coil_Stray_Copper": 23,
+        "Coil_missing": 25
+      },
+      "class_box_counts": {
+        "Normal_Coil": 51,
+        "Coil_displacement": 6,
+        "Left_Pad_Stray_Copper": 53,
+        "Right_Pad_Stray_Copper": 88,
+        "Coil_Stray_Copper": 24,
+        "Coil_missing": 25
+      },
+      "class4_images_total": 23,
+      "class4_images_included": 23,
+      "all_class4_included": true,
+      "template_repeats": {
+        "2": {
+          "unique": 51,
+          "max_repeat": 2,
+          "templates_over_2": 0
+        },
+        "3": {
+          "unique": 86,
+          "max_repeat": 2,
+          "templates_over_2": 0
+        },
+        "4": {
+          "unique": 23,
+          "max_repeat": 1,
+          "templates_over_2": 0
+        }
+      }
+    }
+  ],
+  "overlap": {
+    "e0_e1": 211,
+    "e0_e2": 163,
+    "e1_e2": 163
+  },
+  "list_sha256": {
+    "e0_seed84": "a7f3f264c6852249e0b4cd0e30be15525450facd82c303d398526533ee7401c2",
+    "e1_seed84": "a7f3f264c6852249e0b4cd0e30be15525450facd82c303d398526533ee7401c2",
+    "e2_seed84": "4de28fb00d5be0a41ea5f17ba243b5c99ddccca0086f1f5e86c37489e6ebcc30"
+  }
+}

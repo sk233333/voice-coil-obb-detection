@@ -1,0 +1,38 @@
+{
+  "plC_s4": {
+    "map50_95": 0.49495531641353996,
+    "class_ap": [
+      1.0,
+      0.195545,
+      0.448169,
+      0.329547,
+      0.045976,
+      0.950495
+    ],
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/plC_top4_soup.pt"
+  },
+  "plC_u6half": {
+    "map50_95": 0.5163745833955188,
+    "class_ap": [
+      1.0,
+      0.246535,
+      0.466773,
+      0.35071,
+      0.045931,
+      0.988299
+    ],
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/plC_best_u6half.pt"
+  },
+  "plC_s4u6": {
+    "map50_95": 0.5168124885849932,
+    "class_ap": [
+      1.0,
+      0.246535,
+      0.469172,
+      0.350986,
+      0.045883,
+      0.988299
+    ],
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/plC_top4_u6_4_4.pt"
+  }
+}

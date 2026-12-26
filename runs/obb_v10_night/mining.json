@@ -1,0 +1,4402 @@
+{
+ "hard": [
+  {
+   "name": "C1_44.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.41099734352114875,
+   "fp_score": 0.36105814576148987,
+   "normal": false
+  },
+  {
+   "name": "C1_4821.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.47050463491660244,
+   "fp_score": 0.3856514096260071,
+   "normal": false
+  },
+  {
+   "name": "C1_4693.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.47123695897058626,
+   "fp_score": 0.5250694155693054,
+   "normal": false
+  },
+  {
+   "name": "C1_4537.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5186611788599903,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3466.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5193267067799668,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4999.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5384178913041153,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4535.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5472511640020759,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4983.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5513727234977321,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_18.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5689684235165673,
+   "fp_score": 0.20981952548027039,
+   "normal": false
+  },
+  {
+   "name": "C1_223.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5699416276020763,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_316.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.6642728584526746,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4916.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.6691575844148304,
+   "fp_score": 0.0,
+   "normal": false
+  }
+ ],
+ "fp": [
+  {
+   "name": "C1_3628.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.5535163879394531,
+   "normal": true
+  },
+  {
+   "name": "C1_4469.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.45572394132614136,
+   "normal": false
+  },
+  {
+   "name": "C1_4411.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.4152638912200928,
+   "normal": false
+  },
+  {
+   "name": "C1_4783.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.3910020887851715,
+   "normal": false
+  },
+  {
+   "name": "C1_4368.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.3073136508464813,
+   "normal": false
+  },
+  {
+   "name": "C1_3693.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.2375982105731964,
+   "normal": false
+  },
+  {
+   "name": "C1_3508.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.1746317446231842,
+   "normal": true
+  },
+  {
+   "name": "C1_261.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.17134664952754974,
+   "normal": false
+  },
+  {
+   "name": "C1_4671.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.15931682288646698,
+   "normal": false
+  },
+  {
+   "name": "C1_4619.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.15517958998680115,
+   "normal": false
+  },
+  {
+   "name": "C1_4793.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.09904912859201431,
+   "normal": false
+  },
+  {
+   "name": "C1_4765.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.09080549329519272,
+   "normal": false
+  }
+ ],
+ "removed": [
+  "C1_3454.bmp.bmp",
+  "C1_3455.bmp.bmp",
+  "C1_3496.bmp.bmp",
+  "C1_3521.bmp.bmp",
+  "C1_3526.bmp.bmp",
+  "C1_3536.bmp.bmp",
+  "C1_3538.bmp.bmp",
+  "C1_3550.bmp.bmp",
+  "C1_3564.bmp.bmp",
+  "C1_3567.bmp.bmp",
+  "C1_3573.bmp.bmp",
+  "C1_3575.bmp.bmp",
+  "C1_3576.bmp.bmp",
+  "C1_3592.bmp.bmp",
+  "C1_3606.bmp.bmp",
+  "C1_3616.bmp.bmp",
+  "C1_3633.bmp.bmp",
+  "C1_3641.bmp.bmp",
+  "C1_3642.bmp.bmp",
+  "C1_3674.bmp.bmp",
+  "C1_3719.bmp.bmp",
+  "C1_3735.bmp.bmp",
+  "C1_3752.bmp.bmp",
+  "C1_3766.bmp.bmp"
+ ],
+ "rows": [
+  {
+   "name": "C1_102.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.953873264974615,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_115.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_147.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_1665.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_1683.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_171.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_1713.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_18.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5689684235165673,
+   "fp_score": 0.20981952548027039,
+   "normal": false
+  },
+  {
+   "name": "C1_193.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.9078695118017588,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_221.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.9277734556387883,
+   "fp_score": 0.2431480586528778,
+   "normal": false
+  },
+  {
+   "name": "C1_223.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5699416276020763,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_225.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.8805200845122033,
+   "fp_score": 0.08992668986320496,
+   "normal": false
+  },
+  {
+   "name": "C1_23.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_231.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_243.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_261.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.17134664952754974,
+   "normal": false
+  },
+  {
+   "name": "C1_278.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_31.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_315.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_316.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.6642728584526746,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3441.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3442.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3443.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3444.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3445.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3446.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3447.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3448.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3449.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3450.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3451.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3452.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3453.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3454.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3455.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3456.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3457.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3458.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3459.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3460.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3461.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3462.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3463.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3464.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3465.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3466.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5193267067799668,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3467.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3468.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3470.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3471.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3472.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3473.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3474.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3476.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3477.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3478.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3479.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3480.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3481.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3482.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3483.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3484.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3485.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3486.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3487.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3488.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3489.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3490.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3491.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3492.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3493.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3494.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3495.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3496.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3497.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3498.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3499.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_35.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.6992999402720957,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3500.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3501.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3502.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3503.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3504.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3505.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3506.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3507.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3508.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.1746317446231842,
+   "normal": true
+  },
+  {
+   "name": "C1_3509.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3510.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3511.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3512.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3513.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3514.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3515.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3516.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3517.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3518.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3519.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3520.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3521.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3522.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3523.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3524.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3525.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3526.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3527.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3528.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3529.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3530.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3531.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3532.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3533.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3534.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3536.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3537.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3538.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3539.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3540.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3541.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3542.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3543.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3544.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3545.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3546.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3547.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3548.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3549.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3550.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3551.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3552.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3553.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3554.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3555.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3556.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3557.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3558.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3559.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3560.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3561.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3562.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3563.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3564.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3565.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3566.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3567.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3568.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3569.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3570.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3571.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3572.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3573.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3574.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3575.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3576.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3577.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3578.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3579.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3580.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3581.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3582.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3583.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3584.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3585.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3586.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3587.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3588.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3589.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3590.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3591.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3592.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3593.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3594.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.7779433970731335,
+   "fp_score": 0.30289557576179504,
+   "normal": false
+  },
+  {
+   "name": "C1_3595.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3596.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3597.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3598.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3599.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3600.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3601.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3602.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3603.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3604.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3605.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3606.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3607.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3608.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3609.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3610.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3611.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3612.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3613.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3614.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3615.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3616.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3617.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3618.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3619.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3620.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3621.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3622.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3623.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3624.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3625.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3626.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3627.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3628.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.5535163879394531,
+   "normal": true
+  },
+  {
+   "name": "C1_3629.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3630.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3631.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3632.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3633.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3634.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3635.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3636.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3637.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3638.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3640.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3641.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3642.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3643.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3644.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3645.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3646.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3647.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3648.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3649.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3650.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3651.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3652.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3653.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3654.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3655.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3656.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3657.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3658.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3659.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3660.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3661.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3663.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3664.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3665.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3666.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3667.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3668.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3669.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3670.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3671.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3672.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3673.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3674.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3675.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3676.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3677.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3678.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3679.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3680.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3681.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3682.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3683.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3684.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3685.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3686.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3687.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3688.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3689.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3692.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3693.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.2375982105731964,
+   "normal": false
+  },
+  {
+   "name": "C1_3694.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3695.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3696.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3697.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3698.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3699.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_37.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3700.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3701.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3702.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3703.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3704.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3705.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3706.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3707.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3708.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3709.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3710.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3711.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3712.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3713.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3714.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3715.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3716.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3717.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3718.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3719.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3720.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3721.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3722.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3723.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3724.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3725.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3726.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3727.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3728.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3729.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3730.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3731.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3732.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3733.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3734.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3735.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3736.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3737.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3738.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3739.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3740.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3741.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3742.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3743.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3744.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3745.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3747.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3748.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3749.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3750.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3751.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3752.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3753.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3754.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3755.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3756.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3757.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3758.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3759.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3760.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3761.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3762.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3763.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3764.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3765.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3766.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3767.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3768.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3769.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3770.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3771.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3772.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3773.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3775.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3776.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3777.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3780.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3781.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3782.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3783.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3784.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_3787.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3804.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3807.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3827.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3828.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3831.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3837.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3843.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3849.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3851.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3871.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3892.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3907.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3910.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3913.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3919.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3926.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3945.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3955.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3957.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3962.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3992.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_3993.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4015.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4018.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4021.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4025.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4033.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4040.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4051.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4067.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4075.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4085.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4087.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4089.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4099.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4135.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4139.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4152.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_4159.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4167.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4183.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4185.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4187.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4195.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4197.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4199.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4201.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4203.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4215.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4217.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4227.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4233.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4240.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4247.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4249.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4251.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4257.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4265.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4267.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4275.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4279.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4289.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4313.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4326.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4327.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4328.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4329.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4330.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4331.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4332.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4333.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4334.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4335.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4336.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4337.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4338.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4339.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4340.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4341.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4342.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4343.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4345.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4350.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4351.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4352.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4353.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4354.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4355.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4358.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4359.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4360.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4361.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4368.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.3073136508464813,
+   "normal": false
+  },
+  {
+   "name": "C1_4373.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.7903239021542172,
+   "fp_score": 0.21553562581539154,
+   "normal": false
+  },
+  {
+   "name": "C1_4379.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4387.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_4393.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4394.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.6971149411995421,
+   "fp_score": 0.09054918587207794,
+   "normal": false
+  },
+  {
+   "name": "C1_4395.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4397.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4398.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4399.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_44.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.41099734352114875,
+   "fp_score": 0.36105814576148987,
+   "normal": false
+  },
+  {
+   "name": "C1_4400.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4401.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4402.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4403.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4404.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4405.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4406.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4407.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4408.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4409.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4410.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4411.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.4152638912200928,
+   "normal": false
+  },
+  {
+   "name": "C1_4412.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4413.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4414.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4415.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4416.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4417.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4418.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4419.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4420.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4421.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4422.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4423.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4424.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4425.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4426.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4427.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4428.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4429.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4430.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4431.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4432.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4433.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4434.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4438.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4440.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4446.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4448.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4449.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4452.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4466.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4469.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.45572394132614136,
+   "normal": false
+  },
+  {
+   "name": "C1_4470.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4475.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4487.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4491.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4492.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4498.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4504.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4520.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4531.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4535.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5472511640020759,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4537.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5186611788599903,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4539.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4541.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4544.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.8316877629719462,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4545.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4583.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.7584978392842604,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4588.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.8766102451935355,
+   "fp_score": 0.3100726008415222,
+   "normal": false
+  },
+  {
+   "name": "C1_4589.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4595.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4601.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4619.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.15517958998680115,
+   "normal": false
+  },
+  {
+   "name": "C1_4621.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4643.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4645.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4651.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4659.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4671.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.15931682288646698,
+   "normal": false
+  },
+  {
+   "name": "C1_4677.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4685.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.7976393173817368,
+   "fp_score": 0.16964037716388702,
+   "normal": false
+  },
+  {
+   "name": "C1_4693.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.47123695897058626,
+   "fp_score": 0.5250694155693054,
+   "normal": false
+  },
+  {
+   "name": "C1_4737.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4745.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4753.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4765.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.09080549329519272,
+   "normal": false
+  },
+  {
+   "name": "C1_4783.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.3910020887851715,
+   "normal": false
+  },
+  {
+   "name": "C1_4793.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.09904912859201431,
+   "normal": false
+  },
+  {
+   "name": "C1_4795.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4821.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.47050463491660244,
+   "fp_score": 0.3856514096260071,
+   "normal": false
+  },
+  {
+   "name": "C1_4825.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4849.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4869.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4879.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.7083568674560664,
+   "fp_score": 0.060506671667099,
+   "normal": false
+  },
+  {
+   "name": "C1_4893.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.8798546862225295,
+   "fp_score": 0.4243127405643463,
+   "normal": false
+  },
+  {
+   "name": "C1_4916.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.6691575844148304,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4921.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4941.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4943.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4945.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4983.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5513727234977321,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4987.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_4999.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.5384178913041153,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_50.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.751501352634687,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_681.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_685.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_689.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_691.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_705.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_709.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_71.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_723.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_731.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_737.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_753.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_755.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_757.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_773.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": true
+  },
+  {
+   "name": "C1_781.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_799.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_803.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_805.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_809.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_815.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_827.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_831.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_833.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_837.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_841.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_845.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_847.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_849.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_851.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_855.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_861.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_865.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_867.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_869.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_871.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_873.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_881.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_883.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_889.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_89.bmp.bmp",
+   "has4": true,
+   "min_iou": 0.7320035958672968,
+   "fp_score": 0.28716713190078735,
+   "normal": false
+  },
+  {
+   "name": "C1_893.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_915.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_921.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_925.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_927.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  },
+  {
+   "name": "C1_931.bmp.bmp",
+   "has4": false,
+   "min_iou": 1.0,
+   "fp_score": 0.0,
+   "normal": false
+  }
+ ]
+}

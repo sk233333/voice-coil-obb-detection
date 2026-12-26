@@ -1,0 +1,122 @@
+[
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch7.pt",
+    "map50_95": 0.5144065056671041,
+    "map50": 0.7178700101633485,
+    "class_ap": [
+      1.0,
+      0.258058,
+      0.476917,
+      0.373262,
+      0.039733,
+      0.93847
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch7.npz",
+    "sha256": "eb044b83b5d337ae49d83e810819e9a8d1c47b868eac7034e8892a2fadfa71eb"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch6.pt",
+    "map50_95": 0.5139633294949267,
+    "map50": 0.7189839663205592,
+    "class_ap": [
+      1.0,
+      0.258058,
+      0.472875,
+      0.362387,
+      0.042322,
+      0.948138
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch6.npz",
+    "sha256": "2c92a2dbb584fe32bcd1889cec95f2119431f4342eb08c2d74345aafaef91c73"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch5.pt",
+    "map50_95": 0.510265744264689,
+    "map50": 0.7465443600078644,
+    "class_ap": [
+      1.0,
+      0.271212,
+      0.464343,
+      0.350201,
+      0.027701,
+      0.948138
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch5.npz",
+    "sha256": "488f14ad821203c7695bc237627a66c3fa200c18016970b85b6f6fd76c464fa1"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch4.pt",
+    "map50_95": 0.5049737665827577,
+    "map50": 0.7192202298274183,
+    "class_ap": [
+      1.0,
+      0.255233,
+      0.438655,
+      0.34389,
+      0.043927,
+      0.948138
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch4.npz",
+    "sha256": "1b288ba9af833bb43833d8e34b7cfbf9cd02d8b53818b18faef0e385ecbc9402"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch1.pt",
+    "map50_95": 0.4962170023547688,
+    "map50": 0.7159561552154674,
+    "class_ap": [
+      1.0,
+      0.268152,
+      0.403278,
+      0.33141,
+      0.026324,
+      0.948138
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch1.npz",
+    "sha256": "b2661ef293933fa09050ba2a0754b736937b15c1ee84d99d295e53f09948d958"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch3.pt",
+    "map50_95": 0.4923122699675656,
+    "map50": 0.7104695008910826,
+    "class_ap": [
+      1.0,
+      0.24769,
+      0.432628,
+      0.325018,
+      0.035163,
+      0.913375
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch3.npz",
+    "sha256": "6b06bddcda909e44d6d3ffcf9567357b044005912cfb7e37558f0c51c7dd9659"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch2.pt",
+    "map50_95": 0.4893397869926247,
+    "map50": 0.7156487964864481,
+    "class_ap": [
+      1.0,
+      0.267085,
+      0.42096,
+      0.315923,
+      0.025576,
+      0.906495
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch2.npz",
+    "sha256": "4bf37e2a64279b6b4f25e7ddb3965635a894bf94a55e395f365b1564fb4102f3"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/weights/epoch0.pt",
+    "map50_95": 0.4648243713996803,
+    "map50": 0.6698591541308998,
+    "class_ap": [
+      0.990099,
+      0.218072,
+      0.393426,
+      0.266585,
+      0.003084,
+      0.91768
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/fusion_pcopy_lr5/fusion_pcopy_lr5_epoch0.npz",
+    "sha256": "417917a10a44a52605bde622e8eaa5fb697578399510215c37f9049a67eaefd7"
+  }
+]

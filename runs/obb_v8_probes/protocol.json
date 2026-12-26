@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "train": {
+      "unique": 600,
+      "positions": 646,
+      "boxes": {
+        "4": 31,
+        "5": 25,
+        "2": 170,
+        "3": 202,
+        "0": 302,
+        "1": 6
+      }
+    },
+    "val": {
+      "unique": 100,
+      "positions": 100,
+      "boxes": {
+        "1": 10,
+        "5": 21,
+        "4": 26,
+        "3": 29,
+        "2": 35,
+        "0": 11
+      }
+    }
+  },
+  "seed": 83,
+  "epochs": 10,
+  "freeze": 10,
+  "lr0": 0.0002,
+  "selection": "max full-100 polygon mAP50-95 over epochs 1..10",
+  "sampling": "class 1 x4, else class 4 x2, others x1"
+}

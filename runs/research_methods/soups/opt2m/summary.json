@@ -1,0 +1,1134 @@
+[
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld2_pure_pc_on_best52_top4_best52_30.pt",
+    "map50_95": 0.5229205942958116,
+    "map50": 0.742693960455847,
+    "class_ap": [
+      1.0,
+      0.259562,
+      0.461331,
+      0.38471,
+      0.048353,
+      0.983569
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld2_pure_pc_on_best52_top4_best52_30.npz",
+    "sha256": "b7ba5fe08eab7074193a72293bc0a00a9bfb99be624585ffa286204d7f17f45e",
+    "name": "opt_ld2_pure_pc_on_best52_top4_best52_30",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch11.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        9.3333
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_on_best52_top4_best52_30.pt",
+    "map50_95": 0.5191376622282642,
+    "map50": 0.7312067572285271,
+    "class_ap": [
+      1.0,
+      0.259406,
+      0.460096,
+      0.364711,
+      0.046054,
+      0.984559
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_on_best52_top4_best52_30.npz",
+    "sha256": "8126e381c1fe8b8dd6b07c467a42ab19efd0ec2a1ba8b99046b348eb9d252c5f",
+    "name": "opt2_report_s06_on_best52_top4_best52_30",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch1.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        9.3333
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld2_pure_pc_on_best52_last4_best52_50.pt",
+    "map50_95": 0.5185574111529044,
+    "map50": 0.7510121165644791,
+    "class_ap": [
+      1.0,
+      0.26633,
+      0.457011,
+      0.379997,
+      0.031186,
+      0.97682
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld2_pure_pc_on_best52_last4_best52_50.npz",
+    "sha256": "8a23d5ebfc42903c01987b11e8db1e01a617994c3238d5b4bf9f7e18a64f76b5",
+    "name": "opt_ld2_pure_pc_on_best52_last4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch9.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch10.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch11.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_u6_top4_best52_50.pt",
+    "map50_95": 0.518100751765321,
+    "map50": 0.7121179890577835,
+    "class_ap": [
+      1.0,
+      0.257426,
+      0.463035,
+      0.361645,
+      0.0365,
+      0.99
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_u6_top4_best52_50.npz",
+    "sha256": "1ecdf5f79ba5d3cd567fb9fb7e7d8a91ac55ccc876206df599a792e4ddd1fff0",
+    "name": "opt2_report_s06_u6_top4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_u6_last4_best52_50.pt",
+    "map50_95": 0.518100751765321,
+    "map50": 0.7121179890577835,
+    "class_ap": [
+      1.0,
+      0.257426,
+      0.463035,
+      0.361645,
+      0.0365,
+      0.99
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_u6_last4_best52_50.npz",
+    "sha256": "802b2c82529952259482e888d02b1c2921793f9a7331541a9c1377952b8f3d26",
+    "name": "opt2_report_s06_u6_last4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld3_gentle_on_best52_top4_best52_30.pt",
+    "map50_95": 0.5180585066654013,
+    "map50": 0.7194390213093951,
+    "class_ap": [
+      1.0,
+      0.232461,
+      0.452287,
+      0.384146,
+      0.055146,
+      0.984311
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld3_gentle_on_best52_top4_best52_30.npz",
+    "sha256": "d2c0267e17c6abbeabd1f3da6b5de0e757af79ebb568f72158333384d77c5c1b",
+    "name": "opt_ld3_gentle_on_best52_top4_best52_30",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch2.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        9.3333
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld3_gentle_on_best52_top4_best52_50.pt",
+    "map50_95": 0.5176108265598308,
+    "map50": 0.7310831771072471,
+    "class_ap": [
+      1.0,
+      0.233341,
+      0.445742,
+      0.388138,
+      0.054875,
+      0.983569
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld3_gentle_on_best52_top4_best52_50.npz",
+    "sha256": "77337b9a4b19e2e3b8ba0bd398aa14803114cdf295a5cee1e2a90a4ce90e10ed",
+    "name": "opt_ld3_gentle_on_best52_top4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch2.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/cross_gentle_ld_b52_40.pt",
+    "map50_95": 0.5173541960423139,
+    "map50": 0.72215875220216,
+    "class_ap": [
+      1.0,
+      0.232461,
+      0.454319,
+      0.389153,
+      0.044376,
+      0.983816
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_cross_gentle_ld_b52_40.npz",
+    "sha256": "a57fef50923184483a1e5c154698e54340180289d56ffe513e7c9252dddc251c",
+    "name": "cross_gentle_ld_b52_40",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        9.0
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_on_best52_last4_best52_50.pt",
+    "map50_95": 0.5166172268890407,
+    "map50": 0.7327438302297131,
+    "class_ap": [
+      1.0,
+      0.26151,
+      0.450578,
+      0.362058,
+      0.044337,
+      0.98122
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_on_best52_last4_best52_50.npz",
+    "sha256": "bf3cb57c89ffaab28e3bd30617c2a3c65509cf5d5dcc2873b0c7c0cece8cc67e",
+    "name": "opt2_report_s06_on_best52_last4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/cross_gentle_ld_b52_50.pt",
+    "map50_95": 0.5159767715195217,
+    "map50": 0.7205660935215071,
+    "class_ap": [
+      1.0,
+      0.234331,
+      0.454283,
+      0.3852,
+      0.03823,
+      0.983816
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_cross_gentle_ld_b52_50.npz",
+    "sha256": "e3d69470fa4994aede3bf4cae0813ac77210f5eca2c0bcc0900c84e43feebae1",
+    "name": "cross_gentle_ld_b52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        6.0
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt1_kld_on_best52_top4_best52_30.pt",
+    "map50_95": 0.515952658177418,
+    "map50": 0.7223735075971479,
+    "class_ap": [
+      1.0,
+      0.25,
+      0.453316,
+      0.359845,
+      0.048986,
+      0.983569
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt1_kld_on_best52_top4_best52_30.npz",
+    "sha256": "c8913d8acd122a88ed5a978349ed7ade2a3498485672a247c35d88b60b73cf9f",
+    "name": "opt1_kld_on_best52_top4_best52_30",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch1.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        9.3333
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld2_pure_pc_on_best52_top4_best52_50.pt",
+    "map50_95": 0.5151615628225571,
+    "map50": 0.727387236435629,
+    "class_ap": [
+      1.0,
+      0.246554,
+      0.457189,
+      0.376097,
+      0.027561,
+      0.983569
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld2_pure_pc_on_best52_top4_best52_50.npz",
+    "sha256": "f53adf158f79cd1c0c565da96d2b91164e6016010ec0f0b6dbe6e32502765dca",
+    "name": "opt_ld2_pure_pc_on_best52_top4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch11.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt1_kld_on_best52_top4_best52_50.pt",
+    "map50_95": 0.5145632057075303,
+    "map50": 0.7246082979772667,
+    "class_ap": [
+      1.0,
+      0.238861,
+      0.456738,
+      0.351091,
+      0.047664,
+      0.993024
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt1_kld_on_best52_top4_best52_50.npz",
+    "sha256": "628ac8a4a7863018c141c9f5baabe61c7f263f4769437effab50552162899a38",
+    "name": "opt1_kld_on_best52_top4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch1.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld3_gentle_on_best52_last4_best52_50.pt",
+    "map50_95": 0.5137119906042913,
+    "map50": 0.7358888329666119,
+    "class_ap": [
+      1.0,
+      0.226485,
+      0.445752,
+      0.390083,
+      0.044848,
+      0.975104
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld3_gentle_on_best52_last4_best52_50.npz",
+    "sha256": "f7b087bac273885d3a88fec0e178dceee90e626e6d90103def4151ca2c839aa6",
+    "name": "opt_ld3_gentle_on_best52_last4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch9.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch10.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch11.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_u6_top4_best52_30.pt",
+    "map50_95": 0.5134655469393598,
+    "map50": 0.7260982258596901,
+    "class_ap": [
+      1.0,
+      0.253845,
+      0.443992,
+      0.350472,
+      0.04392,
+      0.988564
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_u6_top4_best52_30.npz",
+    "sha256": "ffa87ae604f2a4dabc0b6c4425d9196ece54d78835767b61f2c1c305e4f5f10f",
+    "name": "opt2_report_s06_u6_top4_best52_30",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        9.3333
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_on_best52_top4_best52_50.pt",
+    "map50_95": 0.5134295736902622,
+    "map50": 0.7320756270091039,
+    "class_ap": [
+      1.0,
+      0.26151,
+      0.445577,
+      0.361534,
+      0.036268,
+      0.975688
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_on_best52_top4_best52_50.npz",
+    "sha256": "a7bb54bbcccd27ef56fc28926ace621632c76c5f1c75a57d5268f2434c9174de",
+    "name": "opt2_report_s06_on_best52_top4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch1.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt1_kld_on_best52_last4_best52_50.pt",
+    "map50_95": 0.5122228301681966,
+    "map50": 0.726913677893248,
+    "class_ap": [
+      1.0,
+      0.232673,
+      0.452364,
+      0.357067,
+      0.047664,
+      0.983569
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt1_kld_on_best52_last4_best52_50.npz",
+    "sha256": "24ef8de8839949e9199a0233235aa50e66be4185be111ffc758b542d82432624",
+    "name": "opt1_kld_on_best52_last4_best52_50",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+        4
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld3_gentle_on_best52_top2.pt",
+    "map50_95": 0.5101262281249989,
+    "map50": 0.7285061667281062,
+    "class_ap": [
+      1.0,
+      0.238331,
+      0.439197,
+      0.351393,
+      0.053215,
+      0.978621
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld3_gentle_on_best52_top2.npz",
+    "sha256": "f470aa3a761533a4b022e9a9df84beaf9a9b237accfc05ed2481ee0bdcb0b699",
+    "name": "opt_ld3_gentle_on_best52_top2",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch5.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld2_pure_pc_on_best52_top2.pt",
+    "map50_95": 0.5080309793419208,
+    "map50": 0.7015472580037346,
+    "class_ap": [
+      1.0,
+      0.253112,
+      0.42254,
+      0.368852,
+      0.024839,
+      0.978843
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld2_pure_pc_on_best52_top2.npz",
+    "sha256": "6fa140d048da32d1e38a60ec3e66965364239a18faa7ee0caccf937929cef6bc",
+    "name": "opt_ld2_pure_pc_on_best52_top2",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch4.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld2_pure_pc_on_best52_top4.pt",
+    "map50_95": 0.5075044288698001,
+    "map50": 0.7031223789823811,
+    "class_ap": [
+      1.0,
+      0.253112,
+      0.425286,
+      0.374569,
+      0.022177,
+      0.969883
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld2_pure_pc_on_best52_top4.npz",
+    "sha256": "4d5d89ed8b59b8c5f42fd8fb7d274bef14e5fef268bbc412273e96b5c21680a9",
+    "name": "opt_ld2_pure_pc_on_best52_top4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch11.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld3_gentle_on_best52_top4.pt",
+    "map50_95": 0.5072250794767607,
+    "map50": 0.7254668752860373,
+    "class_ap": [
+      1.0,
+      0.238331,
+      0.420238,
+      0.351704,
+      0.054166,
+      0.978912
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld3_gentle_on_best52_top4.npz",
+    "sha256": "a605f4502abcfabd089013994bc4098f69b3a88aaad6ce3d1f52f8f267baaa9b",
+    "name": "opt_ld3_gentle_on_best52_top4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch3.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch2.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld3_gentle_on_best52_last4.pt",
+    "map50_95": 0.5056074801878165,
+    "map50": 0.7511039549753294,
+    "class_ap": [
+      1.0,
+      0.226308,
+      0.431659,
+      0.371303,
+      0.043714,
+      0.96066
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld3_gentle_on_best52_last4.npz",
+    "sha256": "a123790e54895e856a71189c979764e3a780c8f509d8b9e186e352b8784219b9",
+    "name": "opt_ld3_gentle_on_best52_last4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch9.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch10.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch11.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_on_best52_top4.pt",
+    "map50_95": 0.49863740476066776,
+    "map50": 0.7515877699154201,
+    "class_ap": [
+      1.0,
+      0.237954,
+      0.444441,
+      0.323035,
+      0.041653,
+      0.944742
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_on_best52_top4.npz",
+    "sha256": "a821f0c02deffbef9c4cddb59640af8d855644616b0906dbeadced1429a69201",
+    "name": "opt2_report_s06_on_best52_top4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch1.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt_ld2_pure_pc_on_best52_last4.pt",
+    "map50_95": 0.49730894520745467,
+    "map50": 0.7051095903728323,
+    "class_ap": [
+      1.0,
+      0.245686,
+      0.432404,
+      0.372516,
+      0.020837,
+      0.912411
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt_ld2_pure_pc_on_best52_last4.npz",
+    "sha256": "6f5ed0063c5382440c150681a7fd505eb8e6c6ff6ddb5726ed2995e279b83b0c",
+    "name": "opt_ld2_pure_pc_on_best52_last4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch8.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch9.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch10.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch11.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_on_best52_top2.pt",
+    "map50_95": 0.49561010822856133,
+    "map50": 0.7277862432469843,
+    "class_ap": [
+      1.0,
+      0.243505,
+      0.422387,
+      0.319649,
+      0.052145,
+      0.935973
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_on_best52_top2.npz",
+    "sha256": "ab00352fd17012b38fc3e35b8ec16962500f2c71e87049cbaf5d566d37b51726",
+    "name": "opt2_report_s06_on_best52_top2",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch5.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt1_kld_on_best52_top2.pt",
+    "map50_95": 0.4927798242289587,
+    "map50": 0.7020824848513816,
+    "class_ap": [
+      1.0,
+      0.197277,
+      0.433514,
+      0.335893,
+      0.052841,
+      0.937155
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt1_kld_on_best52_top2.npz",
+    "sha256": "0cdc8a7f4f64ae1b7da64db75c04b7fa9fbf4f1cd8cd2ff2b6b8d3943a367f65",
+    "name": "opt1_kld_on_best52_top2",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch7.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt1_kld_on_best52_last4.pt",
+    "map50_95": 0.49275183309422116,
+    "map50": 0.69993296651066,
+    "class_ap": [
+      1.0,
+      0.191337,
+      0.439985,
+      0.343736,
+      0.044299,
+      0.937155
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt1_kld_on_best52_last4.npz",
+    "sha256": "dbe79d24bae10cda997bccafdd5297099fbd0d4cdf3f0762705720f68eae9aa4",
+    "name": "opt1_kld_on_best52_last4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch7.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt1_kld_on_best52_top4.pt",
+    "map50_95": 0.4919678588729005,
+    "map50": 0.7084006205567622,
+    "class_ap": [
+      1.0,
+      0.186964,
+      0.436861,
+      0.346733,
+      0.039022,
+      0.942228
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt1_kld_on_best52_top4.npz",
+    "sha256": "b9a7ee62eb23132ba469a251dc5250f901594de7184395fb8bb014392239df71",
+    "name": "opt1_kld_on_best52_top4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch1.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt1_kld_on_best52/weights/epoch3.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_on_best52_last4.pt",
+    "map50_95": 0.49113007399379993,
+    "map50": 0.7280622811342883,
+    "class_ap": [
+      1.0,
+      0.23471,
+      0.416318,
+      0.322866,
+      0.037407,
+      0.935479
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_on_best52_last4.npz",
+    "sha256": "608e92444e00c302275d614e7100d99efd90514d23ce526a0a2c5de183e4d087",
+    "name": "opt2_report_s06_on_best52_last4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_on_best52/weights/epoch7.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_u6_top2.pt",
+    "map50_95": 0.4906230483078701,
+    "map50": 0.6960615264156571,
+    "class_ap": [
+      1.0,
+      0.245222,
+      0.451077,
+      0.332571,
+      0.033928,
+      0.880941
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_u6_top2.npz",
+    "sha256": "d166cd19b6a919469739d92a73b5022f353f5ea3e76f8bc5181c58321cd6df3b",
+    "name": "opt2_report_s06_u6_top2",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch4.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_u6_top4.pt",
+    "map50_95": 0.48588879116198075,
+    "map50": 0.7034820263413177,
+    "class_ap": [
+      1.0,
+      0.237247,
+      0.459838,
+      0.313467,
+      0.03366,
+      0.871122
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_u6_top4.npz",
+    "sha256": "dc9a6f9ee8c0ecf9f5a2342273522a62f29071b185727933ef80073c0b798540",
+    "name": "opt2_report_s06_u6_top4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch7.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch6.pt",
+        1
+      ]
+    ]
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/opt2_report_s06_u6_last4.pt",
+    "map50_95": 0.48588879116198075,
+    "map50": 0.7034820263413177,
+    "class_ap": [
+      1.0,
+      0.237247,
+      0.459838,
+      0.313467,
+      0.03366,
+      0.871122
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/soups/opt2m/eval/soups_opt2_report_s06_u6_last4.npz",
+    "sha256": "2fec9ab6d3a8bd91c2df38b8a3e3f8f76c515696500bce60588556bf9150d305",
+    "name": "opt2_report_s06_u6_last4",
+    "recipe": [
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch4.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch5.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch6.pt",
+        1
+      ],
+      [
+        "/home/wxx/my_project/bs1/runs/research_methods/runs/opt2_report_s06_u6/weights/epoch7.pt",
+        1
+      ]
+    ]
+  }
+]

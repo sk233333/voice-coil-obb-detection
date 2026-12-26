@@ -1,0 +1,15 @@
+{
+  "start": "runs/obb_v10_night/rare_soup_fine2/alpha0.08.pt",
+  "data_yaml": "runs/obb_v8_probes/data/data.yaml",
+  "train_list": "runs/obb_v10_night/multi_repeat/train.txt",
+  "seed": 83,
+  "epochs": 2,
+  "lr0": 1e-05,
+  "freeze": 10,
+  "batch": 4,
+  "threads": 4,
+  "device": "0",
+  "workers": 4,
+  "train_seconds": 34.1,
+  "eval_labels": "runs/obb_v8_probes/data/labels/val"
+}

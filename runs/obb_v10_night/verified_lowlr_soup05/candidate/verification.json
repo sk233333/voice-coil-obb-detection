@@ -1,0 +1,82 @@
+{
+  "weights": "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+  "weights_sha256": "e25f2781e7cd8b5ff1179d037e4261d18c2c2b0850989e2f2a457f3cc83d91b9",
+  "onnx_bytes": 10838869,
+  "onnx_sha256": "442e77833f1e05e7d8fb345c4a036add5707c3b4a6e73932fb96fd89fb2cd4f6",
+  "ops_count": 356,
+  "op_types": [
+    "Add",
+    "Concat",
+    "Conv",
+    "Cos",
+    "Div",
+    "MatMul",
+    "MaxPool",
+    "Mul",
+    "Reshape",
+    "Resize",
+    "Sigmoid",
+    "Sin",
+    "Softmax",
+    "Split",
+    "Sub",
+    "Transpose"
+  ],
+  "raw_output_parity": {
+    "real_images": [
+      "C1_1217.bmp.bmp",
+      "C1_2586.bmp.bmp",
+      "C1_2737.bmp.bmp",
+      "C1_2840.bmp.bmp",
+      "C1_2963.bmp.bmp",
+      "C1_3458.bmp.bmp",
+      "C1_4775.bmp.bmp",
+      "C1_598.bmp.bmp"
+    ],
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "max_abs_box_px": 0.0005645751953125,
+    "max_abs_class_score": 2.294778823852539e-06,
+    "max_abs_angle_rad": 4.410743713378906e-06,
+    "tolerances": {
+      "box_px": 0.02,
+      "score": 0.0001,
+      "angle_rad": 0.0001
+    }
+  },
+  "validation": {
+    "polygon_mAP50": 0.7354916874817471,
+    "polygon_mAP50_95": 0.518772179925664,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 1.0
+      },
+      "Coil_displacement": {
+        "AP50": 0.6521923620933522,
+        "AP50_95": 0.2785148514851485
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.8507673267326734,
+        "AP50_95": 0.47075863846426474
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.7652351913092128,
+        "AP50_95": 0.3250181379957929
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.14700546977774698,
+        "AP50_95": 0.050042621725790035
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9882988298829882
+      }
+    }
+  },
+  "dataset_sha256": "bebc8b15153f94ce9d33c7ca8783de4b0632b0305572ab09fbe9a3245fb11500"
+}

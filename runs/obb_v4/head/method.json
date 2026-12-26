@@ -1,0 +1,32 @@
+{
+  "base": "/home/wxx/my_project/bs1/runs/obb_v2_no_dark/weights/best.pt",
+  "base_sha256": "7b30b2d4684bd86c889b1bb0a44d891eae449a7bc0fe49bb6d7c0028ee5ea0cf",
+  "train_images": 600,
+  "class_image_frequency": {
+    "0": 299,
+    "1": 6,
+    "2": 157,
+    "3": 192,
+    "4": 23,
+    "5": 25
+  },
+  "optimizer_steps": 120,
+  "batch": 8,
+  "lr": 0.0002,
+  "seed": 41,
+  "schedule": "same 960 draws; every original present once or more, max 4, square-root inverse frequency tempered by existing draws",
+  "source": [
+    "https://arxiv.org/abs/2003.06957",
+    "https://arxiv.org/abs/2106.01883"
+  ],
+  "optimizer": "AdamW(weight_decay=0.0005), clip_grad_norm=10, constant lr",
+  "augmentation": "Ultralytics validation LetterBox, fixed 640 square, no stochastic augmentation",
+  "cache": "FP32 last linear conv inputs; raw outputs and angles checked first and final batches",
+  "max_abs_raw_reconstruction_error": 0.0,
+  "frozen": "All BN and all parameters except 9 final 1x1 conv weights and biases",
+  "losses": {
+    "tfa": "standard Ultralytics v8OBBLoss",
+    "tfa_kld": "replace bbox term by 0.7*ProbIoU_loss + 0.3*weighted_bounded_KL(pred||target); assignment, BCE and DFL unchanged"
+  },
+  "selection": "fixed final step for both arms without intermediate validation"
+}

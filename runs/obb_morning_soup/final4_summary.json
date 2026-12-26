@@ -1,0 +1,102 @@
+{
+  "candA_final52": {
+    "tag": "candA_final52",
+    "onnx_map50_95": 0.5205624492015574,
+    "onnx_map50": 0.7258631537298753,
+    "classes": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 27.48,
+      "Left_Pad_Stray_Copper": 47.71,
+      "Right_Pad_Stray_Copper": 33.83,
+      "Coil_Stray_Copper": 4.49,
+      "Coil_missing": 98.83
+    },
+    "block_diffs_vs_C0_pct": [
+      0.17,
+      0.63,
+      0.16,
+      0.36,
+      0.06
+    ],
+    "positive_blocks": 5,
+    "format16_pass": true,
+    "zip": "/home/wxx/my_project/bs1/submission_final/candA_final52/submission.zip",
+    "zip_mb": 9.9,
+    "zip_sha256": "c71c3a0ef25a0a20a5facdf96e2859e4d861bf97a386cff661dc8ff4da886dd1"
+  },
+  "candB_b3_52": {
+    "tag": "candB_b3_52",
+    "onnx_map50_95": 0.520551251265348,
+    "onnx_map50": 0.7258616331748559,
+    "classes": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 27.48,
+      "Left_Pad_Stray_Copper": 47.71,
+      "Right_Pad_Stray_Copper": 33.82,
+      "Coil_Stray_Copper": 4.49,
+      "Coil_missing": 98.83
+    },
+    "block_diffs_vs_C0_pct": [
+      0.17,
+      0.63,
+      0.15,
+      0.36,
+      0.06
+    ],
+    "positive_blocks": 5,
+    "format16_pass": true,
+    "zip": "/home/wxx/my_project/bs1/submission_final/candB_b3_52/submission.zip",
+    "zip_mb": 9.9,
+    "zip_sha256": "81bf3aadfc3912a8bfc0244cb635244ef824695450d1f11c3fd840756805556b"
+  },
+  "cand2_uniform6_51_96": {
+    "tag": "cand2_uniform6_51_96",
+    "onnx_map50_95": 0.5196239167336091,
+    "onnx_map50": 0.7266811794151941,
+    "classes": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 27.48,
+      "Left_Pad_Stray_Copper": 47.01,
+      "Right_Pad_Stray_Copper": 33.78,
+      "Coil_Stray_Copper": 4.68,
+      "Coil_missing": 98.83
+    },
+    "block_diffs_vs_C0_pct": [
+      0.19,
+      0.37,
+      0.12,
+      0.2,
+      -0.02
+    ],
+    "positive_blocks": 4,
+    "format16_pass": true,
+    "zip": "/home/wxx/my_project/bs1/submission_final/cand2_uniform6_51_96/submission.zip",
+    "zip_mb": 9.86,
+    "zip_sha256": "a33664991ba6d7efe455df96cb9209451fd668e1b2d1fc8941f745c84f50f16d"
+  },
+  "cand3_night_champ_51_88": {
+    "tag": "cand3_night_champ_51_88",
+    "onnx_map50_95": 0.518772179925664,
+    "onnx_map50": 0.7354916874817471,
+    "classes": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 27.85,
+      "Left_Pad_Stray_Copper": 47.08,
+      "Right_Pad_Stray_Copper": 32.5,
+      "Coil_Stray_Copper": 5.0,
+      "Coil_missing": 98.83
+    },
+    "block_diffs_vs_C0_pct": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "positive_blocks": 5,
+    "format16_pass": true,
+    "zip": "/home/wxx/my_project/bs1/submission_final/cand3_night_champ_51_88/submission.zip",
+    "zip_mb": 9.7,
+    "zip_sha256": "18617c1edd72f5c48f5e1604073b15e13527a161a26b8997630235d773bd9e04"
+  }
+}

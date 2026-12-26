@@ -1,0 +1,74 @@
+[
+  {
+    "excluded": [
+      "C1_584.bmp.bmp",
+      "C1_2574.bmp.bmp"
+    ],
+    "remaining_targets": [
+      0,
+      8,
+      27,
+      27,
+      24,
+      18
+    ],
+    "scores": null
+  },
+  {
+    "excluded": [
+      "C1_2586.bmp.bmp",
+      "C1_2810.bmp.bmp"
+    ],
+    "remaining_targets": [
+      11,
+      10,
+      22,
+      20,
+      20,
+      19
+    ],
+    "scores": {
+      "leader": 52.71898227349786,
+      "prior": 52.351143526928254,
+      "exp0": 50.9820103121884
+    }
+  },
+  {
+    "excluded": [
+      "C1_2814.bmp.bmp",
+      "C1_3062.bmp.bmp"
+    ],
+    "remaining_targets": [
+      11,
+      10,
+      24,
+      15,
+      16,
+      17
+    ],
+    "scores": {
+      "leader": 52.460590342249745,
+      "prior": 52.22256767801322,
+      "exp0": 51.51639934903136
+    }
+  },
+  {
+    "excluded": [
+      "C1_3114.bmp.bmp",
+      "C1_4977.bmp.bmp"
+    ],
+    "remaining_targets": [
+      11,
+      2,
+      32,
+      25,
+      18,
+      9
+    ],
+    "scores": {
+      "leader": 54.448926219322146,
+      "prior": 54.39831228330948,
+      "exp0": 49.75976966270802
+    }
+  }
+]

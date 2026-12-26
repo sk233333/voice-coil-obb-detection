@@ -1,0 +1,86 @@
+{
+  "cand1_soup51_99": {
+    "map50_95": 0.5199917301397973,
+    "map50": 0.7257310179452308,
+    "classes": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 27.48,
+      "Left_Pad_Stray_Copper": 47.38,
+      "Right_Pad_Stray_Copper": 33.82,
+      "Coil_Stray_Copper": 4.49,
+      "Coil_missing": 98.83
+    },
+    "bootstrap_vs_C0": [
+      -0.003145487187167359,
+      0.006069366905769913
+    ],
+    "block_diffs_vs_C0_pct": [
+      0.12,
+      0.45,
+      0.13,
+      0.34,
+      0.04
+    ],
+    "zip": "/home/wxx/my_project/bs1/submission_final/cand1_soup51_99/submission.zip",
+    "zip_mb": 9.89,
+    "zip_sha256": "409f7d04daa5781306677006a8bfa80cde9309666754a24df669a6d2e1e26537",
+    "onnx_sha256": "9a81fcbbafd8dce50f8392557b56ac1b54aa8e10cceb5fbc3da6eda44990a0f7",
+    "format_check_pass": true
+  },
+  "cand2_uniform6_51_96": {
+    "map50_95": 0.5196239167336091,
+    "map50": 0.7266811794151941,
+    "classes": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 27.48,
+      "Left_Pad_Stray_Copper": 47.01,
+      "Right_Pad_Stray_Copper": 33.78,
+      "Coil_Stray_Copper": 4.68,
+      "Coil_missing": 98.83
+    },
+    "bootstrap_vs_C0": [
+      -0.0037893303658871795,
+      0.006414208112704205
+    ],
+    "block_diffs_vs_C0_pct": [
+      0.19,
+      0.37,
+      0.12,
+      0.2,
+      -0.02
+    ],
+    "zip": "/home/wxx/my_project/bs1/submission_final/cand2_uniform6_51_96/submission.zip",
+    "zip_mb": 9.86,
+    "zip_sha256": "a33664991ba6d7efe455df96cb9209451fd668e1b2d1fc8941f745c84f50f16d",
+    "onnx_sha256": "bd50a635dfaa6fd5453f89d5fac038defc221fb32d46033cdd915efdc88ad84a",
+    "format_check_pass": true
+  },
+  "cand3_night_champ_51_88": {
+    "map50_95": 0.518772179925664,
+    "map50": 0.7354916874817471,
+    "classes": {
+      "Normal_Coil": 100.0,
+      "Coil_displacement": 27.85,
+      "Left_Pad_Stray_Copper": 47.08,
+      "Right_Pad_Stray_Copper": 32.5,
+      "Coil_Stray_Copper": 5.0,
+      "Coil_missing": 98.83
+    },
+    "bootstrap_vs_C0": [
+      0.0,
+      0.0
+    ],
+    "block_diffs_vs_C0_pct": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zip": "/home/wxx/my_project/bs1/submission_final/cand3_night_champ_51_88/submission.zip",
+    "zip_mb": 9.7,
+    "zip_sha256": "18617c1edd72f5c48f5e1604073b15e13527a161a26b8997630235d773bd9e04",
+    "onnx_sha256": "4b69211a151938ba0015c9f0d36f233837540643a7165e655d806b7548b1e296",
+    "format_check_pass": true
+  }
+}

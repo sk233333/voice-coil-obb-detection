@@ -1,0 +1,32 @@
+{
+ "key": "9ef8266d5af523fa",
+ "tag": "r1_add_train_epoch1",
+ "map": 0.5174094011773482,
+ "map50": 0.7303686391173675,
+ "classes": [
+  1.0,
+  0.2748019801980198,
+  0.4645129708481008,
+  0.33072051252567014,
+  0.04612211360931061,
+  0.9882988298829882
+ ],
+ "tp4": 6,
+ "fp4": 29,
+ "combo": [
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+   0.33333
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+   0.33333
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+   0.33333
+  ]
+ ],
+ "npz": "/tmp/soup_search_work/ug_9ef8266d5af523fa.npz",
+ "sec": 13.0
+}

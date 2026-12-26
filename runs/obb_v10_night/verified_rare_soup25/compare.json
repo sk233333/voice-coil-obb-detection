@@ -1,0 +1,111 @@
+{
+  "baseline": {
+    "polygon_mAP50": 0.7108822321030109,
+    "polygon_mAP50_95": 0.5158649227570085,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 1.0
+      },
+      "Coil_displacement": {
+        "AP50": 0.5272277227722773,
+        "AP50_95": 0.2633663366336634
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.8279349363507779,
+        "AP50_95": 0.4696621938130699
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.7652351913092128,
+        "AP50_95": 0.32380332533805645
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.14714576720829978,
+        "AP50_95": 0.05005885087427272
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9882988298829882
+      }
+    }
+  },
+  "candidate": {
+    "polygon_mAP50": 0.7346882408550496,
+    "polygon_mAP50_95": 0.5173373219908849,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 1.0
+      },
+      "Coil_displacement": {
+        "AP50": 0.6415841584158416,
+        "AP50_95": 0.2748019801980198
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.8476078954049252,
+        "AP50_95": 0.46297738780782804
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.7641408590247234,
+        "AP50_95": 0.324586553149197
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.15704675730730966,
+        "AP50_95": 0.05335918090727602
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9882988298829882
+      }
+    }
+  },
+  "polygon_mAP50_95_delta": 0.0014723992338764175,
+  "paired_image_bootstrap_95pct": [
+    -0.003478148766851473,
+    0.006933657089377613
+  ],
+  "class_AP50_95_delta": {
+    "Normal_Coil": 0.0,
+    "Coil_displacement": 0.011435643564356435,
+    "Left_Pad_Stray_Copper": -0.00668480600524176,
+    "Right_Pad_Stray_Copper": 0.0007832278111405327,
+    "Coil_Stray_Copper": 0.0033003300330032978,
+    "Coil_missing": 0.0
+  },
+  "class_paired_image_bootstrap_95pct": {
+    "Normal_Coil": [
+      0.0,
+      0.0
+    ],
+    "Coil_displacement": [
+      0.0,
+      0.03828382838283831
+    ],
+    "Left_Pad_Stray_Copper": [
+      -0.029788276671061514,
+      0.01523245781132807
+    ],
+    "Right_Pad_Stray_Copper": [
+      -0.006185355588347497,
+      0.005005713777137472
+    ],
+    "Coil_Stray_Copper": [
+      -2.2674057259707775e-05,
+      0.014002945960230663
+    ],
+    "Coil_missing": [
+      0.0,
+      0.0
+    ]
+  },
+  "bootstrap_seed": 17,
+  "resamples_used": 2000,
+  "resamples_missing_class_skipped": 0,
+  "split_sha256": "bebc8b15153f94ce9d33c7ca8783de4b0632b0305572ab09fbe9a3245fb11500",
+  "versions": "8.3.200",
+  "baseline_sha256": "ad66d9e6a2edf22f10bc5274ce886cfb2d46e0e6c2da6dd45a77ecda8edb1d92",
+  "candidate_sha256": "052cfa89fd8ae16ac1b04f2fb512af3e73fde036f064ee9a3228dc7b85d379cc",
+  "ultralytics_version": "8.3.200",
+  "onnxruntime_version": "1.23.2",
+  "candidate_zip_sha256": "930f0ee023f46f6b36e92595e08e04fa212f3f01ddd4bbdec48695dcd0a2f8e0"
+}

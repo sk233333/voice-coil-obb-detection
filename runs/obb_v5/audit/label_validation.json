@@ -1,0 +1,29 @@
+{
+  "labels_dir": "runs/obb_v5/labels_v5/train",
+  "train_images": 600,
+  "label_files": 600,
+  "total_boxes": 704,
+  "class_image_counts": {
+    "Coil_Stray_Copper": 23,
+    "Coil_displacement": 6,
+    "Coil_missing": 25,
+    "Left_Pad_Stray_Copper": 157,
+    "Normal_Coil": 299,
+    "Right_Pad_Stray_Copper": 192
+  },
+  "class_box_counts": {
+    "Coil_Stray_Copper": 24,
+    "Coil_displacement": 6,
+    "Coil_missing": 25,
+    "Left_Pad_Stray_Copper": 158,
+    "Normal_Coil": 299,
+    "Right_Pad_Stray_Copper": 192
+  },
+  "audited_boxes": 104,
+  "confirmed_changes": 7,
+  "pending_confirm": 5,
+  "validation_problems": [],
+  "frozen_val_used": "data/labels_v2/val（冻结，未修改）",
+  "original_train_untouched": "data/labels_v2/train（未修改）",
+  "label_dir_sha256": "b257f1bf26f59137bb37ae9a0a2879ed038077078a537f1fa4020f08f9b3e7c8"
+}

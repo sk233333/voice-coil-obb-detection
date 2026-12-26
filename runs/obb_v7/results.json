@@ -1,0 +1,86 @@
+{
+  "exp0_e4": {
+    "map": 54.864,
+    "ap4": 3.96,
+    "tp": 2,
+    "fp": 19,
+    "single_tp": 2,
+    "single_gt": 10,
+    "multi_tp": 0,
+    "multi_gt": 6,
+    "hits": [
+      "C1_2644.bmp.bmp",
+      "C1_3736.bmp.bmp"
+    ]
+  },
+  "exp9": {
+    "map": 55.042,
+    "ap4": 3.96,
+    "tp": 2,
+    "fp": 19,
+    "single_tp": 2,
+    "single_gt": 10,
+    "multi_tp": 0,
+    "multi_gt": 6,
+    "hits": [
+      "C1_2644.bmp.bmp",
+      "C1_3736.bmp.bmp"
+    ]
+  },
+  "A83_step10": {
+    "map": 52.689,
+    "ap4": 1.287,
+    "tp": 2,
+    "fp": 19,
+    "single_tp": 2,
+    "single_gt": 10,
+    "multi_tp": 0,
+    "multi_gt": 6,
+    "hits": [
+      "C1_2644.bmp.bmp",
+      "C1_3736.bmp.bmp"
+    ]
+  },
+  "A83_step20": {
+    "map": 54.058,
+    "ap4": 1.287,
+    "tp": 2,
+    "fp": 18,
+    "single_tp": 2,
+    "single_gt": 10,
+    "multi_tp": 0,
+    "multi_gt": 6,
+    "hits": [
+      "C1_2644.bmp.bmp",
+      "C1_3736.bmp.bmp"
+    ]
+  },
+  "B83_step10": {
+    "map": 53.852,
+    "ap4": 3.366,
+    "tp": 2,
+    "fp": 15,
+    "single_tp": 2,
+    "single_gt": 10,
+    "multi_tp": 0,
+    "multi_gt": 6,
+    "hits": [
+      "C1_2644.bmp.bmp",
+      "C1_3736.bmp.bmp"
+    ]
+  },
+  "B83_step20": {
+    "map": 54.68,
+    "ap4": 3.366,
+    "tp": 2,
+    "fp": 18,
+    "single_tp": 2,
+    "single_gt": 10,
+    "multi_tp": 0,
+    "multi_gt": 6,
+    "hits": [
+      "C1_2644.bmp.bmp",
+      "C1_3736.bmp.bmp"
+    ]
+  }
+}

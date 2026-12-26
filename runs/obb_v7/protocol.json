@@ -1,0 +1,52 @@
+{
+  "start": "/home/wxx/my_project/bs1/runs/obb_v6/exp0_v4start_211_seed83/weights/epoch4.pt",
+  "sha256": "d29af2f8e4411f61ed48f7bcf000638ae66c5524b20e357d77cef266d1450e2a",
+  "hard": [
+    "C1_3466.bmp.bmp",
+    "C1_3594.bmp.bmp",
+    "C1_4394.bmp.bmp",
+    "C1_4619.bmp.bmp",
+    "C1_4693.bmp.bmp",
+    "C1_4821.bmp.bmp",
+    "C1_89.bmp.bmp",
+    "C1_3628.bmp.bmp"
+  ],
+  "removed": [
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3453.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3457.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3525.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3528.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3540.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3546.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3547.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3574.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3625.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3629.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3712.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3721.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3739.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3768.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_3784.bmp.bmp",
+    "/home/wxx/my_project/bs1/runs/obb_v6/ds_v3_native/images/train/C1_4387.bmp.bmp"
+  ],
+  "seed": 83,
+  "steps": [
+    10,
+    20
+  ],
+  "learning_rate": 0.00025,
+  "epochs": 3,
+  "gate": "Repeat seed 84 if either A or B exceeds 2/16; keep step and arm fixed for reproduction.",
+  "per_arm": {
+    "A": {
+      "positions": 211,
+      "source_images": 211,
+      "positions_with_cls4": 23
+    },
+    "B": {
+      "positions": 211,
+      "source_images": 195,
+      "positions_with_cls4": 39
+    }
+  }
+}

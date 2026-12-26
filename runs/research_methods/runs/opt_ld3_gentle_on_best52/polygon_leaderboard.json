@@ -1,0 +1,182 @@
+[
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch3.pt",
+    "map50_95": 0.510190353234664,
+    "map50": 0.7268888965383001,
+    "class_ap": [
+      1.0,
+      0.238331,
+      0.445987,
+      0.353219,
+      0.052263,
+      0.971342
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch3.npz",
+    "sha256": "a3afca44786fe30b8f3cf529547ded4c36cee62b72106978c019526a38962150"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch5.pt",
+    "map50_95": 0.5090970856788148,
+    "map50": 0.7263639439893391,
+    "class_ap": [
+      1.0,
+      0.226308,
+      0.434043,
+      0.363824,
+      0.037383,
+      0.993024
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch5.npz",
+    "sha256": "5cb6fb42579790ae60120277f29ec12867f460b4daca563718da02eef7829cf1"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch8.pt",
+    "map50_95": 0.508030661081898,
+    "map50": 0.7558525416737232,
+    "class_ap": [
+      1.0,
+      0.226308,
+      0.44751,
+      0.369676,
+      0.056738,
+      0.947952
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch8.npz",
+    "sha256": "53a6428a7d6f908e8a8ebea75317610549000f5cbd081b9b1aa7abf1787cfa20"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch2.pt",
+    "map50_95": 0.5078760204288325,
+    "map50": 0.7285873469995187,
+    "class_ap": [
+      1.0,
+      0.232673,
+      0.414282,
+      0.344094,
+      0.063182,
+      0.993024
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch2.npz",
+    "sha256": "4921299b10de505b4fbf41bfc81f5250fcd7b4f5c96ad1653e7589b4e7306fc1"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch7.pt",
+    "map50_95": 0.5060738514931441,
+    "map50": 0.7409173173992768,
+    "class_ap": [
+      1.0,
+      0.226308,
+      0.445944,
+      0.356342,
+      0.052619,
+      0.95523
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch7.npz",
+    "sha256": "bcadca99840315f96f49ba49467e25d120e7b58b92e2065c1cbd0c537e641e1e"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch11.pt",
+    "map50_95": 0.5060277878700942,
+    "map50": 0.751284020997525,
+    "class_ap": [
+      1.0,
+      0.226308,
+      0.425004,
+      0.380716,
+      0.043612,
+      0.960526
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch11.npz",
+    "sha256": "9398f4328f89c58856725df73c7c464f5f5150944677acfbbc0a6ccdd37a13d6"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch10.pt",
+    "map50_95": 0.5058871019854044,
+    "map50": 0.7503653783628237,
+    "class_ap": [
+      1.0,
+      0.226308,
+      0.428053,
+      0.379212,
+      0.042784,
+      0.958965
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch10.npz",
+    "sha256": "d0206d3c61296e8c9096ff6c748848e6f24f87cf5837cac42d96e2aa8f64f82f"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch6.pt",
+    "map50_95": 0.5057880291249804,
+    "map50": 0.7269333382700034,
+    "class_ap": [
+      1.0,
+      0.226308,
+      0.431533,
+      0.356163,
+      0.048824,
+      0.9719
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch6.npz",
+    "sha256": "9b8b361b6c7616fd720fbc969c4b50d9a6c3d3a552af9c980b50828a94baa51b"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch9.pt",
+    "map50_95": 0.5025300818648852,
+    "map50": 0.7499797092091609,
+    "class_ap": [
+      1.0,
+      0.227959,
+      0.427475,
+      0.36692,
+      0.043177,
+      0.94965
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch9.npz",
+    "sha256": "b9b1123aa3b07790b676a0e3c2e7b7a0b38d1c7c16ca2051fdee166b88369ee0"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch4.pt",
+    "map50_95": 0.5012420939918852,
+    "map50": 0.7296519814470627,
+    "class_ap": [
+      1.0,
+      0.238331,
+      0.422462,
+      0.318519,
+      0.05175,
+      0.976391
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch4.npz",
+    "sha256": "8a3fc9aeee4b32372788e6325083a72e1974bf9d792929bb185d5c5e8a47d414"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch1.pt",
+    "map50_95": 0.49615815477551806,
+    "map50": 0.715173230758949,
+    "class_ap": [
+      1.0,
+      0.232673,
+      0.386775,
+      0.29823,
+      0.066246,
+      0.993024
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch1.npz",
+    "sha256": "cf05b88a4fbb5ef55dce24a9cf2960133da190c27f5fd2b7a59b577bd566ee9e"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/weights/epoch0.pt",
+    "map50_95": 0.47510229605219134,
+    "map50": 0.6980085263195462,
+    "class_ap": [
+      1.0,
+      0.256453,
+      0.412864,
+      0.296347,
+      0.029503,
+      0.855446
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld3_gentle_on_best52/opt_ld3_gentle_on_best52_epoch0.npz",
+    "sha256": "df3070faa745bdc97763c05e6eab2cce0c449d173e4415199962a4cf3c29d418"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "grouping": "Four consecutive groups of 25 in numeric filename order; no acquisition batch metadata assumed. Empty scores mean a class was absent.",
+  "sources": {
+    "mirror": "runs/obb_v10_night/verified_mirror14/candidate/onnx_val.npz",
+    "soup": "runs/obb_v10_night/verified_soup/candidate/onnx_val.npz",
+    "exp0": "runs/obb_v8_probes/exp0/eval/epoch7.npz",
+    "transfer_s": "runs/obb_v10_night/refine_s_transfer_18/eval/epoch0.npz"
+  },
+  "rows": [
+    {
+      "omitted": [
+        "C1_584.bmp.bmp",
+        "C1_2574.bmp.bmp"
+      ],
+      "retained_gt": [
+        0,
+        8,
+        27,
+        27,
+        24,
+        18
+      ],
+      "scores": {}
+    },
+    {
+      "omitted": [
+        "C1_2586.bmp.bmp",
+        "C1_2810.bmp.bmp"
+      ],
+      "retained_gt": [
+        11,
+        10,
+        22,
+        20,
+        20,
+        19
+      ],
+      "scores": {
+        "mirror": 52.080191932723785,
+        "soup": 51.34347446184015,
+        "exp0": 50.9820103121884,
+        "transfer_s": 51.42128958659394
+      }
+    },
+    {
+      "omitted": [
+        "C1_2814.bmp.bmp",
+        "C1_3062.bmp.bmp"
+      ],
+      "retained_gt": [
+        11,
+        10,
+        24,
+        15,
+        16,
+        17
+      ],
+      "scores": {
+        "mirror": 52.05996447630111,
+        "soup": 51.99625148825098,
+        "exp0": 51.51639934903136,
+        "transfer_s": 52.9252476484459
+      }
+    },
+    {
+      "omitted": [
+        "C1_3114.bmp.bmp",
+        "C1_4977.bmp.bmp"
+      ],
+      "retained_gt": [
+        11,
+        2,
+        32,
+        25,
+        18,
+        9
+      ],
+      "scores": {
+        "mirror": 51.61675535157967,
+        "soup": 49.19521910023841,
+        "exp0": 49.75976966270802,
+        "transfer_s": 52.91262414233996
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "args": {
+    "weights": "runs/obb_morning_soup/u6_r2_best.pt",
+    "data": "runs/obb_v8_probes/data/data.yaml",
+    "epochs": 8,
+    "lr": 0.0001,
+    "batch": 8,
+    "workers": 4,
+    "device": "0",
+    "seed": 83,
+    "kld_alpha": 0.25,
+    "angle_gain": 0.2,
+    "neg_cls_weight": "1,0.6,1,1,0.5,1",
+    "scale": 0.12,
+    "translate": 0.04,
+    "name": "opt2_report_s06_u6",
+    "labels_dir": "runs/obb_v8_probes/data/labels/val",
+    "no_eval": false,
+    "eval_device": "0",
+    "teachers": "runs/obb_v10_night/refine_s_transfer_06/weights/best.pt",
+    "kd_temp": 10.0,
+    "kd_gain": 1.0,
+    "plain_loss": false
+  },
+  "loss_cfg": {
+    "kld_alpha": 0.25,
+    "angle_gain": 0.2,
+    "neg_cls_weight": [
+      1.0,
+      0.6,
+      1.0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "teachers": [
+      "runs/obb_v10_night/refine_s_transfer_06/weights/best.pt"
+    ],
+    "kd_temp": 10.0,
+    "kd_gain": 1.0,
+    "plain_loss": false
+  }
+}

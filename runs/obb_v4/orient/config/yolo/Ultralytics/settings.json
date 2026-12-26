@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "/home/wxx/my_project/bs1/datasets",
+  "weights_dir": "/home/wxx/my_project/bs1/weights",
+  "runs_dir": "/home/wxx/my_project/bs1/runs",
+  "uuid": "fcf997f73a9993f44292ef2a67f6ae8fc79e7d13f1f7a573c622e933e55a45b7",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

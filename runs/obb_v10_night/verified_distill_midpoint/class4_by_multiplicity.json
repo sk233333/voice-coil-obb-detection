@@ -1,0 +1,50 @@
+{
+  "baseline": {
+    "single": {
+      "tp": 5,
+      "fp": 23,
+      "hits": [
+        "C1_2522.bmp.bmp",
+        "C1_2816.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2927.bmp.bmp",
+        "C1_2987.bmp.bmp"
+      ]
+    },
+    "multi": {
+      "tp": 0,
+      "fp": 4,
+      "hits": []
+    },
+    "negative": {
+      "tp": 0,
+      "fp": 3,
+      "hits": []
+    }
+  },
+  "candidate": {
+    "single": {
+      "tp": 7,
+      "fp": 23,
+      "hits": [
+        "C1_2522.bmp.bmp",
+        "C1_2589.bmp.bmp",
+        "C1_2737.bmp.bmp",
+        "C1_2816.bmp.bmp",
+        "C1_2872.bmp.bmp",
+        "C1_2927.bmp.bmp",
+        "C1_2987.bmp.bmp"
+      ]
+    },
+    "multi": {
+      "tp": 0,
+      "fp": 6,
+      "hits": []
+    },
+    "negative": {
+      "tp": 0,
+      "fp": 3,
+      "hits": []
+    }
+  }
+}

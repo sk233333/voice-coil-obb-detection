@@ -1,0 +1,136 @@
+{
+  "candidate": {
+    "name": "refine_s_transfer_00/epoch0",
+    "weight": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_s_transfer_00/weights/epoch0.pt",
+    "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_s_transfer_00/eval/epoch0.npz",
+    "map": 0.5038775688857131,
+    "classes": [
+      1.0,
+      0.2893210749646393,
+      0.3254650942537863,
+      0.3795294306362462,
+      0.033900308509111785,
+      0.9950495049504952
+    ],
+    "tp4": 6,
+    "fp4": 44
+  },
+  "comparison": {
+    "baseline": {
+      "polygon_mAP50": 0.713795521336371,
+      "polygon_mAP50_95": 0.5090053822335544,
+      "classes": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.6083451202263084,
+          "AP50_95": 0.22970139871129974
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.8339951967546985,
+          "AP50_95": 0.47141717023659496
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.7202254587656041,
+          "AP50_95": 0.3196279215430309
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.1247078023166198,
+          "AP50_95": 0.03778625295540495
+        },
+        "Coil_missing": {
+          "AP50": 0.9954995499549956,
+          "AP50_95": 0.9954995499549956
+        }
+      }
+    },
+    "candidate": {
+      "polygon_mAP50": 0.7008657991181307,
+      "polygon_mAP50_95": 0.5038775688857131,
+      "classes": {
+        "Normal_Coil": {
+          "AP50": 1.0,
+          "AP50_95": 1.0
+        },
+        "Coil_displacement": {
+          "AP50": 0.5898161244695898,
+          "AP50_95": 0.2893210749646393
+        },
+        "Left_Pad_Stray_Copper": {
+          "AP50": 0.8303921933546738,
+          "AP50_95": 0.3254650942537863
+        },
+        "Right_Pad_Stray_Copper": {
+          "AP50": 0.6895477482290469,
+          "AP50_95": 0.3795294306362462
+        },
+        "Coil_Stray_Copper": {
+          "AP50": 0.09543872865547423,
+          "AP50_95": 0.033900308509111785
+        },
+        "Coil_missing": {
+          "AP50": 1.0,
+          "AP50_95": 0.9950495049504952
+        }
+      }
+    },
+    "polygon_mAP50_95_delta": -0.0051278133478412525,
+    "paired_image_bootstrap_95pct": [
+      -0.0312138353909771,
+      0.02154666425078507
+    ],
+    "class_AP50_95_delta": {
+      "Normal_Coil": 0.0,
+      "Coil_displacement": 0.059619676253339596,
+      "Left_Pad_Stray_Copper": -0.1459520759828087,
+      "Right_Pad_Stray_Copper": 0.05990150909321529,
+      "Coil_Stray_Copper": -0.003885944446293163,
+      "Coil_missing": -0.0004500450045005211
+    },
+    "class_paired_image_bootstrap_95pct": {
+      "Normal_Coil": [
+        0.0,
+        0.0
+      ],
+      "Coil_displacement": [
+        -0.031490099009900976,
+        0.12574257425742574
+      ],
+      "Left_Pad_Stray_Copper": [
+        -0.22081690534347836,
+        -0.05458838296831798
+      ],
+      "Right_Pad_Stray_Copper": [
+        -0.0053156654773426504,
+        0.13501944891116946
+      ],
+      "Coil_Stray_Copper": [
+        -0.05435750311384738,
+        0.06448926112849375
+      ],
+      "Coil_missing": [
+        -0.011881188118811881,
+        0.013431769263883238
+      ]
+    },
+    "bootstrap_seed": 17,
+    "resamples_used": 2000,
+    "resamples_missing_class_skipped": 0,
+    "split_sha256": "bebc8b15153f94ce9d33c7ca8783de4b0632b0305572ab09fbe9a3245fb11500",
+    "versions": "8.3.200",
+    "baseline_sha256": "215e76dc648685058bcfe72e9ae8d3ca4318d2715a2dd1a11982eddcaee7a819",
+    "candidate_sha256": "53345b5a7a94fb550184cc9ac72b960882ca9ec3e53a60e0105ad97811ffefc7"
+  },
+  "gained": [
+    "C1_2927.bmp.bmp",
+    "C1_4977.bmp.bmp"
+  ],
+  "lost": [
+    "C1_2424.bmp.bmp",
+    "C1_3042.bmp.bmp"
+  ],
+  "base_tp": 6,
+  "candidate_tp": 6
+}

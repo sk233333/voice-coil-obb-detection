@@ -1,0 +1,12 @@
+{
+  "images_in_list": 211,
+  "images_actual": 211,
+  "labels_actual": 211,
+  "sorted_order_matches_list": true,
+  "list_file": "runs/obb_v5/lists/e2_seed83.csv",
+  "list_sha256": "85f415cddb7399ef25c328106d58c9927a2a0df45cc0a714ed564e100476ee4b",
+  "labels_dir": "/home/wxx/my_project/bs1/runs/obb_v5/labels_v5/train",
+  "labels_dir_sha256": "7b72267b0a3d0ac90649794d640d043eb3607f09fcdd1d6e3cbd9b47a33a74a0",
+  "dataset_dir": "/home/wxx/my_project/bs1/runs/obb_v5/datasets/e2_seed83",
+  "dataset_yaml_sha256": "45d018c1ee8c36679adbc419a3f141a91a54c8aa40b338aa298e52e354aae956"
+}

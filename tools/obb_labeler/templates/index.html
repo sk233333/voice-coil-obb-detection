@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>音圈 OBB 标注器 · labels_v4_human</title>
+  <link rel="stylesheet" href="/static/style.css?v=20261225d">
+</head>
+<body>
+<div class="app">
+  <!-- 顶部工具栏 -->
+  <header class="toolbar">
+    <div class="brand">OBB 标注器 <span class="dir-badge">{{ labels_dir }}</span></div>
+    <div class="nav-group">
+      <button id="btn-prev" class="btn" title="上一张 (A)">◀ A</button>
+      <div class="file-info" id="file-info">加载中…</div>
+      <button id="btn-next" class="btn" title="下一张 (D)">D ▶</button>
+    </div>
+    <span id="save-status" class="save-status">初始化…</span>
+
+    <div class="sep"></div>
+    <div class="tool-group">
+      <button class="btn tool-btn active" data-tool="edit" title="选择/移动/编辑顶点 (V)">选择 V</button>
+      <button class="btn tool-btn" data-tool="rect" title="拖拽画轴对齐矩形 (R)">正框 R</button>
+      <button class="btn tool-btn" data-tool="rot" title="旋转框：拖拽快速画正框，或 点起点→点终点→点宽度 (O)">旋转 O</button>
+      <button class="btn tool-btn" data-tool="poly" title="依次点击 4 个顶点 (P / W)">四点 P</button>
+      <button class="btn tool-btn" data-tool="pan" title="拖动平移画布 (H / 空格)">抓手 H</button>
+    </div>
+
+    <div class="sep"></div>
+    <div class="tool-group">
+      <button class="btn" id="btn-undo" title="撤销 (Ctrl+Z)">↶</button>
+      <button class="btn" id="btn-redo" title="重做 (Ctrl+Y)">↷</button>
+      <button class="btn" id="btn-dup" title="复制选中框到本图 (Ctrl+D)">复制</button>
+      <button class="btn btn-accent" id="btn-snap" title="吸附到铜线窄走廊：2/3保留焊盘端锚点并向外延伸（不强并全焊盘），4类只贴线；可 Ctrl+Z 撤销">🧲 吸附</button>
+    </div>
+
+    <div class="sep"></div>
+    <div class="tool-group">
+      <button class="btn" id="btn-zoom-out" title="缩小">−</button>
+      <span id="zoom-label" class="zoom-label">100%</span>
+      <button class="btn" id="btn-zoom-in" title="放大">＋</button>
+      <button class="btn" id="btn-fit" title="适应窗口 (F)">适应 F</button>
+      <button class="btn" id="btn-100" title="原图 100% 像素">1:1</button>
+    </div>
+    <div class="flex-spacer"></div>
+    <button class="btn" id="btn-help" title="快捷键与操作指南">?</button>
+    <button class="btn btn-dark" id="btn-audit">全库审计</button>
+  </header>
+
+  <div class="workspace">
+    <!-- 左侧图片列表 -->
+    <aside class="left-panel">
+      <div class="progress-box">
+        <div class="prog-line"><span>已复核 <b id="st-acc">0</b>/700</span><span id="st-sub">未复核 700</span></div>
+        <div class="prog-bar"><div id="prog-fill" style="width:0%"></div></div>
+        <div class="prog-flags">
+          <span id="st-warn" class="flag-warn">0 图有提示</span>
+          <span id="st-hard" class="flag-hard">0 图被拦截</span>
+        </div>
+      </div>
+      <div class="filter-box">
+        <input type="text" id="search-input" placeholder="搜索编号，如 2764 / 3862">
+        <select id="filter-select">
+          <option value="all">全部图片 (700)</option>
+          <option value="unreviewed">未复核</option>
+          <option value="accepted">已复核</option>
+          <option value="flagged">待确认</option>
+          <option value="warn">有质检提示</option>
+          <option value="risk_wide">⚠ 2/3类宽框 (&gt;60@640，官方22~46)</option>
+          <option value="risk_wide130">⚠ 2/3类严重宽框 (&gt;90@640)</option>
+          <option value="risk_long_pad">⚠ 2/3类过长巨框 (&gt;1300px，疑跨线圈)</option>
+          <option value="risk_overlap">⚠ 框之间重叠交叉</option>
+          <option value="risk_tpl_size">⚠ 0/5类尺寸偏离官方模板</option>
+          <option value="batch_05">↺ 本次批量模板修正的图 (0/5类)</option>
+          <option value="risk_pad4">⚠ 4类跨盘重叠 (&gt;12%)</option>
+          <option value="risk_split">⚠ 疑似一根线拆成多框</option>
+          <option value="hard">有拦截（未写入标签）</option>
+          <option value="cls0">含 0 类（正常无缺陷）</option>
+          <option value="cls1">含 1 类（位移）</option>
+          <option value="cls2">含 2 类（左焊盘杂铜）</option>
+          <option value="cls3">含 3 类（右焊盘杂铜）</option>
+          <option value="cls4">含 4 类（主线杂铜）</option>
+          <option value="cls5">含 5 类（线圈缺失）</option>
+          <option value="train211">在 211 精选训练清单</option>
+        </select>
+      </div>
+      <div id="item-list" class="item-list"></div>
+      <div class="legend-mini">
+        <span style="color:#94a3b8">■0常</span><span style="color:#e879f9">■1移</span><span style="color:#38bdf8">■2左</span><span style="color:#fb923c">■3右</span><span style="color:#4ade80">■4杂</span><span style="color:#eab308">■5缺</span>
+      </div>
+    </aside>
+
+    <!-- 中央列：上方纯画布 + 底部独立控制栏（不遮挡图像） -->
+    <div class="center-col">
+      <div class="center-wrap" id="center-wrap">
+        <canvas id="cv" tabindex="0"></canvas>
+        <div id="draw-hint" class="draw-hint hidden"></div>
+        <div id="toasts" class="toasts"></div>
+      </div>
+      <div class="canvas-bottom-bar">
+        <div class="canvas-bottom-left">
+          <label><input type="checkbox" id="ck-pads" checked> 焊盘轮廓</label>
+          <label><input type="checkbox" id="ck-copper"> 铜线掩膜</label>
+          <label><input type="checkbox" id="ck-fill" checked> 填充</label>
+          <label><input type="checkbox" id="ck-label" checked> 标签字</label>
+          <label><input type="checkbox" id="ck-cross" checked> 十字线</label>
+          <label><input type="checkbox" id="ck-raw"> 原图</label>
+          <label class="slider-lab">亮度 <input type="range" id="rg-bright" min="70" max="220" value="100"></label>
+          <label class="slider-lab">对比 <input type="range" id="rg-contrast" min="80" max="170" value="100"></label>
+        </div>
+        <button id="btn-reset-view" class="btn tiny" type="button" title="恢复图像居中适应窗口，并复位页面滚动位置">复位画面</button>
+        <div id="status-bar" class="status-bar">坐标 (-,-)</div>
+      </div>
+    </div>
+
+    <!-- 右侧标注与质检面板 -->
+    <aside class="right-panel">
+      <section class="card">
+        <div class="btn-col">
+          <button class="btn btn-green big" id="btn-accept">✔ 已复核并下一张 (Q)</button>
+          <button class="btn btn-orange big" id="btn-flag">⚑ 待确认并下一张 (X)</button>
+          <div class="btn-row">
+            <button class="btn" id="btn-reset" title="恢复为 labels_v3 初始框，可 Ctrl+Z 撤销 (U)">↺ 恢复初始 (U)</button>
+            <button class="btn" id="btn-del" title="删除选中框 (Delete)">🗑 删除框</button>
+          </div>
+        </div>
+        <textarea id="note-input" rows="2" placeholder="备注（自动保存）：为什么改这个框？"></textarea>
+      </section>
+
+      <section class="card">
+        <div class="card-title">类别 <span class="muted small">选中框按数字改类；未选中按数字设默认类</span></div>
+        <div id="cls-buttons" class="cls-grid"></div>
+        <div id="cls-rule" class="cls-rule"></div>
+        <details class="cls-ref" open>
+          <summary>官方类别标准对照（0–5）</summary>
+          <div class="cls-ref-list">
+            <div><b style="color:#64748b">0</b> <code>Normal_Coil</code><span>完整产品无缺陷</span></div>
+            <div><b style="color:#a21caf">1</b> <code>Coil_displacement</code><span>主线圈位置偏移</span></div>
+            <div><b style="color:#0284c7">2</b> <code>Left_Pad_Stray_Copper</code><span>左焊盘存在杂乱或超长铜线</span></div>
+            <div><b style="color:#ea580c">3</b> <code>Right_Pad_Stray_Copper</code><span>右焊盘存在杂乱或超长铜线</span></div>
+            <div><b style="color:#16a34a">4</b> <code>Coil_Stray_Copper</code><span>主线圈存在杂铜</span></div>
+            <div><b style="color:#ca8a04">5</b> <code>Coil_missing</code><span>线圈缺失</span></div>
+          </div>
+        </details>
+      </section>
+
+      <section class="card grow-card">
+        <div class="card-title">本图框列表 <span id="shape-count" class="muted"></span>
+          <button class="btn tiny" id="btn-add-manual" title="用当前类别添加一个框再微调">+ 加框</button>
+        </div>
+        <div id="shape-list" class="shape-list"></div>
+      </section>
+
+      <section class="card qc-card">
+        <div class="card-title">实时质检 <span id="qc-badge" class="qc-badge">0</span></div>
+        <div id="qc-list" class="qc-list"></div>
+        <div class="rule-tips">
+          <b>硬拦截（不写正式 txt）</b>：1+5 同图互斥、0 类与其他框混图、四点自交/退化。<br>
+          <b>软提醒（可保存，需人工确认）</b>：0/5 类偏离官方模板尺寸、2/3 短边&gt;60px@640 或长边&gt;1300px、4 类过宽/入盘&gt;12%、2/3/4 铜线框之间重叠&gt;5%（与 1/5 线圈大区域框重叠不报）、重复框/疑似拆线。2/3 不再要求焊盘覆盖≥99.5%（官方实测 19%~92%）。<br>
+          <b>待确认/未复核不会删标签文件</b>；编辑结果保存在 data/labels_v4_human，不改动 labels_v3。
+        </div>
+      </section>
+    </aside>
+  </div>
+</div>
+
+<!-- 帮助弹窗 -->
+<div id="modal-help" class="modal hidden">
+  <div class="modal-body">
+    <div class="modal-head">快捷键与操作指南 <button class="btn tiny" data-close="modal-help">关闭</button></div>
+    <div class="help-grid">
+      <div>
+        <h4>工具与绘图</h4>
+        <p><b>V</b> 选择/编辑（拖框移动、拖角/边调大小、拖顶部圆柄旋转）</p>
+        <p><b>R</b> 正框：按住左键拖出矩形</p>
+        <p><b>O</b> 旋转框：① 直接拖拽出正框后微调；或 ② 点起点 → 点终点定长轴 → 移动鼠标定宽后点击完成</p>
+        <p><b>P / W</b> 四点框：依次点击 4 个顶点后，自动规整为最小外接标准旋转矩形（保证训练 GT 与评测多边形一致）</p>
+        <p><b>Alt + 滚轮</b>：旋转选中框（±0.5°，加 Shift 为 ±5°）——贴斜铜线最快</p>
+        <p><b>[ / ]</b>：旋转选中框 ∓1°（Shift 为 5°）；<b>方向键</b>：平移选中框 1px（Shift 10px）</p>
+        <p><b>滚轮</b> 以鼠标为中心缩放；<b>右键/中键拖动</b> 或 <b>按住空格</b> 平移；<b>F</b> 适应窗口</p>
+      </div>
+      <div>
+        <h4>改类、删除、历史</h4>
+        <p><b>0 ~ 5</b>：有选中框时把该框改为对应类别；无选中框时设为下次画框的默认类别</p>
+        <p><b>Delete</b> 删除选中框；<b>Ctrl+D</b> 本图复制；<b>Ctrl+C / Ctrl+V</b> 复制/粘贴框</p>
+        <p><b>Ctrl+Z / Ctrl+Y</b> 撤销 / 重做</p>
+        <p><b>Esc</b> 取消正在画的框 / 取消选择</p>
+        <h4>翻页与复核状态</h4>
+        <p><b>A / D</b> 上一张 / 下一张（尊重左侧筛选，未选框时 ← → 也可翻页）</p>
+        <p><b>Q</b> 已复核并跳下一张（有硬错误拦截时不会跳，先解决冲突）</p>
+        <p><b>X</b> 标为待确认并跳下一张（<b>不会删除标签文件</b>）</p>
+        <p><b>U</b> 恢复为 labels_v3 初始框（可撤销）；<b>Ctrl+S</b> 立即保存</p>
+      </div>
+      <div>
+        <h4>铜线吸附按钮 🧲</h4>
+        <p>选中一个框后点「铜线吸附」：在框附近找铜色像素带、精修铜线方向与整线范围。</p>
+        <p>2/3 类保留你框在焊盘一端的锚点，只沿铜线窄走廊<b>向外</b>延伸（不强并整片焊盘、不反向跨线圈拉巨框，短边限制在 90~200px 官方实测区间）；4 类只贴铜线窄框。</p>
+        <p>结果保持画面内标准矩形，可 Ctrl+Z 撤销。2/3 画框建议：先把框一端放在焊盘缺陷/铜线根部（约盘局部，不必全焊盘），另一端沿伸出铜线拖到端点；跨线圈的长铜线另画 4 类框。</p>
+        <h4>辅助图层</h4>
+        <p><b>焊盘轮廓</b>：白虚线勾出左右焊盘银白区，便于核对焊盘基点位置（2/3 类不必包全整片焊盘，勿为含焊盘而外扩）。</p>
+        <p><b>铜线掩膜</b>：品红/亮黄叠加自动检出的铜色像素，帮助看清单根细线端点。</p>
+        <p>图片默认 gamma 0.4 提亮（全分辨率 2500×2480）；「原图」勾选、亮度/对比度调节位于画布正下方的独立控制栏，不会遮挡图像。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 审计弹窗 -->
+<div id="modal-audit" class="modal hidden">
+  <div class="modal-body">
+    <div class="modal-head">全库标签审计（基于当前最新保存结果） <button class="btn tiny" data-close="modal-audit">关闭</button></div>
+    <div id="audit-content" class="audit-content">正在计算…</div>
+  </div>
+</div>
+
+<script src="/static/app.js?v=20261225g"></script>
+</body>
+</html>

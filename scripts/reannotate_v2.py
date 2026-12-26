@@ -99,6 +99,52 @@ def box_from_pts(allp, margin, w, h):
     return box.astype(np.float32), (float(rw + 2 * margin), float(rh + 2 * margin), float(ang))
 
 
+def box_from_pts_anchored(allp, margin, w, h, anchor_pts):
+    """同 box_from_pts，但框出画时沿长轴收缩出画端、保持含焊盘的近端不动。
+
+    直接把四角独立 clip 到画面内会改变长边方向、把焊盘顶点切到框外；
+    这里固定靠近 anchor（焊盘）的一端，只把远端缩回画面内。
+    """
+    (cx, cy), (rw, rh), ang = cv2.minAreaRect(np.asarray(allp, np.float32))
+    if rw < rh:
+        rw, rh = rh, rw
+        ang += 90.0
+    rw += 2 * margin
+    rh += 2 * margin
+    box = cv2.boxPoints(((cx, cy), (rw, rh), ang))
+    if box[:, 0].min() >= 0 and box[:, 0].max() <= w and box[:, 1].min() >= 0 and box[:, 1].max() <= h:
+        return box.astype(np.float32), (float(rw), float(rh), float(ang))
+    a = math.radians(ang)
+    u = np.array([math.cos(a), math.sin(a)], np.float64)
+    v = np.array([-u[1], u[0]], np.float64)
+    c = np.array([cx, cy], np.float64)
+    ac = np.asarray(anchor_pts, np.float64).mean(0)
+    e1, e2 = c + 0.5 * rw * u, c - 0.5 * rw * u
+    near = e1 if np.linalg.norm(e1 - ac) <= np.linalg.norm(e2 - ac) else e2
+    d = (near - c) / (np.linalg.norm(near - c) + 1e-9)   # 由中心指向焊盘端
+    dd = -d                                              # 由焊盘端指向出画远端
+    t_max = rw
+    for s in (-0.5 * rh, 0.5 * rh):
+        p = near + s * v
+        for axis, lo, hi in ((0, 0.0, float(w)), (1, 0.0, float(h))):
+            if abs(dd[axis]) < 1e-9:
+                continue
+            t_lim = ((hi if dd[axis] > 0 else lo) - p[axis]) / dd[axis]
+            t_max = min(t_max, t_lim)
+    length = float(max(t_max, 0.0))
+    if length <= 1.0:
+        box[:, 0] = np.clip(box[:, 0], 0, w)
+        box[:, 1] = np.clip(box[:, 1], 0, h)
+        return box.astype(np.float32), (float(rw), float(rh), float(ang))
+    pts = np.array([near - 0.5 * rh * v,
+                    near + 0.5 * rh * v,
+                    near + 0.5 * rh * v + length * dd,
+                    near - 0.5 * rh * v + length * dd], np.float32)
+    pts[:, 0] = np.clip(pts[:, 0], 0, w)
+    pts[:, 1] = np.clip(pts[:, 1], 0, h)
+    return pts, (float(length), float(rh), float(ang))
+
+
 def poly_area(pts):
     n = len(pts)
     s = 0.0
@@ -277,6 +323,47 @@ def line_cluster(cu, old_pts, padmask, w, h):
                  "seed_elong": round(elong, 1), "cands": len(cands)}
 
 
+def hough_corridor_pts(P, pad_hull, half=110, min_len=180, max_gap=40, min_px=30):
+    """用旧框内铜色像素的最长 Hough 线段定方向，取该线两侧 ±half 走廊内的像素。
+
+    取代旧 fallback 中把旧框四角 old_pts 并入点集的做法：旧框若本身是宽/轴对齐框，
+    四角会把 minAreaRect 撑肥拉正。这里只沿真实铜线方向取像素，再用焊盘凸包定宽。
+    """
+    m = (P > 0).astype(np.uint8) * 255
+    if int(m.sum()) < 200:
+        return None
+    m = cv2.dilate(m, np.ones((3, 3), np.uint8))
+    lines = cv2.HoughLinesP(m, 1, np.pi / 180, threshold=80,
+                            minLineLength=min_len, maxLineGap=max_gap)
+    if lines is None:
+        return None
+    lines = np.asarray(lines).reshape(-1, 4)
+    best = max(lines, key=lambda l: math.hypot(float(l[2] - l[0]), float(l[3] - l[1])))
+    x1, y1, x2, y2 = [float(v) for v in best]
+    u = np.array([x2 - x1, y2 - y1], np.float64)
+    u = u / (np.linalg.norm(u) + 1e-9)
+    v = np.array([-u[1], u[0]], np.float64)
+    pc = np.asarray(pad_hull, np.float64).mean(0)
+    ys, xs = np.nonzero(P)
+    if len(xs) == 0:
+        return None
+    rel = np.stack([xs - pc[0], ys - pc[1]], 1).astype(np.float64)
+    t = rel @ v
+    sel = np.abs(t) <= half
+    if int(sel.sum()) < min_px:
+        return None
+    return np.stack([xs[sel], ys[sel]], 1).astype(np.float32)
+
+
+def centerline_pts(old_pts, n=5):
+    """沿旧框主轴+中心生成 n 个窄带中心点（不并入四角）。"""
+    (ocx, ocy), (orw, orh), oang = rect_dims(old_pts)
+    a = math.radians(oang)
+    u = np.array([math.cos(a), math.sin(a)], np.float64)
+    ts = np.linspace(-0.5, 0.5, n) * orw
+    return np.array([[ocx + t * u[0], ocy + t * u[1]] for t in ts], np.float32)
+
+
 def pad_blocks_for(pads, center, u, half, padmask_pts=None):
     """焊盘凸包在 (center,u,v) 坐标 s 轴上的投影区间（|t|<=half 部分），作延伸障碍。"""
     u = np.asarray(u, np.float64)
@@ -372,16 +459,35 @@ def relabel_one(c, w, h, maps, cu, cu_pts, padmask):
         else:
             use_old = True
         if use_old:
-            line_pts = old_pts
-            mode = "fallback_geom"
+            # 1.1 新逻辑：禁止把旧框四角 old_pts 并入点集。优先用旧框内铜色像素
+            # 的最长线段定方向取走廊像素；取不到时沿旧框主轴+中心生成窄带中心线。
+            line_pts = hough_corridor_pts(P, pad_hull)
+            if line_pts is not None:
+                mode = "fallback_corridor"
+            else:
+                line_pts = centerline_pts(old_pts, n=5)
+                mode = "fallback_centerline"
         else:
             line_pts = sp
         allp = np.vstack([np.asarray(line_pts, np.float32), pad_hull])
-        box, dims = box_from_pts(allp, MARGIN_23, w, h)
+        box, dims = box_from_pts_anchored(allp, MARGIN_23, w, h, pad_hull)
+        # 1.2 现存宽框（短边 > 110px@640）统一用走廊逻辑重算，避免旧像素集把框撑肥
+        short640 = dims[1] * 640.0 / w
+        if not use_old and short640 > 110:
+            ref = hough_corridor_pts(P, pad_hull)
+            if ref is not None:
+                box2, dims2 = box_from_pts_anchored(
+                    np.vstack([ref, pad_hull]), MARGIN_23, w, h, pad_hull)
+                if dims2[1] < dims[1] and points_in_box(box2, pad_hull) >= 0.995:
+                    box, dims = box2, dims2
+                    mode = "pixels+pad_corridor"
+        short640 = dims[1] * 640.0 / w
         padcov = points_in_box(box, pad_hull)
         info.update({"mode": mode, "pad_cover": round(padcov, 3)})
         if padcov < 0.995:
             info["flag_pad_miss"] = True
+        if short640 > 130:
+            info["flag_wide_box"] = True
     else:
         both_pads = np.vstack([maps["pads"]["L"].astype(np.float32),
                                maps["pads"]["R"].astype(np.float32)])
@@ -552,7 +658,8 @@ def main():
         out_dir.mkdir(parents=True, exist_ok=True)
         keys = ["id", "split", "file", "cls", "mode", "axis", "old_len", "old_w", "old_ang",
                 "new_len", "new_w", "new_ang", "len_ratio", "area_ratio", "pad_cover",
-                "pad_cov_in_box", "old_pad_ov", "flag_pad_miss", "flag_4_has_pad", "cluster"]
+                "pad_cov_in_box", "old_pad_ov", "flag_pad_miss", "flag_4_has_pad",
+                "flag_wide_box", "cluster"]
         with open(out_dir / "boxes_v2.csv", "w", newline="", encoding="utf-8-sig") as f:
             wr = csv.DictWriter(f, fieldnames=keys, extrasaction="ignore")
             wr.writeheader()
@@ -566,6 +673,8 @@ def main():
                 flags["pad_miss"] += 1
             if r.get("flag_4_has_pad"):
                 flags["4_has_pad"] += 1
+            if r.get("flag_wide_box"):
+                flags["wide_box"] += 1
             if r.get("cls") in (2, 3, 4):
                 lr = r.get("len_ratio") or 0
                 if lr < 0.85:

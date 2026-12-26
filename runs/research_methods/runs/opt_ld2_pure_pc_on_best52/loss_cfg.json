@@ -1,0 +1,44 @@
+{
+  "args": {
+    "weights": "runs/research_methods/soups/e16/r_top2_u6_65.pt",
+    "data": "runs/polar_copymove_data/data.yaml",
+    "epochs": 12,
+    "lr": 4e-05,
+    "batch": 8,
+    "workers": 4,
+    "device": "0",
+    "seed": 413,
+    "kld_alpha": 0.25,
+    "angle_gain": 0.2,
+    "neg_cls_weight": "1,0.6,1,1,0.5,1",
+    "scale": 0.06,
+    "translate": 0.02,
+    "name": "opt_ld2_pure_pc_on_best52",
+    "labels_dir": "runs/obb_v8_probes/data/labels/val",
+    "no_eval": false,
+    "eval_device": "0",
+    "teachers": "runs/obb_v10_night/refine_s_transfer_06/weights/best.pt,runs/obb_morning_soup/u6_r2_best.pt",
+    "kd_temp": 10.0,
+    "kd_gain": 1.5,
+    "plain_loss": true
+  },
+  "loss_cfg": {
+    "kld_alpha": 0.25,
+    "angle_gain": 0.2,
+    "neg_cls_weight": [
+      1.0,
+      0.6,
+      1.0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "teachers": [
+      "runs/obb_v10_night/refine_s_transfer_06/weights/best.pt",
+      "runs/obb_morning_soup/u6_r2_best.pt"
+    ],
+    "kd_temp": 10.0,
+    "kd_gain": 1.5,
+    "plain_loss": true
+  }
+}

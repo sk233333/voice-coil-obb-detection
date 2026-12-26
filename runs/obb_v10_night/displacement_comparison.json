@@ -1,0 +1,26 @@
+[
+  {
+    "tag": "verified",
+    "archive": "runs/obb_v10_night/verified_soup/candidate/onnx_val.npz",
+    "mAP": 0.5090053822335544,
+    "ap1": 0.22970139871129974,
+    "ap50": 0.6083451202263084,
+    "ap75": 0.054455445544554455,
+    "tp": 7,
+    "fp": 8,
+    "fp_on_negative": 0,
+    "gt": 10
+  },
+  {
+    "tag": "best_displacement",
+    "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/s_transfer/eval/epoch40.npz",
+    "mAP": 0.4866734336731285,
+    "ap1": 0.29787835926449785,
+    "ap50": 0.5898161244695898,
+    "ap75": 0.10891089108910891,
+    "tp": 6,
+    "fp": 2,
+    "fp_on_negative": 0,
+    "gt": 10
+  }
+]

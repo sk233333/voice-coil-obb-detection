@@ -1,0 +1,182 @@
+[
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch5.pt",
+    "map50_95": 0.50643426515722,
+    "map50": 0.7113304990432353,
+    "class_ap": [
+      1.0,
+      0.253112,
+      0.424445,
+      0.356081,
+      0.026125,
+      0.978843
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch5.npz",
+    "sha256": "b0d495e0134898e7090203ff6b7166cad703d803460e9a9c29f0ef4825dd50a1"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch4.pt",
+    "map50_95": 0.5054221128230422,
+    "map50": 0.7010845362822208,
+    "class_ap": [
+      1.0,
+      0.253112,
+      0.423446,
+      0.353699,
+      0.023433,
+      0.978843
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch4.npz",
+    "sha256": "df4306195a6f09281febc833da438b66cceaf74f087d91da3aad852026cebf9f"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch6.pt",
+    "map50_95": 0.5049432037733067,
+    "map50": 0.7108530557370538,
+    "class_ap": [
+      1.0,
+      0.253112,
+      0.428924,
+      0.365076,
+      0.025932,
+      0.956616
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch6.npz",
+    "sha256": "6df783d78b29d2bd13a860ed3706266af5f2b54acfbbc2d6fe4cdcb14c4dc46c"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch11.pt",
+    "map50_95": 0.4997593573421272,
+    "map50": 0.7003483158069591,
+    "class_ap": [
+      1.0,
+      0.245686,
+      0.428901,
+      0.374737,
+      0.019974,
+      0.929258
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch11.npz",
+    "sha256": "de46d3cf753e9b4557fbadb38512cfb6bab4b8532f2f111167ea8fa1a44d1e60"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch10.pt",
+    "map50_95": 0.49925900239307003,
+    "map50": 0.7012880538727876,
+    "class_ap": [
+      1.0,
+      0.245686,
+      0.428117,
+      0.379912,
+      0.020814,
+      0.921024
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch10.npz",
+    "sha256": "508cc538b30539be00222625dc81f59761bf59549022283cea269f9622f1cef8"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch2.pt",
+    "map50_95": 0.4970470124531314,
+    "map50": 0.7129892935678388,
+    "class_ap": [
+      1.0,
+      0.259717,
+      0.421112,
+      0.323952,
+      0.019869,
+      0.957632
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch2.npz",
+    "sha256": "d72dd79a1223062a8e8523f248fd3348a234522610a6f45d1cb3b17b2bffb386"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch1.pt",
+    "map50_95": 0.4970184166803307,
+    "map50": 0.6915257385663618,
+    "class_ap": [
+      1.0,
+      0.236557,
+      0.421072,
+      0.338376,
+      0.007263,
+      0.978843
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch1.npz",
+    "sha256": "9dc5c9d04f243bc37f41005f880755f6eaabf4323c4d5639752861d4950de819"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch7.pt",
+    "map50_95": 0.4969871397804578,
+    "map50": 0.71336863637918,
+    "class_ap": [
+      1.0,
+      0.253112,
+      0.430882,
+      0.366119,
+      0.021216,
+      0.910595
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch7.npz",
+    "sha256": "b0844a647423649afdf304652fb1c026df530cf02e83f151070ab2af8d572c66"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch8.pt",
+    "map50_95": 0.4968165555803949,
+    "map50": 0.7043900165637708,
+    "class_ap": [
+      1.0,
+      0.245686,
+      0.428071,
+      0.384878,
+      0.021383,
+      0.900881
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch8.npz",
+    "sha256": "1666eb4da2af211acfb025e4a6337591f3090a6cf17aef92c4cc7c2741831f94"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch3.pt",
+    "map50_95": 0.4959653256755509,
+    "map50": 0.7058308990239683,
+    "class_ap": [
+      1.0,
+      0.227369,
+      0.429228,
+      0.358057,
+      0.019505,
+      0.941632
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch3.npz",
+    "sha256": "4d355be9c4c9afc41ea6810a18aac5355fc0d9c234177fcb40c049e915c09aee"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch9.pt",
+    "map50_95": 0.4957030898172951,
+    "map50": 0.7020002771280319,
+    "class_ap": [
+      1.0,
+      0.24215,
+      0.429698,
+      0.377087,
+      0.020837,
+      0.904447
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch9.npz",
+    "sha256": "b5ece21a7f17d2aa46297551445209fe6874d03c511f1eca765f859dc9af0f96"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/weights/epoch0.pt",
+    "map50_95": 0.4883559601348057,
+    "map50": 0.6917214326219218,
+    "class_ap": [
+      1.0,
+      0.243366,
+      0.397045,
+      0.285026,
+      0.011675,
+      0.993024
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/opt_ld2_pure_pc_on_best52/opt_ld2_pure_pc_on_best52_epoch0.npz",
+    "sha256": "a1e7a60b248d621f7b050583d27cf3e56a695fddf71c274d62b5033c1d715cf5"
+  }
+]

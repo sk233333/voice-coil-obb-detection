@@ -1,0 +1,93 @@
+[
+  {
+    "name": "r_top4_ep14x2_u6",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top4_ep14x2_u6.pt",
+    "map50_95": 0.5285726368420287,
+    "class_ap": [
+      1.0,
+      0.275757,
+      0.466102,
+      0.391376,
+      0.054137,
+      0.984064
+    ]
+  },
+  {
+    "name": "r_top2_u6_65",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+    "map50_95": 0.5285161269478375,
+    "class_ap": [
+      1.0,
+      0.275757,
+      0.463434,
+      0.394264,
+      0.053578,
+      0.984064
+    ]
+  },
+  {
+    "name": "r_top4_u6_65_exact",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top4_u6_65_exact.pt",
+    "map50_95": 0.5284138451620622,
+    "class_ap": [
+      1.0,
+      0.28185,
+      0.4628,
+      0.393116,
+      0.048653,
+      0.984064
+    ]
+  },
+  {
+    "name": "r_top3_u6_65",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top3_u6_65.pt",
+    "map50_95": 0.5279080058492261,
+    "class_ap": [
+      1.0,
+      0.275757,
+      0.467265,
+      0.386207,
+      0.054155,
+      0.984064
+    ]
+  },
+  {
+    "name": "r_top4_ep8_u6",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top4_ep8_u6.pt",
+    "map50_95": 0.5274387455517152,
+    "class_ap": [
+      1.0,
+      0.265149,
+      0.464456,
+      0.39153,
+      0.059435,
+      0.984064
+    ]
+  },
+  {
+    "name": "r_top4_u6_70",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top4_u6_70.pt",
+    "map50_95": 0.5240940894112083,
+    "class_ap": [
+      1.0,
+      0.267624,
+      0.467542,
+      0.367489,
+      0.057351,
+      0.984559
+    ]
+  },
+  {
+    "name": "r_top4_u6_60",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top4_u6_60.pt",
+    "map50_95": 0.5210814345756302,
+    "class_ap": [
+      1.0,
+      0.257086,
+      0.461094,
+      0.368235,
+      0.055762,
+      0.984311
+    ]
+  }
+]

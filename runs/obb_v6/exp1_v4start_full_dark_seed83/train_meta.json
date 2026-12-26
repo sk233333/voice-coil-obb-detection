@@ -1,0 +1,13 @@
+{
+  "start": "runs/obb_v4/native/train/weights/last.pt",
+  "data_yaml": "data_clean_v3.yaml",
+  "train_list": "None",
+  "seed": 83,
+  "epochs": 6,
+  "lr0": 0.00025,
+  "freeze": 10,
+  "batch": 8,
+  "threads": 14,
+  "train_seconds": 1143.8,
+  "eval_labels": "/home/wxx/my_project/bs1/data/labels_v3/val"
+}

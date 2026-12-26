@@ -1,0 +1,15 @@
+{
+  "start": "runs/obb_v8_probes/exp0/weights/epoch7.pt",
+  "data_yaml": "runs/obb_v8_probes/data/data.yaml",
+  "train_list": "None",
+  "seed": 83,
+  "epochs": 2,
+  "lr0": 5e-05,
+  "freeze": 0,
+  "batch": 8,
+  "threads": 12,
+  "device": "0",
+  "workers": 4,
+  "train_seconds": 26.3,
+  "eval_labels": "runs/obb_v8_probes/data/labels/val"
+}

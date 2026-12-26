@@ -5,15 +5,16 @@ Writes:
   errors/train_error_summary.json
   errors/train_predictions.npz   raw predictions kept for overlay drawing / audits
 
-Rules (initial version, inspected via overlays afterwards):
-  * inference: imgsz 640, bbox/rect=False, batch 1, conf=0.001, rotated NMS iou=0.7, max_det=300
-  * polygons: convex hull of the original 4 corners (GT) and of the predicted corners (pred)
+Rules (protocol 3.3 literal order, candidate contention resolved greedily):
+  * inference: imgsz 640, rect=False, batch 1, conf=0.001, rotated NMS iou=0.7, max_det=300
+  * polygons: convex hull of original 4 corners (GT) and of predicted corners (pred)
   * normal matching: per image, per class, greedy one-to-one at polygon IoU >= 0.50 and conf >= 0.05
   * unmatched GT diagnosis (candidate pool = unassigned predictions with conf >= 0.001):
-      misclass       different-class candidate, conf >= 0.05, IoU >= 0.50
-      localization   same-class candidate, 0.15 <= IoU < 0.50
-      low_confidence same-class candidate, IoU >= 0.50, conf < 0.05
+      misclass       different-class candidate, conf >= 0.05, IoU >= 0.50   sorted by (conf, IoU)
+      localization   same-class candidate, 0.15 <= IoU < 0.50               sorted by (IoU, conf)
+      low_confidence same-class candidate, IoU >= 0.50, conf < 0.05         sorted by (IoU, conf)
       not_found      none of the above
+    A candidate is used at most once across all GT rows of an image.
   * unmatched predictions with conf >= 0.05 are recorded as false_positive rows
 """
 import argparse
@@ -37,10 +38,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--weights", type=Path, default=BASE)
     ap.add_argument("--out-dir", type=Path, default=V5 / "errors")
-    ap.add_argument("--rule-order", choices=["literal", "iou_first"], default="literal",
-                    help="diagnosis precedence for candidates that satisfy several rules")
+    ap.add_argument("--rule-order", choices=["literal", "iou_first"], default="literal")
+    ap.add_argument("--labels", type=Path, default=DATA / "labels_v2/train")
+    ap.add_argument("--threads", type=int, default=8)
     args = ap.parse_args()
-    cores = pin_cores(4)
+    cores = pin_cores(args.threads)
     torch.set_num_threads(len(cores))
     cv2.setNumThreads(1)
     from ultralytics import YOLO
@@ -56,6 +58,7 @@ def main():
     rows = []
     summary = {"weights": str(args.weights),
                "weights_sha256": hashlib.sha256(args.weights.read_bytes()).hexdigest(),
+               "labels_dir": str(args.labels),
                "ultralytics": ultralytics.__version__,
                "inference": {"imgsz": 640, "batch": 1, "rect": False, "conf": 0.001, "iou": 0.7, "max_det": 300},
                "rules": {"diag_conf": DIAG_CONF, "match_iou": MATCH_IOU,
@@ -68,10 +71,9 @@ def main():
     images_with_error = defaultdict(Counter)
     files = []
     flat = {"file_idx": [], "cls": [], "conf": [], "poly": []}
-    pred_offset = 0
     for index, image in enumerate(images):
         files.append(image.name)
-        label = DATA / "labels_v2/train" / f"{image.stem}.txt"
+        label = args.labels / f"{image.stem}.txt"
         label_rows = read_label_file(label)
         result = model.predict(str(image), imgsz=640, batch=1, conf=0.001, iou=0.7, max_det=300,
                                device="cpu", half=False, rect=False, augment=False, verbose=False,
@@ -92,11 +94,8 @@ def main():
         gt = []
         for gi, (cls, quad) in enumerate(label_rows):
             verts = np.array(quad, np.float32).reshape(4, 2) * np.array([w, h], np.float32)
-            poly = cv2.convexHull(verts)
-            gt.append((gi, cls, poly))
-        assert len(gt) == len(label_rows)
+            gt.append((gi, cls, cv2.convexHull(verts)))
         pred_hulls = [cv2.convexHull(p) for p in pred_poly]
-        # IoU matrix: rows = GT, cols = predictions (all confidences).
         iou = np.zeros((len(gt), n_pred), np.float32)
         for r, (_, _, gpoly) in enumerate(gt):
             for c in range(n_pred):
@@ -107,66 +106,76 @@ def main():
         # Normal condition: per class, greedy one-to-one, conf >= 0.05, IoU >= 0.50.
         for cls in range(6):
             rows_gt = [r for r, (_, gc, _) in enumerate(gt) if gc == cls]
-            cols = np.flatnonzero(pred_cls == cls)
-            cols = cols[pred_conf[cols] >= DIAG_CONF]
+            cols = np.flatnonzero((pred_cls == cls) & (pred_conf >= DIAG_CONF))
             cols = cols[np.argsort(-pred_conf[cols], kind="stable")]
-            free = set(rows_gt)
+            free = list(rows_gt)
             for c in cols:
-                if not free or iou[:, c].max() <= 0:
-                    continue
-                r = max(free, key=lambda r: iou[r, c])
+                if not free:
+                    break
+                r = max(free, key=lambda rr: (iou[rr, c], -rr))
                 if iou[r, c] >= MATCH_IOU:
                     free.remove(r)
-                    matched_gt[r] = (c, float(iou[r, c]))
+                    matched_gt[r] = c
                     assigned[c] = True
 
-        # Diagnosis for unmatched GT.
         for r, (gi, cls, _) in enumerate(gt):
             summary["gt_boxes"] += 1
             if r in matched_gt:
-                c, val = matched_gt[r]
+                c = matched_gt[r]
                 rows.append(dict(image=image.name, gt_index=gi, gt_class=cls, gt_class_name=NAMES[cls],
                                  error_type="correct", candidate_class=int(pred_cls[c]),
                                  candidate_class_name=NAMES[int(pred_cls[c])],
-                                 candidate_score=round(float(pred_conf[c]), 6), iou=round(val, 4),
-                                 candidate_pred_index=int(c)))
+                                 candidate_score=round(float(pred_conf[c]), 6),
+                                 iou=round(float(iou[r, c]), 4), candidate_pred_index=int(c)))
                 type_by_class[cls]["correct"] += 1
-                continue
-            pool = np.flatnonzero((~assigned) & (iou[r] > 0))
-            def pick(cands):
-                if not len(cands):
-                    return None
-                return int(max(cands, key=lambda c: (iou[r, c], pred_conf[c])))
-            # misclass: unassigned different-class high-confidence candidate with IoU >= 0.50
-            wrong_cls = [c for c in pool if pred_cls[c] != cls and pred_conf[c] >= DIAG_CONF
-                         and iou[r, c] >= MATCH_IOU]
-            loc = [c for c in pool if pred_cls[c] == cls and 0.15 <= iou[r, c] < MATCH_IOU]
-            low = [c for c in pool if pred_cls[c] == cls and iou[r, c] >= MATCH_IOU
-                   and pred_conf[c] < DIAG_CONF]
-            wrong_pick = max(wrong_cls, key=lambda c: (pred_conf[c], iou[r, c])) if wrong_cls else None
-            loc_pick = pick(loc)
-            low_pick = pick(low)
-            if args.rule_order == "literal":
-                order = [("misclass", wrong_pick), ("localization", loc_pick), ("low_confidence", low_pick)]
-            else:
-                # Prefer the strongest evidence: a high-IoU same-class box, even low-scoring,
-                # explains the miss better than a partially overlapping box.
-                order = [("misclass", wrong_pick), ("low_confidence", low_pick), ("localization", loc_pick)]
-            etype, c = next(((t, c) for t, c in order if c is not None), ("not_found", None))
-            if c is not None:
+
+        # Unmatched GT diagnosis in literal type priority (all GT rows compete for candidates).
+        unmatched = [r for r in range(len(gt)) if r not in matched_gt]
+        result_type = {}
+        pools = {"misclass": [], "localization": [], "low_confidence": []}
+        for r in unmatched:
+            cls = gt[r][1]
+            for c in range(n_pred):
+                if assigned[c]:
+                    continue
+                v = iou[r, c]
+                if v <= 0:
+                    continue
+                if pred_cls[c] != cls and pred_conf[c] >= DIAG_CONF and v >= MATCH_IOU:
+                    pools["misclass"].append((float(pred_conf[c]), float(v), r, c))
+                elif pred_cls[c] == cls and 0.15 <= v < MATCH_IOU:
+                    pools["localization"].append((float(v), float(pred_conf[c]), r, c))
+                elif pred_cls[c] == cls and v >= MATCH_IOU and pred_conf[c] < DIAG_CONF:
+                    pools["low_confidence"].append((float(v), float(pred_conf[c]), r, c))
+        if args.rule_order == "literal":
+            order = ("misclass", "localization", "low_confidence")
+        else:
+            order = ("misclass", "low_confidence", "localization")
+        for etype in order:
+            for _, _, r, c in sorted(pools[etype], key=lambda t: (-t[0], -t[1], t[2], t[3])):
+                if r in result_type or assigned[c]:
+                    continue
+                result_type[r] = (etype, c)
                 assigned[c] = True
+
+        for r in unmatched:
+            gi, cls, _ = gt[r]
+            if r in result_type:
+                etype, c = result_type[r]
                 rows.append(dict(image=image.name, gt_index=gi, gt_class=cls, gt_class_name=NAMES[cls],
                                  error_type=etype, candidate_class=int(pred_cls[c]),
                                  candidate_class_name=NAMES[int(pred_cls[c])],
                                  candidate_score=round(float(pred_conf[c]), 6),
                                  iou=round(float(iou[r, c]), 4), candidate_pred_index=int(c)))
+                type_by_class[cls][etype] += 1
+                images_with_error[cls][etype] += 1
             else:
                 rows.append(dict(image=image.name, gt_index=gi, gt_class=cls, gt_class_name=NAMES[cls],
                                  error_type="not_found", candidate_class=-1, candidate_class_name="none",
                                  candidate_score="", iou="", candidate_pred_index=-1))
-            type_by_class[cls][etype] += 1
+                type_by_class[cls]["not_found"] += 1
+                images_with_error[cls]["not_found"] += 1
             unmatched_by_class[cls] += 1
-            images_with_error[cls][etype] += 1
 
         # False positives: unmatched predictions with conf >= 0.05.
         for c in np.flatnonzero((~assigned) & (pred_conf >= DIAG_CONF)):
@@ -180,7 +189,6 @@ def main():
 
         if (index + 1) % 100 == 0:
             print(f"[errcases] {index + 1}/600 images; {len(rows)} rows", flush=True)
-        pred_offset += n_pred
 
     fields = ["image", "gt_index", "gt_class", "gt_class_name", "error_type", "candidate_class",
               "candidate_class_name", "candidate_score", "iou", "candidate_pred_index"]

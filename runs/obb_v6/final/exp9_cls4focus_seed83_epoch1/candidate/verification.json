@@ -1,0 +1,82 @@
+{
+  "weights": "/home/wxx/my_project/bs1/runs/obb_v6/exp9_cls4focus_3ep/weights/epoch1.pt",
+  "weights_sha256": "04273d175ae84a370288e791bf2a913de47e011278862e34a844cb081fa3217f",
+  "onnx_bytes": 10838877,
+  "onnx_sha256": "781fcc9de26909e2286cd2dc35741387ad1e7395e006e919a18382053e22b1ba",
+  "ops_count": 356,
+  "op_types": [
+    "Add",
+    "Concat",
+    "Conv",
+    "Cos",
+    "Div",
+    "MatMul",
+    "MaxPool",
+    "Mul",
+    "Reshape",
+    "Resize",
+    "Sigmoid",
+    "Sin",
+    "Softmax",
+    "Split",
+    "Sub",
+    "Transpose"
+  ],
+  "raw_output_parity": {
+    "real_images": [
+      "C1_1217.bmp.bmp",
+      "C1_2586.bmp.bmp",
+      "C1_2737.bmp.bmp",
+      "C1_2840.bmp.bmp",
+      "C1_2963.bmp.bmp",
+      "C1_3458.bmp.bmp",
+      "C1_4775.bmp.bmp",
+      "C1_598.bmp.bmp"
+    ],
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "max_abs_box_px": 0.0004730224609375,
+    "max_abs_class_score": 1.9669532775878906e-06,
+    "max_abs_angle_rad": 4.172325134277344e-06,
+    "tolerances": {
+      "box_px": 0.02,
+      "score": 0.0001,
+      "angle_rad": 0.0001
+    }
+  },
+  "validation": {
+    "polygon_mAP50": 0.765022834511151,
+    "polygon_mAP50_95": 0.5504180373480796,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 1.0
+      },
+      "Coil_displacement": {
+        "AP50": 0.900990099009901,
+        "AP50_95": 0.3246974697469747
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.8658528656100113,
+        "AP50_95": 0.6437627313354779
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.6968313961823671,
+        "AP50_95": 0.3014197601797423
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.12871287128712872,
+        "AP50_95": 0.039603960396039604
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9930243024302431
+      }
+    }
+  },
+  "dataset_sha256": "5008b5ff2bc50ea85e5654163b5342fba7da3be6e90fc6350df8edfb61b382f7"
+}

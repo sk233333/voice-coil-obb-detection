@@ -1,0 +1,44 @@
+{
+ "key": "ef77e9d6320b8620",
+ "tag": "U6_B3_0.65",
+ "map": 0.5206097483431259,
+ "map50": 0.7258616331748559,
+ "classes": [
+  1.0,
+  0.2748019801980198,
+  0.47774729474630984,
+  0.33786641206964246,
+  0.04494397316179495,
+  0.9882988298829882
+ ],
+ "tp4": 7,
+ "fp4": 34,
+ "combo": [
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch1.pt",
+   0.05833
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+   0.25055
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+   0.20311
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+   0.17046
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/last.pt",
+   0.17046
+  ],
+  [
+   "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+   0.14707
+  ]
+ ],
+ "npz": "/tmp/soup_search_work/ug_ef77e9d6320b8620.npz",
+ "sec": 14.67
+}

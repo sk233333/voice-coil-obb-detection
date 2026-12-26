@@ -1,0 +1,13 @@
+{
+  "start": "runs/obb_v6/exp0_v4start_211_seed83/weights/epoch4.pt",
+  "data_yaml": "/home/wxx/my_project/bs1/data_clean_v3.yaml",
+  "train_list": "runs/obb_v6/lists/cls4_23.txt",
+  "seed": 83,
+  "epochs": 3,
+  "lr0": 0.0001,
+  "freeze": 10,
+  "batch": 8,
+  "threads": 14,
+  "train_seconds": 18.6,
+  "eval_labels": "/home/wxx/my_project/bs1/data/labels_v3/val"
+}

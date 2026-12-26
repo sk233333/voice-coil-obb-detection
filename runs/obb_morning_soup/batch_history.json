@@ -1,0 +1,2970 @@
+[
+ {
+  "key": "4c08d924ba9e13ce",
+  "tag": "P4_C0_a0.25",
+  "map": 0.5178788694199898,
+  "map50": 0.7262029030492047,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46190342215717495,
+   0.3361290615979429,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.1875
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.1875
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.1875
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.25
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.1875
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_4c08d924ba9e13ce.npz",
+  "sec": 15.96
+ },
+ {
+  "key": "86a692eeb72bbc1c",
+  "tag": "P4_C0_a0.4",
+  "map": 0.5180747354087035,
+  "map50": 0.7265516645927755,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46282307299196007,
+   0.33645248974285635,
+   0.04607203963639607,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.15
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.15
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.15
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.4
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.15
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_86a692eeb72bbc1c.npz",
+  "sec": 16.38
+ },
+ {
+  "key": "01c7c5b79b174480",
+  "tag": "P4_C0_a0.08",
+  "map": 0.5176598501599308,
+  "map50": 0.7258706000506296,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46136572749795357,
+   0.33573767920066044,
+   0.04575488417996263,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.08
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_01c7c5b79b174480.npz",
+  "sec": 16.5
+ },
+ {
+  "key": "7adade2a442d97b3",
+  "tag": "P4_C0_a0.15",
+  "map": 0.5177538986171221,
+  "map50": 0.7260021349432493,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46149997523680053,
+   0.33578268370111053,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2125
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2125
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2125
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.15
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2125
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_7adade2a442d97b3.npz",
+  "sec": 16.86
+ },
+ {
+  "key": "1e2a46022ce8ae2f",
+  "tag": "u5_refine_mirror__last",
+  "map": 0.51518248261914,
+  "map50": 0.7251801349148063,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46053392873650834,
+   0.32145833257696105,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_1e2a46022ce8ae2f.npz",
+  "sec": 14.23
+ },
+ {
+  "key": "b01081a0479d8823",
+  "tag": "u5_train_epoch0",
+  "map": 0.5173489852101139,
+  "map50": 0.7258051173118795,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4586130141727394,
+   0.3362401643231223,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr08/train/weights/epoch0.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_b01081a0479d8823.npz",
+  "sec": 14.87
+ },
+ {
+  "key": "ec0be65a91661d80",
+  "tag": "P4_C0_a0.55",
+  "map": 0.5160726565112929,
+  "map50": 0.7266409361245766,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4632981858093643,
+   0.32397749224310635,
+   0.04605945093427872,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 31,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.1125
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.1125
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.1125
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.55
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.1125
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_ec0be65a91661d80.npz",
+  "sec": 15.61
+ },
+ {
+  "key": "f0f26772dcd6d95d",
+  "tag": "u5_train_epoch0",
+  "map": 0.516533855071995,
+  "map50": 0.7252218236883995,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45440752445764004,
+   0.33537039877513897,
+   0.04632439711818339,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_f0f26772dcd6d95d.npz",
+  "sec": 15.66
+ },
+ {
+  "key": "9dfd7f95cb310a3a",
+  "tag": "u5_refine_mirror__epoch8",
+  "map": 0.5117882018611943,
+  "map50": 0.7234274526353733,
+  "classes": [
+   1.0,
+   0.2785148514851485,
+   0.4408532191723622,
+   0.31656136767522913,
+   0.046500942951437994,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch8.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_9dfd7f95cb310a3a.npz",
+  "sec": 13.31
+ },
+ {
+  "key": "2f77520e87fb204e",
+  "tag": "u5_refine4_epoch0",
+  "map": 0.5181985706765908,
+  "map50": 0.7294307337716543,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46672305563522426,
+   0.3329806955190991,
+   0.046386862824213455,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch0.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_2f77520e87fb204e.npz",
+  "sec": 13.55
+ },
+ {
+  "key": "32ac347503a8233e",
+  "tag": "u5_refine_from51_epoch0",
+  "map": 0.5182524700529962,
+  "map50": 0.7292379914927317,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46697110985241064,
+   0.3330560375603454,
+   0.046386862824213455,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch0.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_32ac347503a8233e.npz",
+  "sec": 14.67
+ },
+ {
+  "key": "0ae34f1cd301d1e3",
+  "tag": "u5_train_epoch1",
+  "map": 0.5121343744411591,
+  "map50": 0.7235349714788476,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4700114750642381,
+   0.33107789221341355,
+   0.04641984966633221,
+   0.9504950495049507
+  ],
+  "tp4": 7,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_0ae34f1cd301d1e3.npz",
+  "sec": 14.56
+ },
+ {
+  "key": "b98655d8f4f49116",
+  "tag": "u5_lowlr1_epoch0",
+  "map": 0.5168578201901942,
+  "map50": 0.7249527018762719,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45699493434151084,
+   0.3349112540348332,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr1/weights/epoch0.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_b98655d8f4f49116.npz",
+  "sec": 12.9
+ },
+ {
+  "key": "d72f44126ce6a61f",
+  "tag": "u5_rare_epoch0",
+  "map": 0.5132948359908166,
+  "map50": 0.7272127779784436,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4466133559024009,
+   0.3243177748560306,
+   0.04573707510546022,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/joint_rare/rare/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_d72f44126ce6a61f.npz",
+  "sec": 15.01
+ },
+ {
+  "key": "cf0e1a2dd4b853e7",
+  "tag": "u5_train_color_epoch0",
+  "map": 0.5172873315107401,
+  "map50": 0.7291437681381542,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4608150528405375,
+   0.3336682034590822,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train_color/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_cf0e1a2dd4b853e7.npz",
+  "sec": 13.57
+ },
+ {
+  "key": "85413d4a843c0cba",
+  "tag": "u5_refine_mirror__epoch8",
+  "map": 0.5129959588146309,
+  "map50": 0.7208800081935426,
+  "classes": [
+   1.0,
+   0.2797524752475248,
+   0.44022883847566846,
+   0.3240040053721785,
+   0.04569160390942569,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/weights/epoch8.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_85413d4a843c0cba.npz",
+  "sec": 14.88
+ },
+ {
+  "key": "f9c593bb5db653c6",
+  "tag": "u5_refine_mirror__epoch8",
+  "map": 0.5157639426829683,
+  "map50": 0.7356580250279131,
+  "classes": [
+   1.0,
+   0.26044554455445545,
+   0.4571345821997849,
+   0.33466424572576675,
+   0.05404045373481446,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 31,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/weights/epoch8.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_f9c593bb5db653c6.npz",
+  "sec": 13.18
+ },
+ {
+  "key": "f354f5e7ab08e956",
+  "tag": "u5_train_epoch1",
+  "map": 0.5117567952779706,
+  "map50": 0.7236530465697539,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4673260482266235,
+   0.331417735050816,
+   0.04649995868741338,
+   0.9504950495049507
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill13/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_f354f5e7ab08e956.npz",
+  "sec": 13.38
+ },
+ {
+  "key": "fe6feeeda6769224",
+  "tag": "u5_unfreeze4_epoch3",
+  "map": 0.510714632086895,
+  "map50": 0.7137159410906683,
+  "classes": [
+   1.0,
+   0.26129612961296134,
+   0.4327234155857669,
+   0.32901272620400773,
+   0.04823121868839139,
+   0.9930243024302431
+  ],
+  "tp4": 5,
+  "fp4": 39,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/weights/epoch3.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_fe6feeeda6769224.npz",
+  "sec": 15.07
+ },
+ {
+  "key": "61b4803699288df3",
+  "tag": "u5_train_epoch1",
+  "map": 0.511209663858022,
+  "map50": 0.7286392187227136,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4521481786639548,
+   0.3058690717193564,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_61b4803699288df3.npz",
+  "sec": 14.86
+ },
+ {
+  "key": "b33fc373119f5f82",
+  "tag": "u5_train2_epoch1",
+  "map": 0.5159344360979711,
+  "map50": 0.7307446425337222,
+  "classes": [
+   1.0,
+   0.2688613861386139,
+   0.45577262266905105,
+   0.33657146625030754,
+   0.0461023116468661,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train2/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_b33fc373119f5f82.npz",
+  "sec": 12.07
+ },
+ {
+  "key": "2d2bbac15963e71c",
+  "tag": "u5_train_epoch0",
+  "map": 0.515148054528231,
+  "map50": 0.7284179345045575,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45847770599251547,
+   0.3236270351369005,
+   0.045682775958961475,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/polygon_loss/train/weights/epoch0.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_2d2bbac15963e71c.npz",
+  "sec": 12.37
+ },
+ {
+  "key": "52c906a33ae8bc8f",
+  "tag": "u5_probe_epoch1",
+  "map": 0.5124543272539178,
+  "map50": 0.7278685519466596,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4457485135308173,
+   0.32006663940760555,
+   0.04581000050407608,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_repeat/probe/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_52c906a33ae8bc8f.npz",
+  "sec": 14.31
+ },
+ {
+  "key": "bc1b6289f2c7bd82",
+  "tag": "u5_exp0_epoch7",
+  "map": 0.513222533971176,
+  "map50": 0.7256705640303109,
+  "classes": [
+   1.0,
+   0.2563456345634564,
+   0.45037313523877043,
+   0.3244413731289096,
+   0.055150758465677074,
+   0.9930243024302431
+  ],
+  "tp4": 5,
+  "fp4": 39,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch7.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_bc1b6289f2c7bd82.npz",
+  "sec": 14.67
+ },
+ {
+  "key": "75498b32e03a82ff",
+  "tag": "u5_refine_mirror__last",
+  "map": 0.515204874280862,
+  "map50": 0.7220651118475717,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4522415664973759,
+   0.3301417306831711,
+   0.04574513842361679,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/weights/last.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_75498b32e03a82ff.npz",
+  "sec": 12.18
+ },
+ {
+  "key": "f9246962e8dd0387",
+  "tag": "u5_refine_mirror__epoch4",
+  "map": 0.5114085566445137,
+  "map50": 0.7327181171406539,
+  "classes": [
+   1.0,
+   0.26044554455445545,
+   0.445698029043853,
+   0.32392073753736295,
+   0.050088198848422694,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/weights/epoch4.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_f9246962e8dd0387.npz",
+  "sec": 11.55
+ },
+ {
+  "key": "7f552f6acb961c30",
+  "tag": "u5_train_epoch0",
+  "map": 0.5163484002356387,
+  "map50": 0.7298560989866236,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4650221452038762,
+   0.3238275234451349,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/order2/train/weights/epoch0.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_7f552f6acb961c30.npz",
+  "sec": 13.7
+ },
+ {
+  "key": "f3848d8c4393d8bf",
+  "tag": "u5_mined4_epoch0",
+  "map": 0.5115846643765365,
+  "map50": 0.715992729307175,
+  "classes": [
+   1.0,
+   0.2563456345634564,
+   0.45557519773970806,
+   0.30988499243555495,
+   0.05467785909025685,
+   0.9930243024302431
+  ],
+  "tp4": 5,
+  "fp4": 39,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_f3848d8c4393d8bf.npz",
+  "sec": 13.98
+ },
+ {
+  "key": "edeeffdaa25de1d1",
+  "tag": "u5_control_epoch0",
+  "map": 0.5144632374638105,
+  "map50": 0.724348910348219,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4544620738025779,
+   0.32353376494031555,
+   0.045682775958961475,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/control/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_edeeffdaa25de1d1.npz",
+  "sec": 14.39
+ },
+ {
+  "key": "3262ac55167dfd13",
+  "tag": "u5_angle_epoch0",
+  "map": 0.5148745299444099,
+  "map50": 0.7284618351542131,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4569298286861744,
+   0.32353376494031555,
+   0.045682775958961475,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/angle/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_3262ac55167dfd13.npz",
+  "sec": 14.02
+ },
+ {
+  "key": "410d28a047e782c6",
+  "tag": "u5_refine_mirror__last",
+  "map": 0.5123910406258972,
+  "map50": 0.7348509542071865,
+  "classes": [
+   1.0,
+   0.26239038189533237,
+   0.4490390957253324,
+   0.32412900836444564,
+   0.05048892788728474,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 31,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/weights/last.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_410d28a047e782c6.npz",
+  "sec": 14.67
+ },
+ {
+  "key": "4372a51f104036e8",
+  "tag": "u5_train_epoch1",
+  "map": 0.5133126230315447,
+  "map50": 0.7291755000677306,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4481995777808995,
+   0.32246271637794,
+   0.04611263394942035,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/pad_center/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_4372a51f104036e8.npz",
+  "sec": 14.88
+ },
+ {
+  "key": "c9fd94f00c89ed3b",
+  "tag": "u5_train2_epoch0",
+  "map": 0.5148233461284345,
+  "map50": 0.7245621624426591,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4563668232769936,
+   0.32378966745364385,
+   0.045682775958961475,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/right_cls/train2/weights/epoch0.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_c9fd94f00c89ed3b.npz",
+  "sec": 14.44
+ },
+ {
+  "key": "dbae2e4ab2897c93",
+  "tag": "u5_control4_epoch2",
+  "map": 0.5100757574283894,
+  "map50": 0.7200399862359531,
+  "classes": [
+   1.0,
+   0.2488748874887489,
+   0.45249620888253295,
+   0.31088072747703943,
+   0.05517841829177293,
+   0.9930243024302431
+  ],
+  "tp4": 6,
+  "fp4": 39,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/weights/epoch2.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_dbae2e4ab2897c93.npz",
+  "sec": 14.0
+ },
+ {
+  "key": "0c1c8638b40b3d4d",
+  "tag": "u5_refine_mirror__epoch8",
+  "map": 0.5156449179612465,
+  "map50": 0.7245561557933494,
+  "classes": [
+   1.0,
+   0.2797524752475248,
+   0.45673800427759426,
+   0.32299172580084323,
+   0.0460884725585281,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/weights/epoch8.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_0c1c8638b40b3d4d.npz",
+  "sec": 14.03
+ },
+ {
+  "key": "c84f32dfa8e56864",
+  "tag": "u5_refine_mirror__epoch8",
+  "map": 0.5171452019658467,
+  "map50": 0.7333201854094694,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.455557797929581,
+   0.33136675275076566,
+   0.052845851033725286,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 34,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/weights/epoch8.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_c84f32dfa8e56864.npz",
+  "sec": 14.07
+ },
+ {
+  "key": "99cda83e9de3f833",
+  "tag": "u5_main30_gpu4060_epoch10",
+  "map": 0.504770629903484,
+  "map50": 0.702187812789571,
+  "classes": [
+   1.0,
+   0.2331683168316832,
+   0.4391738643633546,
+   0.32122902735416126,
+   0.04202826844146208,
+   0.9930243024302431
+  ],
+  "tp4": 7,
+  "fp4": 31,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch10.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_99cda83e9de3f833.npz",
+  "sec": 13.9
+ },
+ {
+  "key": "8b390c8c023cb670",
+  "tag": "u5_refine_mirror__epoch8",
+  "map": 0.5088932535290497,
+  "map50": 0.7136953368906912,
+  "classes": [
+   1.0,
+   0.24183168316831685,
+   0.44574659191345045,
+   0.32625491972739834,
+   0.0512274964821446,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/weights/epoch8.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_8b390c8c023cb670.npz",
+  "sec": 13.8
+ },
+ {
+  "key": "7a2199927678916d",
+  "tag": "u5_mirror_n_last",
+  "map": 0.5190013815235206,
+  "map50": 0.7249360088356616,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46646343196886153,
+   0.3394759680971195,
+   0.04496807899413423,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 35,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/last.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_7a2199927678916d.npz",
+  "sec": 13.29
+ },
+ {
+  "key": "5d7e0883351e5d33",
+  "tag": "u5_refine_mirror__last",
+  "map": 0.5071575250721091,
+  "map50": 0.7155786522301204,
+  "classes": [
+   1.0,
+   0.26044554455445545,
+   0.45962463838332973,
+   0.32674037597520766,
+   0.045639542014710384,
+   0.9504950495049507
+  ],
+  "tp4": 6,
+  "fp4": 31,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.2
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/weights/last.pt",
+    0.2
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_5d7e0883351e5d33.npz",
+  "sec": 13.65
+ },
+ {
+  "key": "dd65bf85b0440f6e",
+  "tag": "w5_train_0.08",
+  "map": 0.5182258067442308,
+  "map50": 0.7258373975352069,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46405104787330914,
+   0.33644809833110473,
+   0.04575488417996263,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr08/train/weights/epoch0.pt",
+    0.08
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_dd65bf85b0440f6e.npz",
+  "sec": 13.65
+ },
+ {
+  "key": "ffd38ce177d7f683",
+  "tag": "w5_train_0.14",
+  "map": 0.5174251466724139,
+  "map50": 0.7258051173118795,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45906998294653995,
+   0.3362401643231223,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr08/train/weights/epoch0.pt",
+    0.14
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_ffd38ce177d7f683.npz",
+  "sec": 13.85
+ },
+ {
+  "key": "5e8550669e23f01e",
+  "tag": "w5_train_0.08",
+  "map": 0.5180308288271978,
+  "map50": 0.7258706000506296,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4623018344904324,
+   0.3367805040713828,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/weights/epoch0.pt",
+    0.08
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_5e8550669e23f01e.npz",
+  "sec": 14.68
+ },
+ {
+  "key": "38cb7618f6ac629a",
+  "tag": "w5_train_0.14",
+  "map": 0.5164917411626708,
+  "map50": 0.7251300498051289,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45447741379951545,
+   0.33537039877513897,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/weights/epoch0.pt",
+    0.14
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_38cb7618f6ac629a.npz",
+  "sec": 14.55
+ },
+ {
+  "key": "be11d7da3bf38c08",
+  "tag": "w5_refine_mir_0.08",
+  "map": 0.5151515201894159,
+  "map50": 0.7258051173118795,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45877090757640093,
+   0.3230355791587235,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+    0.08
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_be11d7da3bf38c08.npz",
+  "sec": 14.25
+ },
+ {
+  "key": "74d0b02c53c827c3",
+  "tag": "w5_refine_mir_0.14",
+  "map": 0.5148296467828557,
+  "map50": 0.7252464638335735,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4599497894390029,
+   0.31992545685676,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+    0.14
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_74d0b02c53c827c3.npz",
+  "sec": 14.43
+ },
+ {
+  "key": "1290ee289b232c50",
+  "tag": "w5_refine4_0.08",
+  "map": 0.5181127465789693,
+  "map50": 0.7258841877189202,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46458780616186396,
+   0.3349860389105811,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch0.pt",
+    0.08
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_1290ee289b232c50.npz",
+  "sec": 14.07
+ },
+ {
+  "key": "8e555692ee182f5a",
+  "tag": "w5_refine4_0.14",
+  "map": 0.5173050127207931,
+  "map50": 0.7294851243891638,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45950391304759364,
+   0.3348384903719434,
+   0.046386862824213455,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch0.pt",
+    0.14
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_8e555692ee182f5a.npz",
+  "sec": 14.14
+ },
+ {
+  "key": "af5b3efac87c39d2",
+  "tag": "w5_refine_mir_0.08",
+  "map": 0.5136812227526476,
+  "map50": 0.7248821594981166,
+  "classes": [
+   1.0,
+   0.2797524752475248,
+   0.4462711570139216,
+   0.321987239030593,
+   0.04577763534085748,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 31,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch8.pt",
+    0.08
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_af5b3efac87c39d2.npz",
+  "sec": 13.8
+ },
+ {
+  "key": "23846d5b403fec89",
+  "tag": "w5_refine_mir_0.14",
+  "map": 0.5122262873351374,
+  "map50": 0.7223027756463325,
+  "classes": [
+   1.0,
+   0.2797524752475248,
+   0.44256978650921724,
+   0.31627983927424996,
+   0.046456793096844196,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 31,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch8.pt",
+    0.14
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_23846d5b403fec89.npz",
+  "sec": 13.78
+ },
+ {
+  "key": "f5a9ac7172c88fd1",
+  "tag": "w5_refine_fro_0.08",
+  "map": 0.5178189837907944,
+  "map50": 0.7259164679422477,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4627483379408483,
+   0.3350629304025471,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch0.pt",
+    0.08
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_f5a9ac7172c88fd1.npz",
+  "sec": 13.76
+ },
+ {
+  "key": "787672c9f6cec5cf",
+  "tag": "w5_refine_fro_0.14",
+  "map": 0.5174455587218133,
+  "map50": 0.7293220450181637,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4601996405150772,
+   0.3349860389105811,
+   0.046386862824213455,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch0.pt",
+    0.14
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_787672c9f6cec5cf.npz",
+  "sec": 13.81
+ },
+ {
+  "key": "d5a9c4a6b6056886",
+  "tag": "w5_train_0.08",
+  "map": 0.5187844552070856,
+  "map50": 0.7303918547783191,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46707627028106613,
+   0.33645975199865874,
+   0.04606989888178007,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch1.pt",
+    0.08
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_d5a9c4a6b6056886.npz",
+  "sec": 13.96
+ },
+ {
+  "key": "b0409f9a6ff9a48d",
+  "tag": "w5_train_0.14",
+  "map": 0.511895849314162,
+  "map50": 0.7233152656002139,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4687100634104677,
+   0.3309460686862333,
+   0.04642193408530042,
+   0.9504950495049507
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch1.pt",
+    0.14
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_b0409f9a6ff9a48d.npz",
+  "sec": 13.81
+ },
+ {
+  "key": "a5416e87792c1a64",
+  "tag": "w5_lowlr1_0.08",
+  "map": 0.5182553241602087,
+  "map50": 0.7258051173118795,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46405104787330914,
+   0.3362401643231223,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr1/weights/epoch0.pt",
+    0.08
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_a5416e87792c1a64.npz",
+  "sec": 13.8
+ },
+ {
+  "key": "72f6cfecd18d20c2",
+  "tag": "w5_lowlr1_0.14",
+  "map": 0.5172500198848798,
+  "map50": 0.7251777243785221,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45809400709708353,
+   0.3361653794473744,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr1/weights/epoch0.pt",
+    0.14
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_72f6cfecd18d20c2.npz",
+  "sec": 14.18
+ },
+ {
+  "key": "005ce84882f33b77",
+  "tag": "w5_rare_0.08",
+  "map": 0.5146707830129249,
+  "map50": 0.7291527695121817,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4571033847048933,
+   0.32206781851711314,
+   0.045752684774535236,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/joint_rare/rare/weights/epoch0.pt",
+    0.08
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_005ce84882f33b77.npz",
+  "sec": 14.12
+ },
+ {
+  "key": "5c6cbb623f6d5db4",
+  "tag": "w5_rare_0.14",
+  "map": 0.5136938327833293,
+  "map50": 0.7279689170251843,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4508550652736217,
+   0.3224700462398854,
+   0.04573707510546022,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/joint_rare/rare/weights/epoch0.pt",
+    0.14
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_5c6cbb623f6d5db4.npz",
+  "sec": 14.01
+ },
+ {
+  "key": "ba2899f81a1c11e1",
+  "tag": "w5_train_colo_0.08",
+  "map": 0.5176339090048716,
+  "map50": 0.7256277693830228,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4617895655930252,
+   0.3349112540348332,
+   0.046001824320363066,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train_color/weights/epoch0.pt",
+    0.08
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.23
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.23
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_ba2899f81a1c11e1.npz",
+  "sec": 14.51
+ },
+ {
+  "key": "8ce96cd7f687e470",
+  "tag": "w5_train_colo_0.14",
+  "map": 0.5174044020317465,
+  "map50": 0.7293220450181637,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4601996405150772,
+   0.3349860389105811,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train_color/weights/epoch0.pt",
+    0.14
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.215
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.215
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_8ce96cd7f687e470.npz",
+  "sec": 14.38
+ },
+ {
+  "key": "a9ef83fc1c559add",
+  "tag": "prune4_d0",
+  "map": 0.5145164079060485,
+  "map50": 0.7222635162551051,
+  "classes": [
+   1.0,
+   0.2797524752475248,
+   0.45126190557990686,
+   0.33191109493576254,
+   0.035874141790108435,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.33333
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_a9ef83fc1c559add.npz",
+  "sec": 13.82
+ },
+ {
+  "key": "5816f258158b38f5",
+  "tag": "upw4_0",
+  "map": 0.5178220230314979,
+  "map50": 0.7309320738420272,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46604087322082866,
+   0.3312859115236357,
+   0.04650454336351556,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.35
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.21667
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_5816f258158b38f5.npz",
+  "sec": 13.92
+ },
+ {
+  "key": "7730cd33f59ee8b3",
+  "tag": "prune4_d1",
+  "map": 0.518802916810498,
+  "map50": 0.7313931991769688,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.472195989945011,
+   0.33102874294963547,
+   0.04649195788733337,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 28,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.33333
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_7730cd33f59ee8b3.npz",
+  "sec": 13.9
+ },
+ {
+  "key": "d50f504b9b5f6eec",
+  "tag": "upw4_1",
+  "map": 0.5174029845698821,
+  "map50": 0.7251611541060351,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4596283377628795,
+   0.33552637865884155,
+   0.04616238091656323,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.35
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.21667
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_d50f504b9b5f6eec.npz",
+  "sec": 14.26
+ },
+ {
+  "key": "9ef8266d5af523fa",
+  "tag": "prune4_d2",
+  "map": 0.5174094011773482,
+  "map50": 0.7303686391173675,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4645129708481008,
+   0.33072051252567014,
+   0.04612211360931061,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.33333
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_9ef8266d5af523fa.npz",
+  "sec": 14.04
+ },
+ {
+  "key": "ffd820c312f6fba9",
+  "tag": "upw4_2",
+  "map": 0.5151988713093784,
+  "map50": 0.725207175793099,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.45996039287108437,
+   0.3222799825906633,
+   0.04585204231351455,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.35
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.21667
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_ffd820c312f6fba9.npz",
+  "sec": 14.16
+ },
+ {
+  "key": "15b2cb47e4cd2865",
+  "tag": "prune4_d3",
+  "map": 0.5108612362364935,
+  "map50": 0.7190668719342493,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4566599086760525,
+   0.3370227142437204,
+   0.04618776479621696,
+   0.9504950495049507
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.33333
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.33333
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_15b2cb47e4cd2865.npz",
+  "sec": 14.57
+ },
+ {
+  "key": "d9e1010c4377236f",
+  "tag": "upw4_3",
+  "map": 0.5183573264181516,
+  "map50": 0.7298560989866236,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46519564846345424,
+   0.3360926157844847,
+   0.04575488417996263,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+    0.21667
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+    0.35
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_d9e1010c4377236f.npz",
+  "sec": 12.46
+ },
+ {
+  "key": "c8dd4ee0cee06c77",
+  "tag": "c0_pair_0",
+  "map": 0.5171550216560924,
+  "map50": 0.7286463103890535,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46776426859036474,
+   0.3221524141977765,
+   0.04991263706740518,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.92
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr08/train/weights/epoch0.pt",
+    0.04
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+    0.04
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_c8dd4ee0cee06c77.npz",
+  "sec": 12.43
+ },
+ {
+  "key": "1718ffff2a2ea886",
+  "tag": "c0_pair_1",
+  "map": 0.5180899783707278,
+  "map50": 0.7353322828773191,
+  "classes": [
+   1.0,
+   0.2785148514851485,
+   0.46665139939159206,
+   0.3250181379957929,
+   0.050056651468845324,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/weights/epoch0.pt",
+    0.04
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.92
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch0.pt",
+    0.04
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_1718ffff2a2ea886.npz",
+  "sec": 14.09
+ },
+ {
+  "key": "c2af3e69debe8460",
+  "tag": "c0_pair_2",
+  "map": 0.5177488833858959,
+  "map50": 0.7303992801634092,
+  "classes": [
+   1.0,
+   0.2785148514851485,
+   0.46794098177729565,
+   0.32169155553870254,
+   0.050047081631240053,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.92
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+    0.04
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch8.pt",
+    0.04
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_c2af3e69debe8460.npz",
+  "sec": 14.65
+ },
+ {
+  "key": "fed36df4349aaee9",
+  "tag": "c0_pair_3",
+  "map": 0.5173546283844798,
+  "map50": 0.7327868038396194,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46886846239039565,
+   0.3222458607680701,
+   0.04991263706740518,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.92
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch0.pt",
+    0.04
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch0.pt",
+    0.04
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_fed36df4349aaee9.npz",
+  "sec": 14.42
+ },
+ {
+  "key": "21ae3ee1f2c779f0",
+  "tag": "c0_pair_4",
+  "map": 0.516402478748279,
+  "map50": 0.7294512246400694,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46090999813342304,
+   0.32434521340097044,
+   0.05005885087427272,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch1.pt",
+    0.04
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.92
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch8.pt",
+    0.04
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_21ae3ee1f2c779f0.npz",
+  "sec": 12.58
+ },
+ {
+  "key": "090e6146d3e04182",
+  "tag": "c0_pair_5",
+  "map": 0.5172730473554376,
+  "map50": 0.7329906082411307,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46886846239039565,
+   0.32161236019237593,
+   0.050056651468845324,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.92
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr1/weights/epoch0.pt",
+    0.04
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch0.pt",
+    0.04
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_090e6146d3e04182.npz",
+  "sec": 13.49
+ },
+ {
+  "key": "4860ee9a812cdc1e",
+  "tag": "slerp_P4_C0_0.25",
+  "map": 0.5177992993511817,
+  "map50": 0.7261687381420306,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.46190342215717495,
+   0.3356516411850942,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_morning_soup/tmp_slerp_P4_C0_0.25.pt",
+    1.0
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_4860ee9a812cdc1e.npz",
+  "sec": 13.05
+ },
+ {
+  "key": "07bad248973947c8",
+  "tag": "c0_pair_6",
+  "map": 0.5180879577501541,
+  "map50": 0.7337609707000478,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.47075863846426474,
+   0.3246256762298621,
+   0.050042621725790035,
+   0.9882988298829882
+  ],
+  "tp4": 7,
+  "fp4": 32,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch1.pt",
+    0.04
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+    0.92
+   ],
+   [
+    "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr08/train/weights/epoch0.pt",
+    0.04
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_07bad248973947c8.npz",
+  "sec": 15.42
+ },
+ {
+  "key": "6e5e4f20a9f4c50f",
+  "tag": "slerp_P4_C0_0.12",
+  "map": 0.5176580825839058,
+  "map50": 0.7258706000506296,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4609250790375031,
+   0.33578268370111053,
+   0.04613992268381302,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 29,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_morning_soup/tmp_slerp_P4_C0_0.12.pt",
+    1.0
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_6e5e4f20a9f4c50f.npz",
+  "sec": 14.83
+ },
+ {
+  "key": "cbd01d8a079dee20",
+  "tag": "slerp_P4_C0_0.4",
+  "map": 0.5181539208782708,
+  "map50": 0.7266655829704844,
+  "classes": [
+   1.0,
+   0.2748019801980198,
+   0.4632981858093643,
+   0.33645248974285635,
+   0.04607203963639607,
+   0.9882988298829882
+  ],
+  "tp4": 6,
+  "fp4": 30,
+  "combo": [
+   [
+    "/home/wxx/my_project/bs1/runs/obb_morning_soup/tmp_slerp_P4_C0_0.4.pt",
+    1.0
+   ]
+  ],
+  "npz": "/tmp/soup_search_work/ug_cbd01d8a079dee20.npz",
+  "sec": 12.02
+ }
+]

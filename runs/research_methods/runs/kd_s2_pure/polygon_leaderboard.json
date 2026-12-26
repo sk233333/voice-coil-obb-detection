@@ -1,0 +1,122 @@
+[
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch7.pt",
+    "map50_95": 0.4841329226731425,
+    "map50": 0.723736356561106,
+    "class_ap": [
+      1.0,
+      0.270085,
+      0.35525,
+      0.270331,
+      0.023105,
+      0.986027
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch7.npz",
+    "sha256": "78817a25a8e1980891da783e6a3f966984ff1c19885610db06bc0f467afe91b2"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch5.pt",
+    "map50_95": 0.48322408884561885,
+    "map50": 0.7257457156888875,
+    "class_ap": [
+      1.0,
+      0.270085,
+      0.354308,
+      0.264489,
+      0.024436,
+      0.986027
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch5.npz",
+    "sha256": "630c1bb7a51edeb5c4d125ccb1c564acfcbdc9be053246afa2db100c73eb1b08"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch6.pt",
+    "map50_95": 0.4822459661306555,
+    "map50": 0.7203300895567595,
+    "class_ap": [
+      1.0,
+      0.270085,
+      0.348172,
+      0.266168,
+      0.023024,
+      0.986027
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch6.npz",
+    "sha256": "2fdb50ecdda77b35a4d9b64322a8e756b4a25faf575c335cb995a8107c639ea3"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch4.pt",
+    "map50_95": 0.4751378250146361,
+    "map50": 0.714762605857422,
+    "class_ap": [
+      1.0,
+      0.270085,
+      0.327013,
+      0.249205,
+      0.020769,
+      0.983756
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch4.npz",
+    "sha256": "f97ba11bc5f77c45d80c9e766519e0ee1cb11f7bdab0a8c2ad6be3295c3db02e"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch3.pt",
+    "map50_95": 0.46729352310399247,
+    "map50": 0.7158840915733339,
+    "class_ap": [
+      1.0,
+      0.261042,
+      0.327997,
+      0.23998,
+      0.024872,
+      0.94987
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch3.npz",
+    "sha256": "d377fd0930ccb189936e8aaab900aad4a5f92e9bed314f5d9446bae7cf1058fd"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch2.pt",
+    "map50_95": 0.4623292283598434,
+    "map50": 0.7057491471034876,
+    "class_ap": [
+      1.0,
+      0.261042,
+      0.308288,
+      0.218395,
+      0.019682,
+      0.966568
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch2.npz",
+    "sha256": "a9f49d3ddc30a645d31359af307eb20cb3302c598c25da3558f88f2b6751847d"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch1.pt",
+    "map50_95": 0.46135222066258297,
+    "map50": 0.6838436981779702,
+    "class_ap": [
+      1.0,
+      0.263168,
+      0.301131,
+      0.206665,
+      0.013394,
+      0.983756
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch1.npz",
+    "sha256": "053fe0d5d6860e41d06f2569ad8b453fe922114d1ddd6368f6c158a912cac9ce"
+  },
+  {
+    "weight": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/weights/epoch0.pt",
+    "map50_95": 0.4526442377215563,
+    "map50": 0.6633645335089738,
+    "class_ap": [
+      1.0,
+      0.259274,
+      0.292407,
+      0.200236,
+      0.006008,
+      0.957941
+    ],
+    "npz": "/home/wxx/my_project/bs1/runs/research_methods/runs/kd_s2_pure/kd_s2_pure_epoch0.npz",
+    "sha256": "cb870637e6fa61bb574a64819c9a181959e34876766d4f0f447ae0300ddcfac5"
+  }
+]

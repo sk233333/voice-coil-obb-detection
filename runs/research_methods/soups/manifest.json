@@ -1,0 +1,28 @@
+{
+  "lb_top": [
+    0.5144065056671041,
+    0.5139633294949267,
+    0.510265744264689,
+    0.5049737665827577
+  ],
+  "g1s4": "/home/wxx/my_project/bs1/runs/research_methods/soups/g1_top4_soup.pt",
+  "g1s2": "/home/wxx/my_project/bs1/runs/research_methods/soups/g1_top2_soup.pt",
+  "g1bu6": "/home/wxx/my_project/bs1/runs/research_methods/soups/g1_best_u6_5050.pt",
+  "g2s4": "/home/wxx/my_project/bs1/runs/research_methods/soups/g2_top4_soup.pt",
+  "g2s2": "/home/wxx/my_project/bs1/runs/research_methods/soups/g2_top2_soup.pt",
+  "g2bu6": "/home/wxx/my_project/bs1/runs/research_methods/soups/g2_best_u6_5050.pt",
+  "g2c23": "/home/wxx/my_project/bs1/runs/research_methods/soups/g2_c23_soup.pt",
+  "g2c23u6": "/home/wxx/my_project/bs1/runs/research_methods/soups/g2_c23_u6_soup.pt",
+  "g3s4": "/home/wxx/my_project/bs1/runs/research_methods/soups/g3_top4_soup.pt",
+  "g3s2": "/home/wxx/my_project/bs1/runs/research_methods/soups/g3_top2_soup.pt",
+  "g3bu6": "/home/wxx/my_project/bs1/runs/research_methods/soups/g3_best_u6_5050.pt",
+  "kdA_s4": "/home/wxx/my_project/bs1/runs/research_methods/soups/kdA_top4_soup.pt",
+  "kdA_u6half": "/home/wxx/my_project/bs1/runs/research_methods/soups/kdA_best_u6half.pt",
+  "kdA_s4u6": "/home/wxx/my_project/bs1/runs/research_methods/soups/kdA_top4_u6_4_4.pt",
+  "kdB_s4": "/home/wxx/my_project/bs1/runs/research_methods/soups/kdB_top4_soup.pt",
+  "kdB_u6half": "/home/wxx/my_project/bs1/runs/research_methods/soups/kdB_best_u6half.pt",
+  "kdB_s4u6": "/home/wxx/my_project/bs1/runs/research_methods/soups/kdB_top4_u6_4_4.pt",
+  "plC_s4": "/home/wxx/my_project/bs1/runs/research_methods/soups/plC_top4_soup.pt",
+  "plC_u6half": "/home/wxx/my_project/bs1/runs/research_methods/soups/plC_best_u6half.pt",
+  "plC_s4u6": "/home/wxx/my_project/bs1/runs/research_methods/soups/plC_top4_u6_4_4.pt"
+}

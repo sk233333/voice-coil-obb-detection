@@ -1,0 +1,101 @@
+{
+  "weights": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/r_top2_u6_65.pt",
+  "s2": 0.92,
+  "onnx_sha256": "6a0e295cf03ab7e13020ff6a8b0653f7a26dc82a78766f0f6c5fb662bea6a806",
+  "zip_sha256": "cc4acf4d7835ac9f363d35c1c8c2eb8e0257440ee0603ecfd72b82d55f7a2e5d",
+  "zip_bytes": 9903995,
+  "validation": {
+    "polygon_mAP50": 0.7629252311483515,
+    "polygon_mAP50_95": 0.532163625704471,
+    "classes": {
+      "Normal_Coil": {
+        "AP50": 1.0,
+        "AP50_95": 1.0
+      },
+      "Coil_displacement": {
+        "AP50": 0.6695544554455446,
+        "AP50_95": 0.2724009900990099
+      },
+      "Left_Pad_Stray_Copper": {
+        "AP50": 0.8537460884946715,
+        "AP50_95": 0.48587223771117377
+      },
+      "Right_Pad_Stray_Copper": {
+        "AP50": 0.8766818940581317,
+        "AP50_95": 0.40044848121243487
+      },
+      "Coil_Stray_Copper": {
+        "AP50": 0.17981917391426316,
+        "AP50_95": 0.054921611360823255
+      },
+      "Coil_missing": {
+        "AP50": 0.9977497749774977,
+        "AP50_95": 0.9793384338433843
+      }
+    }
+  },
+  "block_stability_vs_lowlr_soup05": [
+    {
+      "fold": 0,
+      "cand": 0.5593768916326767,
+      "base": 0.5374570866000851,
+      "diff": 0.02191980503259161
+    },
+    {
+      "fold": 1,
+      "cand": 0.5051874582598299,
+      "base": 0.4939411358375291,
+      "diff": 0.011246322422300836
+    },
+    {
+      "fold": 2,
+      "cand": 0.5349359041474706,
+      "base": 0.5117513856075135,
+      "diff": 0.023184518539957066
+    },
+    {
+      "fold": 3,
+      "cand": 0.5451985070714127,
+      "base": 0.5476015495590599,
+      "diff": -0.0024030424876472223
+    },
+    {
+      "fold": 4,
+      "cand": 0.5321067071982294,
+      "base": 0.5133975006907667,
+      "diff": 0.01870920650746266
+    }
+  ],
+  "ops_used": [
+    "Add",
+    "Concat",
+    "Constant",
+    "ConstantOfShape",
+    "Conv",
+    "Cos",
+    "Div",
+    "Equal",
+    "Expand",
+    "Gather",
+    "GatherElements",
+    "Identity",
+    "MatMul",
+    "MaxPool",
+    "Mul",
+    "ReduceMax",
+    "Reshape",
+    "Resize",
+    "Shape",
+    "Sigmoid",
+    "Sin",
+    "Slice",
+    "Softmax",
+    "Split",
+    "Squeeze",
+    "Sub",
+    "TopK",
+    "Transpose",
+    "Unsqueeze",
+    "Where"
+  ]
+}

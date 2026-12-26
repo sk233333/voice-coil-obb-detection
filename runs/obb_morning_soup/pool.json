@@ -1,0 +1,1674 @@
+[
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch1.pt",
+  "hash": "b02b7bf508ecc7ee0d2f0714789a537c",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5149341456932279,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr08/train/weights/epoch0.pt",
+  "hash": "cbd17f5b9056af091750dd18ee4b30be",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5148364979953949,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr08/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/weights/epoch0.pt",
+  "hash": "c15ddfb4e299e4b363a11df1ac57ad93",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5146950740484603,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/weights/epoch0.pt",
+  "hash": "d0cb23acca9fc3d7496fe80e11e4f807",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5146062649591627,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_current/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+  "hash": "d61d80bea27de83d3f9da8037d103837",
+  "run": "refine_mirror_n_14",
+  "stem": "last",
+  "known_map": 0.5139745925942942,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch0.pt",
+  "hash": "ad9b9c5b538c368589f3f2f4d393f6e2",
+  "run": "refine4",
+  "stem": "epoch0",
+  "known_map": 0.5135001760210139,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch8.pt",
+  "hash": "47b20363a7fedfb24e47fce04dd7e298",
+  "run": "refine_mirror_n_26",
+  "stem": "epoch8",
+  "known_map": 0.5128056221328495,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/epoch8.pt",
+  "hash": "a979959e134d42b8243fe74aed2badbc",
+  "run": "refine_mirror_n_14",
+  "stem": "epoch8",
+  "known_map": 0.5124142522148553,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/last.pt",
+  "hash": "2e0f4090ef3c9e15af2e06f2f46f27d1",
+  "run": "refine_mirror_n_26",
+  "stem": "last",
+  "known_map": 0.5117164179770385,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch0.pt",
+  "hash": "0e16a947d9c8e7508102f55ed7151dad",
+  "run": "refine_from51",
+  "stem": "epoch0",
+  "known_map": 0.5116945173625915,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch0.pt",
+  "hash": "fbe757a93a56dd0dbdcc2ddefdbc1d6f",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.511293046955318,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch2.pt",
+  "hash": "0470c6fb1cb622cb0f1ecb6973d1ed71",
+  "run": "refine4",
+  "stem": "epoch2",
+  "known_map": 0.5108168800854387,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/weights/epoch1.pt",
+  "hash": "f36de5d90d57a3135da7a8cb287c2946",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5108125006391572,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze51/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch1.pt",
+  "hash": "444fc7aaa28c45f6aa5b0da65d5bf38e",
+  "run": "refine4",
+  "stem": "epoch1",
+  "known_map": 0.5105886245290833,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch1.pt",
+  "hash": "ceaf04e285383dc35f5cd221ba0d8f46",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5104687510296774,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/weights/epoch3.pt",
+  "hash": "e2e694d389f5ee1f72b95feedf33bec1",
+  "run": "refine4",
+  "stem": "epoch3",
+  "known_map": 0.5103725103949764,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine4/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/weights/epoch1.pt",
+  "hash": "bdf0c726609ab5b40f853b91c06f74ab",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5099571858420785,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr1/weights/epoch0.pt",
+  "hash": "d95945d29d5e569f146219ebab2cf337",
+  "run": "lowlr1",
+  "stem": "epoch0",
+  "known_map": 0.5099232802053908,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/lowlr1/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch1.pt",
+  "hash": "d1f2f44b8cbbca3868e917fa908fb2ad",
+  "run": "refine_from51",
+  "stem": "epoch1",
+  "known_map": 0.5098285257058948,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/joint_rare/rare/weights/epoch0.pt",
+  "hash": "dabb422bf0e0699e8ee149ea6536dea1",
+  "run": "rare",
+  "stem": "epoch0",
+  "known_map": 0.509179440096466,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/joint_rare/rare/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train_color/weights/epoch0.pt",
+  "hash": "82c9fe2f88ff6875604ca7f06a4834ec",
+  "run": "train_color",
+  "stem": "epoch0",
+  "known_map": 0.5089868669168776,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train_color/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/weights/epoch8.pt",
+  "hash": "24c2ca43a938b1bae13cc83f751384ff",
+  "run": "refine_mirror_n_20",
+  "stem": "epoch8",
+  "known_map": 0.5089287278284043,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/epoch4.pt",
+  "hash": "cc021de25d3316fb7900ca6dc16dd804",
+  "run": "refine_mirror_n_14",
+  "stem": "epoch4",
+  "known_map": 0.5088195355833282,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/weights/epoch8.pt",
+  "hash": "3894efe13328e9d80e701969a7572f37",
+  "run": "refine_mirror_n_11",
+  "stem": "epoch8",
+  "known_map": 0.5087074947952281,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/weights/epoch3.pt",
+  "hash": "d3f7c0c48e269f3a592bf6752fadb2e5",
+  "run": "unfreeze4",
+  "stem": "epoch3",
+  "known_map": 0.5086700425731735,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch1.pt",
+  "hash": "162c0528fe0fa4e14ffe1a3c47675bd6",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5079547322565091,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train_color/weights/epoch1.pt",
+  "hash": "290479da15def8a3bd02558af07605de",
+  "run": "train_color",
+  "stem": "epoch1",
+  "known_map": 0.5077640049237929,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train_color/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill13/train/weights/epoch1.pt",
+  "hash": "002139b6022f4c4764b15fa34bb8a7a3",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5076817224602013,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill13/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/weights/epoch1.pt",
+  "hash": "eb65f1a4872cbab779895e13bde4c7ad",
+  "run": "unfreeze4",
+  "stem": "epoch1",
+  "known_map": 0.5076586575668417,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/train/weights/epoch1.pt",
+  "hash": "3aac04e837c53678d835e07cda67312f",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.507634741214871,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/weights/epoch0.pt",
+  "hash": "9a806ed6c96c3424fea0792ace6a3f11",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5074192179085552,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_retain/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/weights/last.pt",
+  "hash": "24c61d804175338335f1dd36e755aa1e",
+  "run": "refine_mirror_n_20",
+  "stem": "last",
+  "known_map": 0.5073302618758615,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch2.pt",
+  "hash": "ae58bd1db1c0daf714e43fe1bc2cb76a",
+  "run": "refine_from51",
+  "stem": "epoch2",
+  "known_map": 0.5069614742795593,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/weights/epoch2.pt",
+  "hash": "ea1dd6c478b12e195fee915b4b1269e7",
+  "run": "unfreeze4",
+  "stem": "epoch2",
+  "known_map": 0.5067848910197527,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train2/weights/epoch1.pt",
+  "hash": "ee48c8a91c64f652ea117fa8e6c140ba",
+  "run": "train2",
+  "stem": "epoch1",
+  "known_map": 0.5065548617199455,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train2/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/epoch0.pt",
+  "hash": "014a1a0801953416cd72db4f8c4dc108",
+  "run": "refine_mirror_n_14",
+  "stem": "epoch0",
+  "known_map": 0.5063650625796134,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/polygon_loss/train/weights/epoch0.pt",
+  "hash": "0889604e0aa3f04a3dfbb7da96d8f623",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5060244711900445,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/polygon_loss/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/weights/epoch3.pt",
+  "hash": "7c5386d1286a5381feb03e8a7bcd5534",
+  "run": "refine_from51",
+  "stem": "epoch3",
+  "known_map": 0.5059837078433775,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/refine_from51/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_repeat/probe/weights/epoch1.pt",
+  "hash": "5ae0ce7353d9a749de68c9420a2d1a40",
+  "run": "probe",
+  "stem": "epoch1",
+  "known_map": 0.5059315599057149,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_repeat/probe/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch7.pt",
+  "hash": "85055a8002301f012056608f691c35c7",
+  "run": "exp0",
+  "stem": "epoch7",
+  "known_map": 0.5059120163032311,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/eval/epoch7.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/train/weights/epoch0.pt",
+  "hash": "9a1359224c3f20cee4b370e9d892188a",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5059094388741584,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_rotate/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/weights/last.pt",
+  "hash": "68fd0a007bc8763340f802ef5169aa3a",
+  "run": "refine_mirror_n_32",
+  "stem": "last",
+  "known_map": 0.5057504900954551,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/weights/epoch4.pt",
+  "hash": "9da3fd72e618b3132929b499e07a2505",
+  "run": "refine_mirror_n_29",
+  "stem": "epoch4",
+  "known_map": 0.505663976622819,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/order2/train/weights/epoch0.pt",
+  "hash": "4c9109780e2a47a3c09eb171a24329f2",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5056576039576489,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/order2/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/weights/epoch0.pt",
+  "hash": "f357600721706a33313dd5b2fd56d522",
+  "run": "mined4",
+  "stem": "epoch0",
+  "known_map": 0.5055925663628567,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/control/weights/epoch0.pt",
+  "hash": "8c7124865caefaa4c42f67969a2c2887",
+  "run": "control",
+  "stem": "epoch0",
+  "known_map": 0.505396666697725,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/control/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/weights/epoch4.pt",
+  "hash": "548e70c8044d39cbd389cc7542f28a53",
+  "run": "refine_mirror_n_11",
+  "stem": "epoch4",
+  "known_map": 0.5051921654072037,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/weights/epoch1.pt",
+  "hash": "bf9932c75a93c39769b666ff8a1d6ca4",
+  "run": "mined4",
+  "stem": "epoch1",
+  "known_map": 0.5050592579375948,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/angle/weights/epoch0.pt",
+  "hash": "a38907d88a6c0e81ddadbfb33f4ec4cc",
+  "run": "angle",
+  "stem": "epoch0",
+  "known_map": 0.5048232533632462,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/angle/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/joint_rare/rare/weights/epoch1.pt",
+  "hash": "02d085a846505ddd5ead6869bb6c9384",
+  "run": "rare",
+  "stem": "epoch1",
+  "known_map": 0.5047503523438608,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/joint_rare/rare/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/weights/last.pt",
+  "hash": "600eb717ae32bc1f67d12cad6e278a66",
+  "run": "refine_mirror_n_11",
+  "stem": "last",
+  "known_map": 0.5047420081693006,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/polygon_loss/train/weights/epoch1.pt",
+  "hash": "290ac93efa4fa9be903fc62b23105189",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5046213170057549,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/polygon_loss/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/weights/last.pt",
+  "hash": "115cbb13244e8d8cfc3813c274173b09",
+  "run": "refine_mirror_n_23",
+  "stem": "last",
+  "known_map": 0.5043991563635887,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/weights/last.pt",
+  "hash": "564f193b9b409af41d00ad17223a2816",
+  "run": "refine_mirror_n_29",
+  "stem": "last",
+  "known_map": 0.5043221901228818,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/order2/train/weights/epoch1.pt",
+  "hash": "5dc331f2107c9a3e98b504c841c8ef0f",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5043029783033742,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/order2/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/pad_center/train/weights/epoch1.pt",
+  "hash": "9c2137cef737e6fa7fde02ffbb592b8e",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.5042957636326012,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/pad_center/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/right_cls/train2/weights/epoch0.pt",
+  "hash": "472f52c853ab350a3005ef0a0a1e81b0",
+  "run": "train2",
+  "stem": "epoch0",
+  "known_map": 0.5040823635204348,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/right_cls/train2/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_repeat/probe/weights/epoch0.pt",
+  "hash": "23e8ce1d3d2c1e6bdf5ad2dd2dd1eba6",
+  "run": "probe",
+  "stem": "epoch0",
+  "known_map": 0.5040032793992497,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_repeat/probe/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/weights/epoch0.pt",
+  "hash": "b7418e604301584e72c5c040beb30e75",
+  "run": "refine_mirror_n_32",
+  "stem": "epoch0",
+  "known_map": 0.5038261286347053,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/right_cls/train2/weights/epoch1.pt",
+  "hash": "d5c86ec58e7bd9323f42d25077b0644c",
+  "run": "train2",
+  "stem": "epoch1",
+  "known_map": 0.5038080327019395,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/right_cls/train2/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/weights/epoch2.pt",
+  "hash": "3f9d8841475e81f4eb75a3decd33b3a1",
+  "run": "control4",
+  "stem": "epoch2",
+  "known_map": 0.5036902558800612,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/weights/epoch2.pt",
+  "hash": "b938d9495cff6c6d254d5acc5972ad1d",
+  "run": "mined4",
+  "stem": "epoch2",
+  "known_map": 0.5036744655669644,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/weights/epoch8.pt",
+  "hash": "8f8f4186c30bfbc520b18aab14d7307b",
+  "run": "refine_mirror_n_02",
+  "stem": "epoch8",
+  "known_map": 0.5034846844414894,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/weights/epoch0.pt",
+  "hash": "048782aaa9be4329cd9b008d591f60ea",
+  "run": "unfreeze4",
+  "stem": "epoch0",
+  "known_map": 0.5034732253330592,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/unfreeze4/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/angle/weights/epoch1.pt",
+  "hash": "5b76950f00c87d32a4296b4b258b6745",
+  "run": "angle",
+  "stem": "epoch1",
+  "known_map": 0.5034685180746864,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/angle/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/pad_center/train/weights/epoch0.pt",
+  "hash": "d54396e745f85ca7d6754ea145163365",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5032555696125552,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/pad_center/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill13/train/weights/epoch0.pt",
+  "hash": "465a2c82da51403eccc2b7f6a83db9dd",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5032395191286625,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill13/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/control/weights/epoch1.pt",
+  "hash": "6ce12217e5135c28a1aac45bdd4b6eec",
+  "run": "control",
+  "stem": "epoch1",
+  "known_map": 0.5028884599342647,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/angle_pair/control/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/weights/epoch8.pt",
+  "hash": "d67b3119fd02f29e3748272dc22ef97b",
+  "run": "refine_mirror_n_05",
+  "stem": "epoch8",
+  "known_map": 0.5028279094713177,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/weights/last.pt",
+  "hash": "295c42d48c0b4a492605e917c6842c5f",
+  "run": "refine_mirror_n_02",
+  "stem": "last",
+  "known_map": 0.5027893100280889,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/weights/epoch0.pt",
+  "hash": "ec85b0502f3a41d6466db5190e8ae464",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.5026468117999313,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_loader117/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch10.pt",
+  "hash": "023c2ae7ff662c4e3e61cca1114fcb07",
+  "run": "main30_gpu4060",
+  "stem": "epoch10",
+  "known_map": 0.5024290063447574,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/eval/epoch10.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch8.pt",
+  "hash": "2541e54104e4fcd593f1d7eff1b7bc9c",
+  "run": "main30_gpu4060",
+  "stem": "epoch8",
+  "known_map": 0.5020474260839773,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/weights/epoch8.pt",
+  "hash": "4419fbe0bd8c4675df4f73eba3090e47",
+  "run": "refine_mirror_n_32",
+  "stem": "epoch8",
+  "known_map": 0.5019723847782408,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/weights/epoch8.pt",
+  "hash": "abd3a1ef6da6b5b49dc1690ec7786ca3",
+  "run": "refine_mirror_n_29",
+  "stem": "epoch8",
+  "known_map": 0.501942017338827,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/weights/epoch0.pt",
+  "hash": "c5afc7a0d1c559efbd7bb038e6623a51",
+  "run": "control4",
+  "stem": "epoch0",
+  "known_map": 0.5018307148098772,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch5.pt",
+  "hash": "747f3e5889be25fe9066afbe9eed0ae4",
+  "run": "exp0",
+  "stem": "epoch5",
+  "known_map": 0.5016524280952043,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/eval/epoch5.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/weights/epoch1.pt",
+  "hash": "d59a7b48b9620da7e1a277eb69cfd155",
+  "run": "control4",
+  "stem": "epoch1",
+  "known_map": 0.5007951944119867,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch1.pt",
+  "hash": "7ddab109e98ad6b4651b4cb800e63dd2",
+  "run": "main30_gpu4060",
+  "stem": "epoch1",
+  "known_map": 0.5004474903626868,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/weights/epoch4.pt",
+  "hash": "00351014ec98ed6e96a411e2af506df7",
+  "run": "refine_mirror_n_05",
+  "stem": "epoch4",
+  "known_map": 0.5003132948991095,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/weights/epoch3.pt",
+  "hash": "438b6997460a5560f24414ed3516a823",
+  "run": "mined4",
+  "stem": "epoch3",
+  "known_map": 0.5002471852522048,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mined4/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/weights/epoch8.pt",
+  "hash": "367230435227b4b245dd58f83f96955c",
+  "run": "refine_mirror_n_17",
+  "stem": "epoch8",
+  "known_map": 0.4993107569759648,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/weights/epoch0.pt",
+  "hash": "366a812ae79c8aee2762a4b5db92021f",
+  "run": "refine_mirror_n_20",
+  "stem": "epoch0",
+  "known_map": 0.4992411697461726,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/weights/last.pt",
+  "hash": "951a8b9a75198fa262dc0a62bce4d2ef",
+  "run": "refine_mirror_n_05",
+  "stem": "last",
+  "known_map": 0.4988044876171586,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/last.pt",
+  "hash": "ef3acdfa55b51c955d953fbbc3d2f8f7",
+  "run": "mirror_n",
+  "stem": "last",
+  "known_map": 0.49851135019013937,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch8.pt",
+  "hash": "53bf0b4462a62a523ae57245c52d14ae",
+  "run": "exp0",
+  "stem": "epoch8",
+  "known_map": 0.49848709907010913,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/weights/epoch4.pt",
+  "hash": "8f8a77e47ccb0f7ce752bef4041999d5",
+  "run": "refine_mirror_n_17",
+  "stem": "epoch4",
+  "known_map": 0.49821357237902236,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch0.pt",
+  "hash": "6359d9e0882a5945cf88c515529665f7",
+  "run": "refine_mirror_n_26",
+  "stem": "epoch0",
+  "known_map": 0.49820475836969086,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/weights/epoch4.pt",
+  "hash": "9dcd76d1243b15fef4a6cb99e327b35c",
+  "run": "refine_mirror_n_23",
+  "stem": "epoch4",
+  "known_map": 0.4980098067528022,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/weights/epoch4.pt",
+  "hash": "45761ffcdd00c562643069781d23f71d",
+  "run": "refine_mirror_n_26",
+  "stem": "epoch4",
+  "known_map": 0.49656498381478503,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_26/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/weights/last.pt",
+  "hash": "e871985bb510aa1a704c46878e3b4622",
+  "run": "refine_mirror_n_08",
+  "stem": "last",
+  "known_map": 0.4965037899773857,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/weights/epoch4.pt",
+  "hash": "de0e3c85e5c65f377f59e76e0155c2fe",
+  "run": "refine_mirror_n_32",
+  "stem": "epoch4",
+  "known_map": 0.4961601605906608,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_32/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/weights/epoch0.pt",
+  "hash": "578ab4b6307a67d2b85c04202116fdb9",
+  "run": "refine_mirror_n_17",
+  "stem": "epoch0",
+  "known_map": 0.4955179353595811,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train2/weights/epoch0.pt",
+  "hash": "39629bfd195ea69c7de60ebd59d11d39",
+  "run": "train2",
+  "stem": "epoch0",
+  "known_map": 0.4953817401556105,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_rotate/train2/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/weights/last.pt",
+  "hash": "9f36ca87fafd8fb18214286a019ec3c1",
+  "run": "refine_mirror_n_17",
+  "stem": "last",
+  "known_map": 0.49534080487126947,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_17/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/weights/epoch0.pt",
+  "hash": "0ba49b0d531cbb33109542317f25e612",
+  "run": "refine_mirror_n_29",
+  "stem": "epoch0",
+  "known_map": 0.49504342451827693,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_29/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/weights/epoch4.pt",
+  "hash": "5478b0eae1cffed05c363b8861360757",
+  "run": "refine_n_transfer_01",
+  "stem": "epoch4",
+  "known_map": 0.4947576916081439,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/weights/epoch8.pt",
+  "hash": "d310056d746a78fb2d16df8c8a1136f6",
+  "run": "refine_mirror_n_23",
+  "stem": "epoch8",
+  "known_map": 0.49410465201885384,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/epoch9.pt",
+  "hash": "2c0918ebaac2551f0424ae42ceaab90e",
+  "run": "mirror_n",
+  "stem": "epoch9",
+  "known_map": 0.4932536787458392,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/eval/epoch9.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/weights/epoch8.pt",
+  "hash": "0aa66bce1d28fc2e569261de26b5298a",
+  "run": "refine_mirror_n_08",
+  "stem": "epoch8",
+  "known_map": 0.49293304942353555,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/weights/epoch0.pt",
+  "hash": "cbf95504414e53cf7800a8c16e4cc42d",
+  "run": "refine_mirror_n_02",
+  "stem": "epoch0",
+  "known_map": 0.49290751125148735,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/weights/epoch4.pt",
+  "hash": "5456972455efdb6848c880a2c4fec1a5",
+  "run": "refine_mirror_n_20",
+  "stem": "epoch4",
+  "known_map": 0.49210185160201436,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_20/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/weights/epoch8.pt",
+  "hash": "0ed5923b5b76dadc16a7483a7dd9a3b0",
+  "run": "refine_n_transfer_01",
+  "stem": "epoch8",
+  "known_map": 0.4909118489648824,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/weights/epoch4.pt",
+  "hash": "547650184733e1905ba0d1c3c501407b",
+  "run": "refine_n_transfer_04",
+  "stem": "epoch4",
+  "known_map": 0.49014586584478487,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/weights/epoch4.pt",
+  "hash": "8dd7cffee0c8479128ce0ef36dd20e74",
+  "run": "refine_mirror_n_02",
+  "stem": "epoch4",
+  "known_map": 0.4886245964742569,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_02/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/weights/epoch4.pt",
+  "hash": "5200eeb3091ebcfacbe633c4dd945bad",
+  "run": "refine_n_transfer_13",
+  "stem": "epoch4",
+  "known_map": 0.48813686837176024,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch3.pt",
+  "hash": "8bcb7da9119a60f3e2268a7357588b5e",
+  "run": "main30_gpu4060",
+  "stem": "epoch3",
+  "known_map": 0.4873518897241435,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/weights/epoch8.pt",
+  "hash": "9c5dc0e30f38bf282d847710ddbb0ed0",
+  "run": "refine_n_transfer_13",
+  "stem": "epoch8",
+  "known_map": 0.4865921475308672,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/weights/epoch8.pt",
+  "hash": "590442bdd01f65434cb005807f8c297b",
+  "run": "refine_n_transfer_04",
+  "stem": "epoch8",
+  "known_map": 0.48600671348810026,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/weights/last.pt",
+  "hash": "a647b4f87e77193e8e64d2a8d1c3cc28",
+  "run": "refine_n_transfer_01",
+  "stem": "last",
+  "known_map": 0.485851826009446,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/weights/epoch4.pt",
+  "hash": "6ff9af8a1a7a7b61c8396e98c3b5ebe5",
+  "run": "refine_mirror_n_08",
+  "stem": "epoch4",
+  "known_map": 0.4856827597757755,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/weights/last.pt",
+  "hash": "b719106ed0639d511f6510d219bf4355",
+  "run": "refine_n_transfer_13",
+  "stem": "last",
+  "known_map": 0.48517583085511096,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/weights/last.pt",
+  "hash": "190f4c5e6909845fd6fafbda8f3b38e9",
+  "run": "refine_n_transfer_04",
+  "stem": "last",
+  "known_map": 0.4847629069176198,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/weights/epoch4.pt",
+  "hash": "aff7cf1ba1f7caeda3aab86d8106d527",
+  "run": "refine_n_transfer_10",
+  "stem": "epoch4",
+  "known_map": 0.4845552020579754,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/weights/epoch0.pt",
+  "hash": "154f4402fa73a56a04c33a8f5c336727",
+  "run": "refine_mirror_n_08",
+  "stem": "epoch0",
+  "known_map": 0.48447126701076126,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_08/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/weights/epoch0.pt",
+  "hash": "8fcfbac57e8770cf985231ee9e207f5c",
+  "run": "refine_n_transfer_13",
+  "stem": "epoch0",
+  "known_map": 0.4844463717010476,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_13/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/weights/epoch3.pt",
+  "hash": "ec8f0a53508d1eeb2554c431cced33c0",
+  "run": "control4",
+  "stem": "epoch3",
+  "known_map": 0.48439439737166085,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/control4/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/weights/epoch0.pt",
+  "hash": "004443e748e009d9900a284d838ed8d2",
+  "run": "refine_mirror_n_23",
+  "stem": "epoch0",
+  "known_map": 0.4841685326272591,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_23/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/weights/epoch0.pt",
+  "hash": "1ce684bd6988a5254a17e983391b3bb6",
+  "run": "refine_n_transfer_16",
+  "stem": "epoch0",
+  "known_map": 0.48386763977309627,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/weights/epoch4.pt",
+  "hash": "11823249305d7f4b942fb3177102a655",
+  "run": "refine_n_transfer_19",
+  "stem": "epoch4",
+  "known_map": 0.48317403577395635,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/weights/epoch0.pt",
+  "hash": "87bc15ca369866212bc45dd5a21d0d3d",
+  "run": "refine_mirror_n_11",
+  "stem": "epoch0",
+  "known_map": 0.4828280391004618,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_11/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/weights/epoch0.pt",
+  "hash": "1938ec64279b8ed77286819da8ac56a7",
+  "run": "refine_n_transfer_19",
+  "stem": "epoch0",
+  "known_map": 0.48266652177136454,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/weights/epoch0.pt",
+  "hash": "4531065963faa0413bf1998ecce3dfaa",
+  "run": "refine_n_transfer_04",
+  "stem": "epoch0",
+  "known_map": 0.4826616378745913,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_04/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/weights/last.pt",
+  "hash": "beb9edaf4e60e6802b2dfa768ab6afff",
+  "run": "refine_n_transfer_07",
+  "stem": "last",
+  "known_map": 0.4821883844649111,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/weights/epoch40.pt",
+  "hash": "74753483dda4679ec8cc95c6cf5e0153",
+  "run": "n_transfer",
+  "stem": "epoch40",
+  "known_map": 0.48207756765684995,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/eval/epoch40.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/weights/last.pt",
+  "hash": "ad5f699e3498208b27928ed5a29495d3",
+  "run": "n_transfer",
+  "stem": "last",
+  "known_map": 0.48162993073190824,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch2.pt",
+  "hash": "66353698d0a524aed2b3223f4e38c5dc",
+  "run": "main30_gpu4060",
+  "stem": "epoch2",
+  "known_map": 0.48151352291687544,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch7.pt",
+  "hash": "7554949d69a80bf9ab508053811328b0",
+  "run": "main30_gpu4060",
+  "stem": "epoch7",
+  "known_map": 0.481435839623254,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/eval/epoch7.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/epoch7.pt",
+  "hash": "357cc7e4066788a1f023c22cb5a4d733",
+  "run": "v2",
+  "stem": "epoch7",
+  "known_map": 0.4809849939861653,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/eval/epoch7.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/weights/epoch0.pt",
+  "hash": "42aadb12b134f655c4e8fa1da28875e2",
+  "run": "refine_n_transfer_10",
+  "stem": "epoch0",
+  "known_map": 0.48083183645117883,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/weights/epoch0.pt",
+  "hash": "1ee766405416e8a0231a2bfab4e45860",
+  "run": "refine_mirror_n_05",
+  "stem": "epoch0",
+  "known_map": 0.4808001684349487,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_05/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/weights/epoch0.pt",
+  "hash": "c68a73d21fc63ef61da2f438be0bdb2b",
+  "run": "refine_n_transfer_07",
+  "stem": "epoch0",
+  "known_map": 0.48007453639908326,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/weights/epoch4.pt",
+  "hash": "2afde0fecef87701932f9c0295ec468f",
+  "run": "refine_n_transfer_07",
+  "stem": "epoch4",
+  "known_map": 0.47929942771733397,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/epoch5.pt",
+  "hash": "dd45f14f83b99a1bd252cf8c1a41cc08",
+  "run": "main30_gpu4060",
+  "stem": "epoch5",
+  "known_map": 0.4791335352343616,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/eval/epoch5.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/weights/epoch8.pt",
+  "hash": "3cb58307911603069ee21ec577d35799",
+  "run": "refine_n_transfer_19",
+  "stem": "epoch8",
+  "known_map": 0.4791026368132229,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/epoch8.pt",
+  "hash": "9f8a144c3b02100df97ec1acc2dedc17",
+  "run": "v2",
+  "stem": "epoch8",
+  "known_map": 0.47877192652164596,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/weights/last.pt",
+  "hash": "e34d11d85da904df38d044f67766d233",
+  "run": "refine_n_transfer_19",
+  "stem": "last",
+  "known_map": 0.47874024499875045,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_19/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/weights/epoch30.pt",
+  "hash": "eebcc5b9242e0fcf36a6b399b81871f9",
+  "run": "n_transfer",
+  "stem": "epoch30",
+  "known_map": 0.4778021697584317,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/eval/epoch30.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/epoch5.pt",
+  "hash": "949f86ee00a91d67815a32a98e653585",
+  "run": "v2",
+  "stem": "epoch5",
+  "known_map": 0.47778728348172206,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/eval/epoch5.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/weights/epoch8.pt",
+  "hash": "d3f6250be901fabe19bd50cbd6d3a973",
+  "run": "refine_n_transfer_07",
+  "stem": "epoch8",
+  "known_map": 0.4776062793213969,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_07/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/epoch0.pt",
+  "hash": "7d86ef4211d548c3956df6069665f0d6",
+  "run": "mirror_n",
+  "stem": "epoch0",
+  "known_map": 0.47727705664914166,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/weights/epoch50.pt",
+  "hash": "246c74b21a11381d913e7d28e470b415",
+  "run": "n_transfer",
+  "stem": "epoch50",
+  "known_map": 0.4770300014000413,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/eval/epoch50.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/epoch3.pt",
+  "hash": "f94cf235edb2b3784424ebc11f096998",
+  "run": "mirror_n",
+  "stem": "epoch3",
+  "known_map": 0.476736859069172,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/weights/epoch6.pt",
+  "hash": "cb4be6cdb1150a153e5121d6d671ef6d",
+  "run": "mirror_n",
+  "stem": "epoch6",
+  "known_map": 0.47672689035109866,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/mirror_n/eval/epoch6.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/weights/epoch0.pt",
+  "hash": "417a82687766bd634f46cec4ff883ae1",
+  "run": "refine_n_transfer_01",
+  "stem": "epoch0",
+  "known_map": 0.47472569291913574,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_01/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch3.pt",
+  "hash": "053b3c8fb696e641ad55230fa6a25dca",
+  "run": "exp0",
+  "stem": "epoch3",
+  "known_map": 0.4726505797253065,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/epoch3.pt",
+  "hash": "a949749d92346892dd85f2a9d221e129",
+  "run": "v2",
+  "stem": "epoch3",
+  "known_map": 0.46852560848625874,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/eval/epoch3.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/weights/epoch4.pt",
+  "hash": "8d515cd4f7e9e052febd97dcbf49be1d",
+  "run": "refine_n_transfer_16",
+  "stem": "epoch4",
+  "known_map": 0.46471008275034503,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/eval/epoch4.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch2.pt",
+  "hash": "94cd2648a7af29f8b22cf0f04cba0d1a",
+  "run": "exp0",
+  "stem": "epoch2",
+  "known_map": 0.46438213108034987,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/scale704/train/weights/epoch0.pt",
+  "hash": "2f5a78e86d948be957ca6f7f85d4cf81",
+  "run": "train",
+  "stem": "epoch0",
+  "known_map": 0.46414063016020685,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/scale704/train/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/scale704/train/weights/epoch1.pt",
+  "hash": "e96b5caf23893fa23098152a55acf969",
+  "run": "train",
+  "stem": "epoch1",
+  "known_map": 0.46107593340240627,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/scale704/train/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/epoch2.pt",
+  "hash": "e04fd077ddc82fed09e562c52ec5b056",
+  "run": "v2",
+  "stem": "epoch2",
+  "known_map": 0.46061574230820757,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/eval/epoch2.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/weights/last.pt",
+  "hash": "99cae3eaa345f0792645c50b84dfad42",
+  "run": "refine_n_transfer_16",
+  "stem": "last",
+  "known_map": 0.4549624313927485,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/weights/last.pt",
+  "hash": "d9c1cbfb4dc0310f794d53a0fc8fcc40",
+  "run": "refine_n_transfer_10",
+  "stem": "last",
+  "known_map": 0.4532685855127837,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/eval/last.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/weights/epoch8.pt",
+  "hash": "01e77283ff5f369d90f9e2457876fd64",
+  "run": "refine_n_transfer_16",
+  "stem": "epoch8",
+  "known_map": 0.4531905427013641,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_16/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/weights/epoch8.pt",
+  "hash": "4e0885775855f287417863aa266e824b",
+  "run": "refine_n_transfer_10",
+  "stem": "epoch8",
+  "known_map": 0.451986746478383,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_n_transfer_10/eval/epoch8.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/weights/epoch20.pt",
+  "hash": "46dbeb8bde2f6b0f31c1ff5e2ca3dc78",
+  "run": "n_transfer",
+  "stem": "epoch20",
+  "known_map": 0.4468639880773878,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/eval/epoch20.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch1.pt",
+  "hash": "00abf4502f8ffcc81c33894878cce56c",
+  "run": "exp0",
+  "stem": "epoch1",
+  "known_map": 0.43923519311254433,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/weights/epoch10.pt",
+  "hash": "005eec7792448c28d019faa714dee31c",
+  "run": "n_transfer",
+  "stem": "epoch10",
+  "known_map": 0.4339735624096984,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/eval/epoch10.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/epoch1.pt",
+  "hash": "ddedf4a82b00b566b4e58672c2b89fe8",
+  "run": "v2",
+  "stem": "epoch1",
+  "known_map": 0.43265054587369234,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/eval/epoch1.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/weights/epoch0.pt",
+  "hash": "0a5074bf644fdd5901e1bed4b622a1d1",
+  "run": "n_transfer",
+  "stem": "epoch0",
+  "known_map": 0.18233161320464955,
+  "archive": "/home/wxx/my_project/bs1/runs/obb_v10_night/n_transfer/eval/epoch0.npz"
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_soup/alpha0.10.pt",
+  "hash": "b4fcc5b01b9ca69887b407e3eea609dd",
+  "run": "color_soup",
+  "stem": "alpha0.10",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_soup/alpha0.25.pt",
+  "hash": "a4e5fae04dbc091bfcb723522aeb47db",
+  "run": "color_soup",
+  "stem": "alpha0.25",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/color_soup/alpha0.40.pt",
+  "hash": "9c005a46bfd6b4b2a8f220211aef2480",
+  "run": "color_soup",
+  "stem": "alpha0.40",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_cross_order/model.pt",
+  "hash": "e5c242f2bb22cf4be75dec6aac9bf4dd",
+  "run": "distill_cross_order",
+  "stem": "model",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_midpoint/model.pt",
+  "hash": "e214b704604bd4b2053cbab39d63c8e0",
+  "run": "distill_midpoint",
+  "stem": "model",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/distill_midpoint_loader117/model.pt",
+  "hash": "fb6948a6a84c5a87c03189f4a17effdd",
+  "run": "distill_midpoint_loader117",
+  "stem": "model",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4_soup/alpha0.05.pt",
+  "hash": "c98a77c6f0b76613a40774bd4baee3d2",
+  "run": "freeze4_soup",
+  "stem": "alpha0.05",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4_soup/alpha0.10.pt",
+  "hash": "d7338dca0429e4a3ee233be834b59d53",
+  "run": "freeze4_soup",
+  "stem": "alpha0.10",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/freeze4_soup/alpha0.15.pt",
+  "hash": "382268a761400c97d1691ab5234af433",
+  "run": "freeze4_soup",
+  "stem": "alpha0.15",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze_soup/alpha0.10.pt",
+  "hash": "16f6e8c9655cce0502bff368da5b012b",
+  "run": "fullunfreeze_soup",
+  "stem": "alpha0.10",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze_soup/alpha0.25.pt",
+  "hash": "842f5bb4dd75e11e5a04a9a5f8f8fccf",
+  "run": "fullunfreeze_soup",
+  "stem": "alpha0.25",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/fullunfreeze_soup/alpha0.40.pt",
+  "hash": "44921274b7238f96265e76b27da0f5cd",
+  "run": "fullunfreeze_soup",
+  "stem": "alpha0.40",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.05.pt",
+  "hash": "043e97bcd3655920b5f8a35218b09d64",
+  "run": "lowlr_soup",
+  "stem": "alpha0.05",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.10.pt",
+  "hash": "fb8d294349992e94697376dfbb9b0c85",
+  "run": "lowlr_soup",
+  "stem": "alpha0.10",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/lowlr_soup/alpha0.20.pt",
+  "hash": "39ee5ae4d89736e3d705e149384001cf",
+  "run": "lowlr_soup",
+  "stem": "alpha0.20",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_soup/alpha0.05.pt",
+  "hash": "74975c525d439afdb903253f3ba0356a",
+  "run": "multi_soup",
+  "stem": "alpha0.05",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_soup/alpha0.10.pt",
+  "hash": "0aa3abeb3a76d270968354d108729ffa",
+  "run": "multi_soup",
+  "stem": "alpha0.10",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/multi_soup/alpha0.15.pt",
+  "hash": "969c3b0dd415bbeb465a097cd0d86410",
+  "run": "multi_soup",
+  "stem": "alpha0.15",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup/alpha0.25.pt",
+  "hash": "b8c1eeecad3c298932ae47368a2ca129",
+  "run": "rare_soup",
+  "stem": "alpha0.25",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup/alpha0.50.pt",
+  "hash": "02db5047c1fce98277bdf799f1f0b8f7",
+  "run": "rare_soup",
+  "stem": "alpha0.50",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup/alpha0.75.pt",
+  "hash": "626497c4d791515c167fe8ec35253c41",
+  "run": "rare_soup",
+  "stem": "alpha0.75",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup51/alpha0.10.pt",
+  "hash": "17c098f3c334f952c615c0a9c3dcefac",
+  "run": "rare_soup51",
+  "stem": "alpha0.10",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup51/alpha0.25.pt",
+  "hash": "6ca6f06c35f85a72ece2e45366bb7639",
+  "run": "rare_soup51",
+  "stem": "alpha0.25",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup51/alpha0.40.pt",
+  "hash": "51f0bc2a99f92c15bf2bfe183c49ecc2",
+  "run": "rare_soup51",
+  "stem": "alpha0.40",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine/alpha0.15.pt",
+  "hash": "1d3d08015cafb66757331bafc621e24e",
+  "run": "rare_soup_fine",
+  "stem": "alpha0.15",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine/alpha0.20.pt",
+  "hash": "b23c0533367eb1f79ddeee95e46e945c",
+  "run": "rare_soup_fine",
+  "stem": "alpha0.20",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine/alpha0.30.pt",
+  "hash": "32689842ecd8b7902faad210d6a214b2",
+  "run": "rare_soup_fine",
+  "stem": "alpha0.30",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine/alpha0.35.pt",
+  "hash": "32f217091df62d4fc90429316ab8229c",
+  "run": "rare_soup_fine",
+  "stem": "alpha0.35",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine2/alpha0.05.pt",
+  "hash": "a9f7895bde76200f2fb4de5c4bc5807d",
+  "run": "rare_soup_fine2",
+  "stem": "alpha0.05",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine2/alpha0.08.pt",
+  "hash": "103460242de86402a742aa3299eb513d",
+  "run": "rare_soup_fine2",
+  "stem": "alpha0.08",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine2/alpha0.12.pt",
+  "hash": "77303c2480e0da3d9181a2426b843db6",
+  "run": "rare_soup_fine2",
+  "stem": "alpha0.12",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/rare_soup_fine2/alpha0.18.pt",
+  "hash": "38b69a31d06d434fa1bd56eadcca29b7",
+  "run": "rare_soup_fine2",
+  "stem": "alpha0.18",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v10_night/uniform_soup/model.pt",
+  "hash": "6049b3ad79855c119de572ad07e5ef4c",
+  "run": "uniform_soup",
+  "stem": "model",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/best.pt",
+  "hash": "a523ea094b3ae2683c3da1d93a69fcfc",
+  "run": "exp0",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/best.pt",
+  "hash": "3e4076045549660f0737ebc8a66aebb5",
+  "run": "main30",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/epoch1.pt",
+  "hash": "f5b6bcc4938e703dfcb7e3b0ab4d5607",
+  "run": "main30",
+  "stem": "epoch1",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/epoch10.pt",
+  "hash": "900581ef76194e4c8d73fe49b0307bab",
+  "run": "main30",
+  "stem": "epoch10",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/epoch2.pt",
+  "hash": "0a48bb6bd94c71cab0a1b6ae2ef5fe7f",
+  "run": "main30",
+  "stem": "epoch2",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/epoch3.pt",
+  "hash": "d44c11f68edebb36d33b2daad08d3533",
+  "run": "main30",
+  "stem": "epoch3",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/epoch5.pt",
+  "hash": "914b9781913597037a3c800487af12cd",
+  "run": "main30",
+  "stem": "epoch5",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/epoch7.pt",
+  "hash": "3076e7837f751f5699ef2d63bce7ed2a",
+  "run": "main30",
+  "stem": "epoch7",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30/weights/epoch8.pt",
+  "hash": "54aa65ca3e71314001bab98bb981c9ab",
+  "run": "main30",
+  "stem": "epoch8",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/main30_gpu4060/weights/best.pt",
+  "hash": "19201a66279e554ef1cba8da0ea6c2c8",
+  "run": "main30_gpu4060",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/best.pt",
+  "hash": "f02f200f657bb80ee7fe828eeef6d576",
+  "run": "v2",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v9_literature/control/weights/best.pt",
+  "hash": "e70fb607dc209c942d0cb22b14449e06",
+  "run": "control",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v9_literature/head_only/weights/best.pt",
+  "hash": "3969c7b30de724da29f04f58dca92e64",
+  "run": "head_only",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v9_literature/scale800/weights/best.pt",
+  "hash": "89381ce96d335b990fea5be0121e97c1",
+  "run": "scale800",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ },
+ {
+  "path": "/home/wxx/my_project/bs1/runs/obb_v9_literature/unfreeze/weights/best.pt",
+  "hash": "b7413891d0a8a81557eea7ca8c3b46f1",
+  "run": "unfreeze",
+  "stem": "best",
+  "known_map": null,
+  "archive": null
+ }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "name": "top4_u6_65",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/top4_u6_65.pt",
+    "map50_95": 0.528227810875289,
+    "class_ap": [
+      1.0,
+      0.275757,
+      0.466025,
+      0.389111,
+      0.054658,
+      0.983816
+    ]
+  },
+  {
+    "name": "top4_u6_50",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/top4_u6_50.pt",
+    "map50_95": 0.5272977880359452,
+    "class_ap": [
+      1.0,
+      0.265149,
+      0.467067,
+      0.391368,
+      0.055892,
+      0.984311
+    ]
+  },
+  {
+    "name": "late6_u6_50",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/late6_u6_50.pt",
+    "map50_95": 0.5269592619555767,
+    "class_ap": [
+      1.0,
+      0.265149,
+      0.467007,
+      0.389635,
+      0.055653,
+      0.984311
+    ]
+  },
+  {
+    "name": "e10_u6_50",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/e10_u6_50.pt",
+    "map50_95": 0.5260192077506126,
+    "class_ap": [
+      1.0,
+      0.265149,
+      0.464932,
+      0.386322,
+      0.055401,
+      0.984311
+    ]
+  },
+  {
+    "name": "top4_u6_c0_40_40_20",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/top4_u6_c0_40_40_20.pt",
+    "map50_95": 0.5229955887069894,
+    "class_ap": [
+      1.0,
+      0.257086,
+      0.460173,
+      0.379028,
+      0.057375,
+      0.984311
+    ]
+  },
+  {
+    "name": "top4_u6_40",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/top4_u6_40.pt",
+    "map50_95": 0.5210814345756302,
+    "class_ap": [
+      1.0,
+      0.257086,
+      0.461094,
+      0.368235,
+      0.055762,
+      0.984311
+    ]
+  },
+  {
+    "name": "top2",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/top2.pt",
+    "map50_95": 0.5193012233983938,
+    "class_ap": [
+      1.0,
+      0.269557,
+      0.445828,
+      0.388722,
+      0.027884,
+      0.983816
+    ]
+  },
+  {
+    "name": "late6",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/late6.pt",
+    "map50_95": 0.5171202247638937,
+    "class_ap": [
+      1.0,
+      0.244991,
+      0.447922,
+      0.387393,
+      0.038599,
+      0.983816
+    ]
+  },
+  {
+    "name": "top4",
+    "pt": "/home/wxx/my_project/bs1/runs/research_methods/soups/e16/top4.pt",
+    "map50_95": 0.5169203040483291,
+    "class_ap": [
+      1.0,
+      0.244991,
+      0.447922,
+      0.388658,
+      0.036135,
+      0.983816
+    ]
+  }
+]

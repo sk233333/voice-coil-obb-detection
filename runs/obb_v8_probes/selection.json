@@ -1,0 +1,67 @@
+{
+  "probes": [
+    {
+      "run": "v2",
+      "epoch": 8,
+      "weight": "/home/wxx/my_project/bs1/runs/obb_v8_probes/v2/weights/epoch7.pt",
+      "hash": "6ada9545ce0e4d850f8693ce3e921560c2e6e45e28f66f42c63fab83cc8616e5",
+      "split": "bebc8b15153f94ce9d33c7ca8783de4b0632b0305572ab09fbe9a3245fb11500",
+      "mAP": 0.4809849939861653,
+      "classes": {
+        "Normal_Coil": 0.9,
+        "Coil_displacement": 0.21191654879773694,
+        "Left_Pad_Stray_Copper": 0.4375550071842615,
+        "Right_Pad_Stray_Copper": 0.32043942342115744,
+        "Coil_Stray_Copper": 0.022974682083592973,
+        "Coil_missing": 0.9930243024302431
+      },
+      "tp4": 5,
+      "gt4": 26,
+      "fp4": 76,
+      "updates": 162,
+      "last_map": 0.4795380624392273
+    },
+    {
+      "run": "exp0",
+      "epoch": 8,
+      "weight": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch7.pt",
+      "hash": "ebbacd3c202a5f06a0368acf3a8aa200cb9f9c14bbf8c9f9426e146cbbe2a579",
+      "split": "bebc8b15153f94ce9d33c7ca8783de4b0632b0305572ab09fbe9a3245fb11500",
+      "mAP": 0.5059120163032311,
+      "classes": {
+        "Normal_Coil": 1.0,
+        "Coil_displacement": 0.2041629162916292,
+        "Left_Pad_Stray_Copper": 0.46673411075204874,
+        "Right_Pad_Stray_Copper": 0.3329254352239187,
+        "Coil_Stray_Copper": 0.038400310619297225,
+        "Coil_missing": 0.9932493249324933
+      },
+      "tp4": 4,
+      "gt4": 26,
+      "fp4": 75,
+      "updates": 162,
+      "last_map": 0.5006246858402523
+    }
+  ],
+  "selected_probe": {
+    "run": "exp0",
+    "epoch": 8,
+    "weight": "/home/wxx/my_project/bs1/runs/obb_v8_probes/exp0/weights/epoch7.pt",
+    "hash": "ebbacd3c202a5f06a0368acf3a8aa200cb9f9c14bbf8c9f9426e146cbbe2a579",
+    "split": "bebc8b15153f94ce9d33c7ca8783de4b0632b0305572ab09fbe9a3245fb11500",
+    "mAP": 0.5059120163032311,
+    "classes": {
+      "Normal_Coil": 1.0,
+      "Coil_displacement": 0.2041629162916292,
+      "Left_Pad_Stray_Copper": 0.46673411075204874,
+      "Right_Pad_Stray_Copper": 0.3329254352239187,
+      "Coil_Stray_Copper": 0.038400310619297225,
+      "Coil_missing": 0.9932493249324933
+    },
+    "tp4": 4,
+    "gt4": 26,
+    "fp4": 75,
+    "updates": 162,
+    "last_map": 0.5006246858402523
+  }
+}

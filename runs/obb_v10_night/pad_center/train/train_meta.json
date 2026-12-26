@@ -1,0 +1,15 @@
+{
+  "start": "/home/wxx/my_project/bs1/runs/obb_v10_night/refine_mirror_n_14/weights/last.pt",
+  "data_yaml": "/home/wxx/my_project/bs1/runs/obb_v8_probes/data/data.yaml",
+  "train_list": "None",
+  "seed": 83,
+  "epochs": 2,
+  "lr0": 5e-05,
+  "freeze": 10,
+  "batch": 4,
+  "threads": 4,
+  "device": "0",
+  "workers": 4,
+  "train_seconds": 55.7,
+  "eval_labels": "/home/wxx/my_project/bs1/runs/obb_v8_probes/data/labels/val"
+}
